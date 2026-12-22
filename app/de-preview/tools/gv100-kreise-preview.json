@@ -1,0 +1,2812 @@
+{
+  "kreise": [
+    {
+      "key": "01001",
+      "name": "Flensburg, Stadt",
+      "sitz": "Flensburg",
+      "tk": "41",
+      "raw": "402026093001001       Flensburg, Stadt                                  Flensburg                                         41      "
+    },
+    {
+      "key": "01002",
+      "name": "Kiel, Landeshauptstadt",
+      "sitz": "Kiel",
+      "tk": "41",
+      "raw": "402026093001002       Kiel, Landeshauptstadt                            Kiel                                              41      "
+    },
+    {
+      "key": "01003",
+      "name": "Lübeck, Hansestadt",
+      "sitz": "Lübeck",
+      "tk": "41",
+      "raw": "402026093001003       Lübeck, Hansestadt                                Lübeck                                            41      "
+    },
+    {
+      "key": "01004",
+      "name": "Neumünster, Stadt",
+      "sitz": "Neumünster",
+      "tk": "41",
+      "raw": "402026093001004       Neumünster, Stadt                                 Neumünster                                        41      "
+    },
+    {
+      "key": "01051",
+      "name": "Dithmarschen",
+      "sitz": "Heide",
+      "tk": "43",
+      "raw": "402026093001051       Dithmarschen                                      Heide                                             43      "
+    },
+    {
+      "key": "01053",
+      "name": "Herzogtum Lauenburg",
+      "sitz": "Ratzeburg",
+      "tk": "43",
+      "raw": "402026093001053       Herzogtum Lauenburg                               Ratzeburg                                         43      "
+    },
+    {
+      "key": "01054",
+      "name": "Nordfriesland",
+      "sitz": "Husum",
+      "tk": "43",
+      "raw": "402026093001054       Nordfriesland                                     Husum                                             43      "
+    },
+    {
+      "key": "01055",
+      "name": "Ostholstein",
+      "sitz": "Eutin",
+      "tk": "43",
+      "raw": "402026093001055       Ostholstein                                       Eutin                                             43      "
+    },
+    {
+      "key": "01056",
+      "name": "Pinneberg",
+      "sitz": "Elmshorn",
+      "tk": "43",
+      "raw": "402026093001056       Pinneberg                                         Elmshorn                                          43      "
+    },
+    {
+      "key": "01057",
+      "name": "Plön",
+      "sitz": "Plön",
+      "tk": "43",
+      "raw": "402026093001057       Plön                                              Plön                                              43      "
+    },
+    {
+      "key": "01058",
+      "name": "Rendsburg-Eckernförde",
+      "sitz": "Rendsburg",
+      "tk": "43",
+      "raw": "402026093001058       Rendsburg-Eckernförde                             Rendsburg                                         43      "
+    },
+    {
+      "key": "01059",
+      "name": "Schleswig-Flensburg",
+      "sitz": "Schleswig",
+      "tk": "43",
+      "raw": "402026093001059       Schleswig-Flensburg                               Schleswig                                         43      "
+    },
+    {
+      "key": "01060",
+      "name": "Segeberg",
+      "sitz": "Bad Segeberg",
+      "tk": "43",
+      "raw": "402026093001060       Segeberg                                          Bad Segeberg                                      43      "
+    },
+    {
+      "key": "01061",
+      "name": "Steinburg",
+      "sitz": "Itzehoe",
+      "tk": "43",
+      "raw": "402026093001061       Steinburg                                         Itzehoe                                           43      "
+    },
+    {
+      "key": "01062",
+      "name": "Stormarn",
+      "sitz": "Bad Oldesloe",
+      "tk": "43",
+      "raw": "402026093001062       Stormarn                                          Bad Oldesloe                                      43      "
+    },
+    {
+      "key": "02000",
+      "name": "Hamburg, Freie und Hansestadt",
+      "sitz": "Hamburg",
+      "tk": "41",
+      "raw": "402026093002000       Hamburg, Freie und Hansestadt                     Hamburg                                           41      "
+    },
+    {
+      "key": "03101",
+      "name": "Braunschweig, Stadt",
+      "sitz": "Braunschweig",
+      "tk": "41",
+      "raw": "402026093003101       Braunschweig, Stadt                               Braunschweig                                      41      "
+    },
+    {
+      "key": "03102",
+      "name": "Salzgitter, Stadt",
+      "sitz": "Salzgitter",
+      "tk": "41",
+      "raw": "402026093003102       Salzgitter, Stadt                                 Salzgitter                                        41      "
+    },
+    {
+      "key": "03103",
+      "name": "Wolfsburg, Stadt",
+      "sitz": "Wolfsburg",
+      "tk": "41",
+      "raw": "402026093003103       Wolfsburg, Stadt                                  Wolfsburg                                         41      "
+    },
+    {
+      "key": "03151",
+      "name": "Gifhorn",
+      "sitz": "Gifhorn",
+      "tk": "44",
+      "raw": "402026093003151       Gifhorn                                           Gifhorn                                           44      "
+    },
+    {
+      "key": "03153",
+      "name": "Goslar",
+      "sitz": "Goslar",
+      "tk": "44",
+      "raw": "402026093003153       Goslar                                            Goslar                                            44      "
+    },
+    {
+      "key": "03154",
+      "name": "Helmstedt",
+      "sitz": "Helmstedt",
+      "tk": "44",
+      "raw": "402026093003154       Helmstedt                                         Helmstedt                                         44      "
+    },
+    {
+      "key": "03155",
+      "name": "Northeim",
+      "sitz": "Northeim",
+      "tk": "44",
+      "raw": "402026093003155       Northeim                                          Northeim                                          44      "
+    },
+    {
+      "key": "03157",
+      "name": "Peine",
+      "sitz": "Peine",
+      "tk": "44",
+      "raw": "402026093003157       Peine                                             Peine                                             44      "
+    },
+    {
+      "key": "03158",
+      "name": "Wolfenbüttel",
+      "sitz": "Wolfenbüttel",
+      "tk": "44",
+      "raw": "402026093003158       Wolfenbüttel                                      Wolfenbüttel                                      44      "
+    },
+    {
+      "key": "03159",
+      "name": "Göttingen",
+      "sitz": "Göttingen",
+      "tk": "44",
+      "raw": "402026093003159       Göttingen                                         Göttingen                                         44      "
+    },
+    {
+      "key": "03241",
+      "name": "Region Hannover",
+      "sitz": "Hannover",
+      "tk": "44",
+      "raw": "402026093003241       Region Hannover                                   Hannover                                          44      "
+    },
+    {
+      "key": "03251",
+      "name": "Diepholz",
+      "sitz": "Diepholz",
+      "tk": "44",
+      "raw": "402026093003251       Diepholz                                          Diepholz                                          44      "
+    },
+    {
+      "key": "03252",
+      "name": "Hameln-Pyrmont",
+      "sitz": "Hameln",
+      "tk": "44",
+      "raw": "402026093003252       Hameln-Pyrmont                                    Hameln                                            44      "
+    },
+    {
+      "key": "03254",
+      "name": "Hildesheim",
+      "sitz": "Hildesheim",
+      "tk": "44",
+      "raw": "402026093003254       Hildesheim                                        Hildesheim                                        44      "
+    },
+    {
+      "key": "03255",
+      "name": "Holzminden",
+      "sitz": "Holzminden",
+      "tk": "44",
+      "raw": "402026093003255       Holzminden                                        Holzminden                                        44      "
+    },
+    {
+      "key": "03256",
+      "name": "Nienburg (Weser)",
+      "sitz": "Nienburg (Weser)",
+      "tk": "44",
+      "raw": "402026093003256       Nienburg (Weser)                                  Nienburg (Weser)                                  44      "
+    },
+    {
+      "key": "03257",
+      "name": "Schaumburg",
+      "sitz": "Stadthagen",
+      "tk": "44",
+      "raw": "402026093003257       Schaumburg                                        Stadthagen                                        44      "
+    },
+    {
+      "key": "03351",
+      "name": "Celle",
+      "sitz": "Celle",
+      "tk": "44",
+      "raw": "402026093003351       Celle                                             Celle                                             44      "
+    },
+    {
+      "key": "03352",
+      "name": "Cuxhaven",
+      "sitz": "Cuxhaven",
+      "tk": "44",
+      "raw": "402026093003352       Cuxhaven                                          Cuxhaven                                          44      "
+    },
+    {
+      "key": "03353",
+      "name": "Harburg",
+      "sitz": "Winsen (Luhe)",
+      "tk": "44",
+      "raw": "402026093003353       Harburg                                           Winsen (Luhe)                                     44      "
+    },
+    {
+      "key": "03354",
+      "name": "Lüchow-Dannenberg",
+      "sitz": "Lüchow (Wendland)",
+      "tk": "44",
+      "raw": "402026093003354       Lüchow-Dannenberg                                 Lüchow (Wendland)                                 44      "
+    },
+    {
+      "key": "03355",
+      "name": "Lüneburg",
+      "sitz": "Lüneburg",
+      "tk": "44",
+      "raw": "402026093003355       Lüneburg                                          Lüneburg                                          44      "
+    },
+    {
+      "key": "03356",
+      "name": "Osterholz",
+      "sitz": "Osterholz-Scharmbeck",
+      "tk": "44",
+      "raw": "402026093003356       Osterholz                                         Osterholz-Scharmbeck                              44      "
+    },
+    {
+      "key": "03357",
+      "name": "Rotenburg (Wümme)",
+      "sitz": "Rotenburg (Wümme)",
+      "tk": "44",
+      "raw": "402026093003357       Rotenburg (Wümme)                                 Rotenburg (Wümme)                                 44      "
+    },
+    {
+      "key": "03358",
+      "name": "Heidekreis",
+      "sitz": "Bad Fallingbostel",
+      "tk": "44",
+      "raw": "402026093003358       Heidekreis                                        Bad Fallingbostel                                 44      "
+    },
+    {
+      "key": "03359",
+      "name": "Stade",
+      "sitz": "Stade",
+      "tk": "44",
+      "raw": "402026093003359       Stade                                             Stade                                             44      "
+    },
+    {
+      "key": "03360",
+      "name": "Uelzen",
+      "sitz": "Uelzen",
+      "tk": "44",
+      "raw": "402026093003360       Uelzen                                            Uelzen                                            44      "
+    },
+    {
+      "key": "03361",
+      "name": "Verden",
+      "sitz": "Verden (Aller)",
+      "tk": "44",
+      "raw": "402026093003361       Verden                                            Verden (Aller)                                    44      "
+    },
+    {
+      "key": "03401",
+      "name": "Delmenhorst, Stadt",
+      "sitz": "Delmenhorst",
+      "tk": "41",
+      "raw": "402026093003401       Delmenhorst, Stadt                                Delmenhorst                                       41      "
+    },
+    {
+      "key": "03402",
+      "name": "Emden, Stadt",
+      "sitz": "Emden",
+      "tk": "41",
+      "raw": "402026093003402       Emden, Stadt                                      Emden                                             41      "
+    },
+    {
+      "key": "03403",
+      "name": "Oldenburg (Oldb), Stadt",
+      "sitz": "Oldenburg (Oldb)",
+      "tk": "41",
+      "raw": "402026093003403       Oldenburg (Oldb), Stadt                           Oldenburg (Oldb)                                  41      "
+    },
+    {
+      "key": "03404",
+      "name": "Osnabrück, Stadt",
+      "sitz": "Osnabrück",
+      "tk": "41",
+      "raw": "402026093003404       Osnabrück, Stadt                                  Osnabrück                                         41      "
+    },
+    {
+      "key": "03405",
+      "name": "Wilhelmshaven, Stadt",
+      "sitz": "Wilhelmshaven",
+      "tk": "41",
+      "raw": "402026093003405       Wilhelmshaven, Stadt                              Wilhelmshaven                                     41      "
+    },
+    {
+      "key": "03451",
+      "name": "Ammerland",
+      "sitz": "Westerstede",
+      "tk": "44",
+      "raw": "402026093003451       Ammerland                                         Westerstede                                       44      "
+    },
+    {
+      "key": "03452",
+      "name": "Aurich",
+      "sitz": "Aurich",
+      "tk": "44",
+      "raw": "402026093003452       Aurich                                            Aurich                                            44      "
+    },
+    {
+      "key": "03453",
+      "name": "Cloppenburg",
+      "sitz": "Cloppenburg",
+      "tk": "44",
+      "raw": "402026093003453       Cloppenburg                                       Cloppenburg                                       44      "
+    },
+    {
+      "key": "03454",
+      "name": "Emsland",
+      "sitz": "Meppen",
+      "tk": "44",
+      "raw": "402026093003454       Emsland                                           Meppen                                            44      "
+    },
+    {
+      "key": "03455",
+      "name": "Friesland",
+      "sitz": "Jever",
+      "tk": "44",
+      "raw": "402026093003455       Friesland                                         Jever                                             44      "
+    },
+    {
+      "key": "03456",
+      "name": "Grafschaft Bentheim",
+      "sitz": "Nordhorn",
+      "tk": "44",
+      "raw": "402026093003456       Grafschaft Bentheim                               Nordhorn                                          44      "
+    },
+    {
+      "key": "03457",
+      "name": "Leer",
+      "sitz": "Leer (Ostfriesland)",
+      "tk": "44",
+      "raw": "402026093003457       Leer                                              Leer (Ostfriesland)                               44      "
+    },
+    {
+      "key": "03458",
+      "name": "Oldenburg",
+      "sitz": "Wildeshausen",
+      "tk": "44",
+      "raw": "402026093003458       Oldenburg                                         Wildeshausen                                      44      "
+    },
+    {
+      "key": "03459",
+      "name": "Osnabrück",
+      "sitz": "Osnabrück",
+      "tk": "44",
+      "raw": "402026093003459       Osnabrück                                         Osnabrück                                         44      "
+    },
+    {
+      "key": "03460",
+      "name": "Vechta",
+      "sitz": "Vechta",
+      "tk": "44",
+      "raw": "402026093003460       Vechta                                            Vechta                                            44      "
+    },
+    {
+      "key": "03461",
+      "name": "Wesermarsch",
+      "sitz": "Brake (Unterweser)",
+      "tk": "44",
+      "raw": "402026093003461       Wesermarsch                                       Brake (Unterweser)                                44      "
+    },
+    {
+      "key": "03462",
+      "name": "Wittmund",
+      "sitz": "Wittmund",
+      "tk": "44",
+      "raw": "402026093003462       Wittmund                                          Wittmund                                          44      "
+    },
+    {
+      "key": "04011",
+      "name": "Bremen, Stadt",
+      "sitz": "Bremen",
+      "tk": "41",
+      "raw": "402026093004011       Bremen, Stadt                                     Bremen                                            41      "
+    },
+    {
+      "key": "04012",
+      "name": "Bremerhaven, Stadt",
+      "sitz": "Bremerhaven",
+      "tk": "41",
+      "raw": "402026093004012       Bremerhaven, Stadt                                Bremerhaven                                       41      "
+    },
+    {
+      "key": "05111",
+      "name": "Düsseldorf, Stadt",
+      "sitz": "Düsseldorf",
+      "tk": "41",
+      "raw": "402026093005111       Düsseldorf, Stadt                                 Düsseldorf                                        41      "
+    },
+    {
+      "key": "05112",
+      "name": "Duisburg, Stadt",
+      "sitz": "Duisburg",
+      "tk": "41",
+      "raw": "402026093005112       Duisburg, Stadt                                   Duisburg                                          41      "
+    },
+    {
+      "key": "05113",
+      "name": "Essen, Stadt",
+      "sitz": "Essen",
+      "tk": "41",
+      "raw": "402026093005113       Essen, Stadt                                      Essen                                             41      "
+    },
+    {
+      "key": "05114",
+      "name": "Krefeld, Stadt",
+      "sitz": "Krefeld",
+      "tk": "41",
+      "raw": "402026093005114       Krefeld, Stadt                                    Krefeld                                           41      "
+    },
+    {
+      "key": "05116",
+      "name": "Mönchengladbach, Stadt",
+      "sitz": "Mönchengladbach",
+      "tk": "41",
+      "raw": "402026093005116       Mönchengladbach, Stadt                            Mönchengladbach                                   41      "
+    },
+    {
+      "key": "05117",
+      "name": "Mülheim an der Ruhr, Stadt",
+      "sitz": "Mülheim an der Ruhr",
+      "tk": "41",
+      "raw": "402026093005117       Mülheim an der Ruhr, Stadt                        Mülheim an der Ruhr                               41      "
+    },
+    {
+      "key": "05119",
+      "name": "Oberhausen, Stadt",
+      "sitz": "Oberhausen",
+      "tk": "41",
+      "raw": "402026093005119       Oberhausen, Stadt                                 Oberhausen                                        41      "
+    },
+    {
+      "key": "05120",
+      "name": "Remscheid, Stadt",
+      "sitz": "Remscheid",
+      "tk": "41",
+      "raw": "402026093005120       Remscheid, Stadt                                  Remscheid                                         41      "
+    },
+    {
+      "key": "05122",
+      "name": "Solingen, Klingenstadt",
+      "sitz": "Solingen",
+      "tk": "41",
+      "raw": "402026093005122       Solingen, Klingenstadt                            Solingen                                          41      "
+    },
+    {
+      "key": "05124",
+      "name": "Wuppertal, Stadt",
+      "sitz": "Wuppertal",
+      "tk": "41",
+      "raw": "402026093005124       Wuppertal, Stadt                                  Wuppertal                                         41      "
+    },
+    {
+      "key": "05154",
+      "name": "Kleve",
+      "sitz": "Kleve",
+      "tk": "43",
+      "raw": "402026093005154       Kleve                                             Kleve                                             43      "
+    },
+    {
+      "key": "05158",
+      "name": "Mettmann",
+      "sitz": "Mettmann",
+      "tk": "43",
+      "raw": "402026093005158       Mettmann                                          Mettmann                                          43      "
+    },
+    {
+      "key": "05162",
+      "name": "Rhein-Kreis Neuss",
+      "sitz": "Neuss",
+      "tk": "43",
+      "raw": "402026093005162       Rhein-Kreis Neuss                                 Neuss                                             43      "
+    },
+    {
+      "key": "05166",
+      "name": "Viersen",
+      "sitz": "Viersen",
+      "tk": "43",
+      "raw": "402026093005166       Viersen                                           Viersen                                           43      "
+    },
+    {
+      "key": "05170",
+      "name": "Wesel",
+      "sitz": "Wesel",
+      "tk": "43",
+      "raw": "402026093005170       Wesel                                             Wesel                                             43      "
+    },
+    {
+      "key": "05314",
+      "name": "Bonn, Stadt",
+      "sitz": "Bonn",
+      "tk": "41",
+      "raw": "402026093005314       Bonn, Stadt                                       Bonn                                              41      "
+    },
+    {
+      "key": "05315",
+      "name": "Köln, Stadt",
+      "sitz": "Köln",
+      "tk": "41",
+      "raw": "402026093005315       Köln, Stadt                                       Köln                                              41      "
+    },
+    {
+      "key": "05316",
+      "name": "Leverkusen, Stadt",
+      "sitz": "Leverkusen",
+      "tk": "41",
+      "raw": "402026093005316       Leverkusen, Stadt                                 Leverkusen                                        41      "
+    },
+    {
+      "key": "05334",
+      "name": "Städteregion Aachen",
+      "sitz": "Aachen",
+      "tk": "43",
+      "raw": "402026093005334       Städteregion Aachen                               Aachen                                            43      "
+    },
+    {
+      "key": "05358",
+      "name": "Düren",
+      "sitz": "Düren",
+      "tk": "43",
+      "raw": "402026093005358       Düren                                             Düren                                             43      "
+    },
+    {
+      "key": "05362",
+      "name": "Rhein-Erft-Kreis",
+      "sitz": "Bergheim",
+      "tk": "43",
+      "raw": "402026093005362       Rhein-Erft-Kreis                                  Bergheim                                          43      "
+    },
+    {
+      "key": "05366",
+      "name": "Euskirchen",
+      "sitz": "Euskirchen",
+      "tk": "43",
+      "raw": "402026093005366       Euskirchen                                        Euskirchen                                        43      "
+    },
+    {
+      "key": "05370",
+      "name": "Heinsberg",
+      "sitz": "Heinsberg",
+      "tk": "43",
+      "raw": "402026093005370       Heinsberg                                         Heinsberg                                         43      "
+    },
+    {
+      "key": "05374",
+      "name": "Oberbergischer Kreis",
+      "sitz": "Gummersbach",
+      "tk": "43",
+      "raw": "402026093005374       Oberbergischer Kreis                              Gummersbach                                       43      "
+    },
+    {
+      "key": "05378",
+      "name": "Rheinisch-Bergischer Kreis",
+      "sitz": "Bergisch Gladbach",
+      "tk": "43",
+      "raw": "402026093005378       Rheinisch-Bergischer Kreis                        Bergisch Gladbach                                 43      "
+    },
+    {
+      "key": "05382",
+      "name": "Rhein-Sieg-Kreis",
+      "sitz": "Siegburg",
+      "tk": "43",
+      "raw": "402026093005382       Rhein-Sieg-Kreis                                  Siegburg                                          43      "
+    },
+    {
+      "key": "05512",
+      "name": "Bottrop, Stadt",
+      "sitz": "Bottrop",
+      "tk": "41",
+      "raw": "402026093005512       Bottrop, Stadt                                    Bottrop                                           41      "
+    },
+    {
+      "key": "05513",
+      "name": "Gelsenkirchen, Stadt",
+      "sitz": "Gelsenkirchen",
+      "tk": "41",
+      "raw": "402026093005513       Gelsenkirchen, Stadt                              Gelsenkirchen                                     41      "
+    },
+    {
+      "key": "05515",
+      "name": "Münster, Stadt",
+      "sitz": "Münster",
+      "tk": "41",
+      "raw": "402026093005515       Münster, Stadt                                    Münster                                           41      "
+    },
+    {
+      "key": "05554",
+      "name": "Borken",
+      "sitz": "Borken",
+      "tk": "43",
+      "raw": "402026093005554       Borken                                            Borken                                            43      "
+    },
+    {
+      "key": "05558",
+      "name": "Coesfeld",
+      "sitz": "Coesfeld",
+      "tk": "43",
+      "raw": "402026093005558       Coesfeld                                          Coesfeld                                          43      "
+    },
+    {
+      "key": "05562",
+      "name": "Recklinghausen",
+      "sitz": "Recklinghausen",
+      "tk": "43",
+      "raw": "402026093005562       Recklinghausen                                    Recklinghausen                                    43      "
+    },
+    {
+      "key": "05566",
+      "name": "Steinfurt",
+      "sitz": "Steinfurt",
+      "tk": "43",
+      "raw": "402026093005566       Steinfurt                                         Steinfurt                                         43      "
+    },
+    {
+      "key": "05570",
+      "name": "Warendorf",
+      "sitz": "Warendorf",
+      "tk": "43",
+      "raw": "402026093005570       Warendorf                                         Warendorf                                         43      "
+    },
+    {
+      "key": "05711",
+      "name": "Bielefeld, Stadt",
+      "sitz": "Bielefeld",
+      "tk": "41",
+      "raw": "402026093005711       Bielefeld, Stadt                                  Bielefeld                                         41      "
+    },
+    {
+      "key": "05754",
+      "name": "Gütersloh",
+      "sitz": "Gütersloh",
+      "tk": "43",
+      "raw": "402026093005754       Gütersloh                                         Gütersloh                                         43      "
+    },
+    {
+      "key": "05758",
+      "name": "Herford",
+      "sitz": "Herford",
+      "tk": "43",
+      "raw": "402026093005758       Herford                                           Herford                                           43      "
+    },
+    {
+      "key": "05762",
+      "name": "Höxter",
+      "sitz": "Höxter",
+      "tk": "43",
+      "raw": "402026093005762       Höxter                                            Höxter                                            43      "
+    },
+    {
+      "key": "05766",
+      "name": "Lippe",
+      "sitz": "Detmold",
+      "tk": "43",
+      "raw": "402026093005766       Lippe                                             Detmold                                           43      "
+    },
+    {
+      "key": "05770",
+      "name": "Minden-Lübbecke",
+      "sitz": "Minden",
+      "tk": "43",
+      "raw": "402026093005770       Minden-Lübbecke                                   Minden                                            43      "
+    },
+    {
+      "key": "05774",
+      "name": "Paderborn",
+      "sitz": "Paderborn",
+      "tk": "43",
+      "raw": "402026093005774       Paderborn                                         Paderborn                                         43      "
+    },
+    {
+      "key": "05911",
+      "name": "Bochum, Stadt",
+      "sitz": "Bochum",
+      "tk": "41",
+      "raw": "402026093005911       Bochum, Stadt                                     Bochum                                            41      "
+    },
+    {
+      "key": "05913",
+      "name": "Dortmund, Stadt",
+      "sitz": "Dortmund",
+      "tk": "41",
+      "raw": "402026093005913       Dortmund, Stadt                                   Dortmund                                          41      "
+    },
+    {
+      "key": "05914",
+      "name": "Hagen, Stadt der FernUniversität",
+      "sitz": "Hagen",
+      "tk": "41",
+      "raw": "402026093005914       Hagen, Stadt der FernUniversität                  Hagen                                             41      "
+    },
+    {
+      "key": "05915",
+      "name": "Hamm, Stadt",
+      "sitz": "Hamm",
+      "tk": "41",
+      "raw": "402026093005915       Hamm, Stadt                                       Hamm                                              41      "
+    },
+    {
+      "key": "05916",
+      "name": "Herne, Stadt",
+      "sitz": "Herne",
+      "tk": "41",
+      "raw": "402026093005916       Herne, Stadt                                      Herne                                             41      "
+    },
+    {
+      "key": "05954",
+      "name": "Ennepe-Ruhr-Kreis",
+      "sitz": "Schwelm",
+      "tk": "43",
+      "raw": "402026093005954       Ennepe-Ruhr-Kreis                                 Schwelm                                           43      "
+    },
+    {
+      "key": "05958",
+      "name": "Hochsauerlandkreis",
+      "sitz": "Meschede",
+      "tk": "43",
+      "raw": "402026093005958       Hochsauerlandkreis                                Meschede                                          43      "
+    },
+    {
+      "key": "05962",
+      "name": "Märkischer Kreis",
+      "sitz": "Lüdenscheid",
+      "tk": "43",
+      "raw": "402026093005962       Märkischer Kreis                                  Lüdenscheid                                       43      "
+    },
+    {
+      "key": "05966",
+      "name": "Olpe",
+      "sitz": "Olpe",
+      "tk": "43",
+      "raw": "402026093005966       Olpe                                              Olpe                                              43      "
+    },
+    {
+      "key": "05970",
+      "name": "Siegen-Wittgenstein",
+      "sitz": "Siegen",
+      "tk": "43",
+      "raw": "402026093005970       Siegen-Wittgenstein                               Siegen                                            43      "
+    },
+    {
+      "key": "05974",
+      "name": "Soest",
+      "sitz": "Soest",
+      "tk": "43",
+      "raw": "402026093005974       Soest                                             Soest                                             43      "
+    },
+    {
+      "key": "05978",
+      "name": "Unna",
+      "sitz": "Unna",
+      "tk": "43",
+      "raw": "402026093005978       Unna                                              Unna                                              43      "
+    },
+    {
+      "key": "06411",
+      "name": "Darmstadt, Wissenschaftsstadt",
+      "sitz": "Darmstadt",
+      "tk": "41",
+      "raw": "402026093006411       Darmstadt, Wissenschaftsstadt                     Darmstadt                                         41      "
+    },
+    {
+      "key": "06412",
+      "name": "Frankfurt am Main, Stadt",
+      "sitz": "Frankfurt am Main",
+      "tk": "41",
+      "raw": "402026093006412       Frankfurt am Main, Stadt                          Frankfurt am Main                                 41      "
+    },
+    {
+      "key": "06413",
+      "name": "Offenbach am Main, Stadt",
+      "sitz": "Offenbach am Main",
+      "tk": "41",
+      "raw": "402026093006413       Offenbach am Main, Stadt                          Offenbach am Main                                 41      "
+    },
+    {
+      "key": "06414",
+      "name": "Wiesbaden, Landeshauptstadt",
+      "sitz": "Wiesbaden",
+      "tk": "41",
+      "raw": "402026093006414       Wiesbaden, Landeshauptstadt                       Wiesbaden                                         41      "
+    },
+    {
+      "key": "06415",
+      "name": "Hanau, Brüder-Grimm-Stadt",
+      "sitz": "Hanau",
+      "tk": "41",
+      "raw": "402026093006415       Hanau, Brüder-Grimm-Stadt                         Hanau                                             41      "
+    },
+    {
+      "key": "06431",
+      "name": "Bergstraße",
+      "sitz": "Heppenheim",
+      "tk": "44",
+      "raw": "402026093006431       Bergstraße                                        Heppenheim                                        44      "
+    },
+    {
+      "key": "06432",
+      "name": "Darmstadt-Dieburg",
+      "sitz": "Darmstadt",
+      "tk": "44",
+      "raw": "402026093006432       Darmstadt-Dieburg                                 Darmstadt                                         44      "
+    },
+    {
+      "key": "06433",
+      "name": "Groß-Gerau",
+      "sitz": "Groß-Gerau",
+      "tk": "44",
+      "raw": "402026093006433       Groß-Gerau                                        Groß-Gerau                                        44      "
+    },
+    {
+      "key": "06434",
+      "name": "Hochtaunuskreis",
+      "sitz": "Bad Homburg v. d. Höhe",
+      "tk": "44",
+      "raw": "402026093006434       Hochtaunuskreis                                   Bad Homburg v. d. Höhe                            44      "
+    },
+    {
+      "key": "06435",
+      "name": "Main-Kinzig-Kreis",
+      "sitz": "Gelnhausen",
+      "tk": "44",
+      "raw": "402026093006435       Main-Kinzig-Kreis                                 Gelnhausen                                        44      "
+    },
+    {
+      "key": "06436",
+      "name": "Main-Taunus-Kreis",
+      "sitz": "Hofheim",
+      "tk": "44",
+      "raw": "402026093006436       Main-Taunus-Kreis                                 Hofheim                                           44      "
+    },
+    {
+      "key": "06437",
+      "name": "Odenwaldkreis",
+      "sitz": "Erbach",
+      "tk": "44",
+      "raw": "402026093006437       Odenwaldkreis                                     Erbach                                            44      "
+    },
+    {
+      "key": "06438",
+      "name": "Offenbach",
+      "sitz": "Dietzenbach",
+      "tk": "44",
+      "raw": "402026093006438       Offenbach                                         Dietzenbach                                       44      "
+    },
+    {
+      "key": "06439",
+      "name": "Rheingau-Taunus-Kreis",
+      "sitz": "Bad Schwalbach",
+      "tk": "44",
+      "raw": "402026093006439       Rheingau-Taunus-Kreis                             Bad Schwalbach                                    44      "
+    },
+    {
+      "key": "06440",
+      "name": "Wetteraukreis",
+      "sitz": "Friedberg (Hessen)",
+      "tk": "44",
+      "raw": "402026093006440       Wetteraukreis                                     Friedberg (Hessen)                                44      "
+    },
+    {
+      "key": "06531",
+      "name": "Gießen",
+      "sitz": "Gießen",
+      "tk": "44",
+      "raw": "402026093006531       Gießen                                            Gießen                                            44      "
+    },
+    {
+      "key": "06532",
+      "name": "Lahn-Dill-Kreis",
+      "sitz": "Wetzlar",
+      "tk": "44",
+      "raw": "402026093006532       Lahn-Dill-Kreis                                   Wetzlar                                           44      "
+    },
+    {
+      "key": "06533",
+      "name": "Limburg-Weilburg",
+      "sitz": "Limburg a. d. Lahn",
+      "tk": "44",
+      "raw": "402026093006533       Limburg-Weilburg                                  Limburg a. d. Lahn                                44      "
+    },
+    {
+      "key": "06534",
+      "name": "Marburg-Biedenkopf",
+      "sitz": "Marburg",
+      "tk": "44",
+      "raw": "402026093006534       Marburg-Biedenkopf                                Marburg                                           44      "
+    },
+    {
+      "key": "06535",
+      "name": "Vogelsbergkreis",
+      "sitz": "Lauterbach",
+      "tk": "44",
+      "raw": "402026093006535       Vogelsbergkreis                                   Lauterbach                                        44      "
+    },
+    {
+      "key": "06611",
+      "name": "Kassel, documenta-Stadt",
+      "sitz": "Kassel",
+      "tk": "41",
+      "raw": "402026093006611       Kassel, documenta-Stadt                           Kassel                                            41      "
+    },
+    {
+      "key": "06631",
+      "name": "Fulda",
+      "sitz": "Fulda",
+      "tk": "44",
+      "raw": "402026093006631       Fulda                                             Fulda                                             44      "
+    },
+    {
+      "key": "06632",
+      "name": "Hersfeld-Rotenburg",
+      "sitz": "Bad Hersfeld",
+      "tk": "44",
+      "raw": "402026093006632       Hersfeld-Rotenburg                                Bad Hersfeld                                      44      "
+    },
+    {
+      "key": "06633",
+      "name": "Kassel",
+      "sitz": "Kassel",
+      "tk": "44",
+      "raw": "402026093006633       Kassel                                            Kassel                                            44      "
+    },
+    {
+      "key": "06634",
+      "name": "Schwalm-Eder-Kreis",
+      "sitz": "Homberg (Efze)",
+      "tk": "44",
+      "raw": "402026093006634       Schwalm-Eder-Kreis                                Homberg (Efze)                                    44      "
+    },
+    {
+      "key": "06635",
+      "name": "Waldeck-Frankenberg",
+      "sitz": "Korbach",
+      "tk": "44",
+      "raw": "402026093006635       Waldeck-Frankenberg                               Korbach                                           44      "
+    },
+    {
+      "key": "06636",
+      "name": "Werra-Meißner-Kreis",
+      "sitz": "Eschwege",
+      "tk": "44",
+      "raw": "402026093006636       Werra-Meißner-Kreis                               Eschwege                                          44      "
+    },
+    {
+      "key": "07111",
+      "name": "Koblenz, kreisfreie Stadt",
+      "sitz": "Koblenz",
+      "tk": "41",
+      "raw": "402026093007111       Koblenz, kreisfreie Stadt                         Koblenz                                           41      "
+    },
+    {
+      "key": "07131",
+      "name": "Ahrweiler",
+      "sitz": "Bad Neuenahr-Ahrweiler",
+      "tk": "44",
+      "raw": "402026093007131       Ahrweiler                                         Bad Neuenahr-Ahrweiler                            44      "
+    },
+    {
+      "key": "07132",
+      "name": "Altenkirchen (Westerwald)",
+      "sitz": "Altenkirchen (Ww)",
+      "tk": "44",
+      "raw": "402026093007132       Altenkirchen (Westerwald)                         Altenkirchen (Ww)                                 44      "
+    },
+    {
+      "key": "07133",
+      "name": "Bad Kreuznach",
+      "sitz": "Bad Kreuznach",
+      "tk": "44",
+      "raw": "402026093007133       Bad Kreuznach                                     Bad Kreuznach                                     44      "
+    },
+    {
+      "key": "07134",
+      "name": "Birkenfeld",
+      "sitz": "Birkenfeld",
+      "tk": "44",
+      "raw": "402026093007134       Birkenfeld                                        Birkenfeld                                        44      "
+    },
+    {
+      "key": "07135",
+      "name": "Cochem-Zell",
+      "sitz": "Cochem",
+      "tk": "44",
+      "raw": "402026093007135       Cochem-Zell                                       Cochem                                            44      "
+    },
+    {
+      "key": "07137",
+      "name": "Mayen-Koblenz",
+      "sitz": "Koblenz",
+      "tk": "44",
+      "raw": "402026093007137       Mayen-Koblenz                                     Koblenz                                           44      "
+    },
+    {
+      "key": "07138",
+      "name": "Neuwied",
+      "sitz": "Neuwied",
+      "tk": "44",
+      "raw": "402026093007138       Neuwied                                           Neuwied                                           44      "
+    },
+    {
+      "key": "07140",
+      "name": "Rhein-Hunsrück-Kreis",
+      "sitz": "Simmern/Hunsrück",
+      "tk": "44",
+      "raw": "402026093007140       Rhein-Hunsrück-Kreis                              Simmern/Hunsrück                                  44      "
+    },
+    {
+      "key": "07141",
+      "name": "Rhein-Lahn-Kreis",
+      "sitz": "Bad Ems",
+      "tk": "44",
+      "raw": "402026093007141       Rhein-Lahn-Kreis                                  Bad Ems                                           44      "
+    },
+    {
+      "key": "07143",
+      "name": "Westerwaldkreis",
+      "sitz": "Montabaur",
+      "tk": "44",
+      "raw": "402026093007143       Westerwaldkreis                                   Montabaur                                         44      "
+    },
+    {
+      "key": "07211",
+      "name": "Trier, kreisfreie Stadt",
+      "sitz": "Trier",
+      "tk": "41",
+      "raw": "402026093007211       Trier, kreisfreie Stadt                           Trier                                             41      "
+    },
+    {
+      "key": "07231",
+      "name": "Bernkastel-Wittlich",
+      "sitz": "Wittlich",
+      "tk": "44",
+      "raw": "402026093007231       Bernkastel-Wittlich                               Wittlich                                          44      "
+    },
+    {
+      "key": "07232",
+      "name": "Eifelkreis Bitburg-Prüm",
+      "sitz": "Bitburg",
+      "tk": "44",
+      "raw": "402026093007232       Eifelkreis Bitburg-Prüm                           Bitburg                                           44      "
+    },
+    {
+      "key": "07233",
+      "name": "Vulkaneifel",
+      "sitz": "Daun",
+      "tk": "44",
+      "raw": "402026093007233       Vulkaneifel                                       Daun                                              44      "
+    },
+    {
+      "key": "07235",
+      "name": "Trier-Saarburg",
+      "sitz": "Trier",
+      "tk": "44",
+      "raw": "402026093007235       Trier-Saarburg                                    Trier                                             44      "
+    },
+    {
+      "key": "07311",
+      "name": "Frankenthal (Pfalz), kreisfreie Stadt",
+      "sitz": "Frankenthal (Pfalz)",
+      "tk": "41",
+      "raw": "402026093007311       Frankenthal (Pfalz), kreisfreie Stadt             Frankenthal (Pfalz)                               41      "
+    },
+    {
+      "key": "07312",
+      "name": "Kaiserslautern, kreisfreie Stadt",
+      "sitz": "Kaiserslautern",
+      "tk": "41",
+      "raw": "402026093007312       Kaiserslautern, kreisfreie Stadt                  Kaiserslautern                                    41      "
+    },
+    {
+      "key": "07313",
+      "name": "Landau in der Pfalz, kreisfreie Stadt",
+      "sitz": "Landau in der Pfalz",
+      "tk": "41",
+      "raw": "402026093007313       Landau in der Pfalz, kreisfreie Stadt             Landau in der Pfalz                               41      "
+    },
+    {
+      "key": "07314",
+      "name": "Ludwigshafen am Rhein, kreisfreie Stadt",
+      "sitz": "Ludwigshafen am Rhein",
+      "tk": "41",
+      "raw": "402026093007314       Ludwigshafen am Rhein, kreisfreie Stadt           Ludwigshafen am Rhein                             41      "
+    },
+    {
+      "key": "07315",
+      "name": "Mainz, kreisfreie Stadt",
+      "sitz": "Mainz",
+      "tk": "41",
+      "raw": "402026093007315       Mainz, kreisfreie Stadt                           Mainz                                             41      "
+    },
+    {
+      "key": "07316",
+      "name": "Neustadt an der Weinstraße, kreisfreie Stadt",
+      "sitz": "Neustadt an der Weinstraße",
+      "tk": "41",
+      "raw": "402026093007316       Neustadt an der Weinstraße, kreisfreie Stadt      Neustadt an der Weinstraße                        41      "
+    },
+    {
+      "key": "07317",
+      "name": "Pirmasens, kreisfreie Stadt",
+      "sitz": "Pirmasens",
+      "tk": "41",
+      "raw": "402026093007317       Pirmasens, kreisfreie Stadt                       Pirmasens                                         41      "
+    },
+    {
+      "key": "07318",
+      "name": "Speyer, kreisfreie Stadt",
+      "sitz": "Speyer",
+      "tk": "41",
+      "raw": "402026093007318       Speyer, kreisfreie Stadt                          Speyer                                            41      "
+    },
+    {
+      "key": "07319",
+      "name": "Worms, kreisfreie Stadt",
+      "sitz": "Worms",
+      "tk": "41",
+      "raw": "402026093007319       Worms, kreisfreie Stadt                           Worms                                             41      "
+    },
+    {
+      "key": "07320",
+      "name": "Zweibrücken, kreisfreie Stadt",
+      "sitz": "Zweibrücken",
+      "tk": "41",
+      "raw": "402026093007320       Zweibrücken, kreisfreie Stadt                     Zweibrücken                                       41      "
+    },
+    {
+      "key": "07331",
+      "name": "Alzey-Worms",
+      "sitz": "Alzey",
+      "tk": "44",
+      "raw": "402026093007331       Alzey-Worms                                       Alzey                                             44      "
+    },
+    {
+      "key": "07332",
+      "name": "Bad Dürkheim",
+      "sitz": "Bad Dürkheim",
+      "tk": "44",
+      "raw": "402026093007332       Bad Dürkheim                                      Bad Dürkheim                                      44      "
+    },
+    {
+      "key": "07333",
+      "name": "Donnersbergkreis",
+      "sitz": "Kirchheimbolanden",
+      "tk": "44",
+      "raw": "402026093007333       Donnersbergkreis                                  Kirchheimbolanden                                 44      "
+    },
+    {
+      "key": "07334",
+      "name": "Germersheim",
+      "sitz": "Germersheim",
+      "tk": "44",
+      "raw": "402026093007334       Germersheim                                       Germersheim                                       44      "
+    },
+    {
+      "key": "07335",
+      "name": "Kaiserslautern",
+      "sitz": "Kaiserslautern",
+      "tk": "44",
+      "raw": "402026093007335       Kaiserslautern                                    Kaiserslautern                                    44      "
+    },
+    {
+      "key": "07336",
+      "name": "Kusel",
+      "sitz": "Kusel",
+      "tk": "44",
+      "raw": "402026093007336       Kusel                                             Kusel                                             44      "
+    },
+    {
+      "key": "07337",
+      "name": "Südliche Weinstraße",
+      "sitz": "Landau in der Pfalz",
+      "tk": "44",
+      "raw": "402026093007337       Südliche Weinstraße                               Landau in der Pfalz                               44      "
+    },
+    {
+      "key": "07338",
+      "name": "Rhein-Pfalz-Kreis",
+      "sitz": "Ludwigshafen am Rhein",
+      "tk": "44",
+      "raw": "402026093007338       Rhein-Pfalz-Kreis                                 Ludwigshafen am Rhein                             44      "
+    },
+    {
+      "key": "07339",
+      "name": "Mainz-Bingen",
+      "sitz": "Ingelheim am Rhein",
+      "tk": "44",
+      "raw": "402026093007339       Mainz-Bingen                                      Ingelheim am Rhein                                44      "
+    },
+    {
+      "key": "07340",
+      "name": "Südwestpfalz",
+      "sitz": "Pirmasens",
+      "tk": "44",
+      "raw": "402026093007340       Südwestpfalz                                      Pirmasens                                         44      "
+    },
+    {
+      "key": "08111",
+      "name": "Stuttgart, Stadtkreis",
+      "sitz": "Stuttgart",
+      "tk": "42",
+      "raw": "402026093008111       Stuttgart, Stadtkreis                             Stuttgart                                         42      "
+    },
+    {
+      "key": "08115",
+      "name": "Böblingen",
+      "sitz": "Böblingen",
+      "tk": "44",
+      "raw": "402026093008115       Böblingen                                         Böblingen                                         44      "
+    },
+    {
+      "key": "08116",
+      "name": "Esslingen",
+      "sitz": "Esslingen am Neckar",
+      "tk": "44",
+      "raw": "402026093008116       Esslingen                                         Esslingen am Neckar                               44      "
+    },
+    {
+      "key": "08117",
+      "name": "Göppingen",
+      "sitz": "Göppingen",
+      "tk": "44",
+      "raw": "402026093008117       Göppingen                                         Göppingen                                         44      "
+    },
+    {
+      "key": "08118",
+      "name": "Ludwigsburg",
+      "sitz": "Ludwigsburg",
+      "tk": "44",
+      "raw": "402026093008118       Ludwigsburg                                       Ludwigsburg                                       44      "
+    },
+    {
+      "key": "08119",
+      "name": "Rems-Murr-Kreis",
+      "sitz": "Waiblingen",
+      "tk": "44",
+      "raw": "402026093008119       Rems-Murr-Kreis                                   Waiblingen                                        44      "
+    },
+    {
+      "key": "08121",
+      "name": "Heilbronn, Stadtkreis",
+      "sitz": "Heilbronn",
+      "tk": "42",
+      "raw": "402026093008121       Heilbronn, Stadtkreis                             Heilbronn                                         42      "
+    },
+    {
+      "key": "08125",
+      "name": "Heilbronn",
+      "sitz": "Heilbronn",
+      "tk": "44",
+      "raw": "402026093008125       Heilbronn                                         Heilbronn                                         44      "
+    },
+    {
+      "key": "08126",
+      "name": "Hohenlohekreis",
+      "sitz": "Künzelsau",
+      "tk": "44",
+      "raw": "402026093008126       Hohenlohekreis                                    Künzelsau                                         44      "
+    },
+    {
+      "key": "08127",
+      "name": "Schwäbisch Hall",
+      "sitz": "Schwäbisch Hall",
+      "tk": "44",
+      "raw": "402026093008127       Schwäbisch Hall                                   Schwäbisch Hall                                   44      "
+    },
+    {
+      "key": "08128",
+      "name": "Main-Tauber-Kreis",
+      "sitz": "Tauberbischofsheim",
+      "tk": "44",
+      "raw": "402026093008128       Main-Tauber-Kreis                                 Tauberbischofsheim                                44      "
+    },
+    {
+      "key": "08135",
+      "name": "Heidenheim",
+      "sitz": "Heidenheim an der Brenz",
+      "tk": "44",
+      "raw": "402026093008135       Heidenheim                                        Heidenheim an der Brenz                           44      "
+    },
+    {
+      "key": "08136",
+      "name": "Ostalbkreis",
+      "sitz": "Aalen",
+      "tk": "44",
+      "raw": "402026093008136       Ostalbkreis                                       Aalen                                             44      "
+    },
+    {
+      "key": "08211",
+      "name": "Baden-Baden, Stadtkreis",
+      "sitz": "Baden-Baden",
+      "tk": "42",
+      "raw": "402026093008211       Baden-Baden, Stadtkreis                           Baden-Baden                                       42      "
+    },
+    {
+      "key": "08212",
+      "name": "Karlsruhe, Stadtkreis",
+      "sitz": "Karlsruhe",
+      "tk": "42",
+      "raw": "402026093008212       Karlsruhe, Stadtkreis                             Karlsruhe                                         42      "
+    },
+    {
+      "key": "08215",
+      "name": "Karlsruhe",
+      "sitz": "Karlsruhe",
+      "tk": "44",
+      "raw": "402026093008215       Karlsruhe                                         Karlsruhe                                         44      "
+    },
+    {
+      "key": "08216",
+      "name": "Rastatt",
+      "sitz": "Rastatt",
+      "tk": "44",
+      "raw": "402026093008216       Rastatt                                           Rastatt                                           44      "
+    },
+    {
+      "key": "08221",
+      "name": "Heidelberg, Stadtkreis",
+      "sitz": "Heidelberg",
+      "tk": "42",
+      "raw": "402026093008221       Heidelberg, Stadtkreis                            Heidelberg                                        42      "
+    },
+    {
+      "key": "08222",
+      "name": "Mannheim, Stadtkreis",
+      "sitz": "Mannheim",
+      "tk": "42",
+      "raw": "402026093008222       Mannheim, Stadtkreis                              Mannheim                                          42      "
+    },
+    {
+      "key": "08225",
+      "name": "Neckar-Odenwald-Kreis",
+      "sitz": "Mosbach",
+      "tk": "44",
+      "raw": "402026093008225       Neckar-Odenwald-Kreis                             Mosbach                                           44      "
+    },
+    {
+      "key": "08226",
+      "name": "Rhein-Neckar-Kreis",
+      "sitz": "Heidelberg",
+      "tk": "44",
+      "raw": "402026093008226       Rhein-Neckar-Kreis                                Heidelberg                                        44      "
+    },
+    {
+      "key": "08231",
+      "name": "Pforzheim, Stadtkreis",
+      "sitz": "Pforzheim",
+      "tk": "42",
+      "raw": "402026093008231       Pforzheim, Stadtkreis                             Pforzheim                                         42      "
+    },
+    {
+      "key": "08235",
+      "name": "Calw",
+      "sitz": "Calw",
+      "tk": "44",
+      "raw": "402026093008235       Calw                                              Calw                                              44      "
+    },
+    {
+      "key": "08236",
+      "name": "Enzkreis",
+      "sitz": "Pforzheim",
+      "tk": "44",
+      "raw": "402026093008236       Enzkreis                                          Pforzheim                                         44      "
+    },
+    {
+      "key": "08237",
+      "name": "Freudenstadt",
+      "sitz": "Freudenstadt",
+      "tk": "44",
+      "raw": "402026093008237       Freudenstadt                                      Freudenstadt                                      44      "
+    },
+    {
+      "key": "08311",
+      "name": "Freiburg im Breisgau, Stadtkreis",
+      "sitz": "Freiburg im Breisgau",
+      "tk": "42",
+      "raw": "402026093008311       Freiburg im Breisgau, Stadtkreis                  Freiburg im Breisgau                              42      "
+    },
+    {
+      "key": "08315",
+      "name": "Breisgau-Hochschwarzwald",
+      "sitz": "Freiburg im Breisgau",
+      "tk": "44",
+      "raw": "402026093008315       Breisgau-Hochschwarzwald                          Freiburg im Breisgau                              44      "
+    },
+    {
+      "key": "08316",
+      "name": "Emmendingen",
+      "sitz": "Emmendingen",
+      "tk": "44",
+      "raw": "402026093008316       Emmendingen                                       Emmendingen                                       44      "
+    },
+    {
+      "key": "08317",
+      "name": "Ortenaukreis",
+      "sitz": "Offenburg",
+      "tk": "44",
+      "raw": "402026093008317       Ortenaukreis                                      Offenburg                                         44      "
+    },
+    {
+      "key": "08325",
+      "name": "Rottweil",
+      "sitz": "Rottweil",
+      "tk": "44",
+      "raw": "402026093008325       Rottweil                                          Rottweil                                          44      "
+    },
+    {
+      "key": "08326",
+      "name": "Schwarzwald-Baar-Kreis",
+      "sitz": "Villingen-Schwenningen",
+      "tk": "44",
+      "raw": "402026093008326       Schwarzwald-Baar-Kreis                            Villingen-Schwenningen                            44      "
+    },
+    {
+      "key": "08327",
+      "name": "Tuttlingen",
+      "sitz": "Tuttlingen",
+      "tk": "44",
+      "raw": "402026093008327       Tuttlingen                                        Tuttlingen                                        44      "
+    },
+    {
+      "key": "08335",
+      "name": "Konstanz",
+      "sitz": "Konstanz",
+      "tk": "44",
+      "raw": "402026093008335       Konstanz                                          Konstanz                                          44      "
+    },
+    {
+      "key": "08336",
+      "name": "Lörrach",
+      "sitz": "Lörrach",
+      "tk": "44",
+      "raw": "402026093008336       Lörrach                                           Lörrach                                           44      "
+    },
+    {
+      "key": "08337",
+      "name": "Waldshut",
+      "sitz": "Waldshut-Tiengen",
+      "tk": "44",
+      "raw": "402026093008337       Waldshut                                          Waldshut-Tiengen                                  44      "
+    },
+    {
+      "key": "08415",
+      "name": "Reutlingen",
+      "sitz": "Reutlingen",
+      "tk": "44",
+      "raw": "402026093008415       Reutlingen                                        Reutlingen                                        44      "
+    },
+    {
+      "key": "08416",
+      "name": "Tübingen",
+      "sitz": "Tübingen",
+      "tk": "44",
+      "raw": "402026093008416       Tübingen                                          Tübingen                                          44      "
+    },
+    {
+      "key": "08417",
+      "name": "Zollernalbkreis",
+      "sitz": "Balingen",
+      "tk": "44",
+      "raw": "402026093008417       Zollernalbkreis                                   Balingen                                          44      "
+    },
+    {
+      "key": "08421",
+      "name": "Ulm, Stadtkreis",
+      "sitz": "Ulm",
+      "tk": "42",
+      "raw": "402026093008421       Ulm, Stadtkreis                                   Ulm                                               42      "
+    },
+    {
+      "key": "08425",
+      "name": "Alb-Donau-Kreis",
+      "sitz": "Ulm",
+      "tk": "44",
+      "raw": "402026093008425       Alb-Donau-Kreis                                   Ulm                                               44      "
+    },
+    {
+      "key": "08426",
+      "name": "Biberach",
+      "sitz": "Biberach an der Riß",
+      "tk": "44",
+      "raw": "402026093008426       Biberach                                          Biberach an der Riß                               44      "
+    },
+    {
+      "key": "08435",
+      "name": "Bodenseekreis",
+      "sitz": "Friedrichshafen",
+      "tk": "44",
+      "raw": "402026093008435       Bodenseekreis                                     Friedrichshafen                                   44      "
+    },
+    {
+      "key": "08436",
+      "name": "Ravensburg",
+      "sitz": "Ravensburg",
+      "tk": "44",
+      "raw": "402026093008436       Ravensburg                                        Ravensburg                                        44      "
+    },
+    {
+      "key": "08437",
+      "name": "Sigmaringen",
+      "sitz": "Sigmaringen",
+      "tk": "44",
+      "raw": "402026093008437       Sigmaringen                                       Sigmaringen                                       44      "
+    },
+    {
+      "key": "09161",
+      "name": "Ingolstadt",
+      "sitz": "Ingolstadt",
+      "tk": "41",
+      "raw": "402026093009161       Ingolstadt                                        Ingolstadt                                        41      "
+    },
+    {
+      "key": "09162",
+      "name": "München, Landeshauptstadt",
+      "sitz": "München",
+      "tk": "41",
+      "raw": "402026093009162       München, Landeshauptstadt                         München                                           41      "
+    },
+    {
+      "key": "09163",
+      "name": "Rosenheim",
+      "sitz": "Rosenheim",
+      "tk": "41",
+      "raw": "402026093009163       Rosenheim                                         Rosenheim                                         41      "
+    },
+    {
+      "key": "09171",
+      "name": "Altötting",
+      "sitz": "Altötting",
+      "tk": "44",
+      "raw": "402026093009171       Altötting                                         Altötting                                         44      "
+    },
+    {
+      "key": "09172",
+      "name": "Berchtesgadener Land",
+      "sitz": "Bad Reichenhall",
+      "tk": "44",
+      "raw": "402026093009172       Berchtesgadener Land                              Bad Reichenhall                                   44      "
+    },
+    {
+      "key": "09173",
+      "name": "Bad Tölz-Wolfratshausen",
+      "sitz": "Bad Tölz",
+      "tk": "44",
+      "raw": "402026093009173       Bad Tölz-Wolfratshausen                           Bad Tölz                                          44      "
+    },
+    {
+      "key": "09174",
+      "name": "Dachau",
+      "sitz": "Dachau",
+      "tk": "44",
+      "raw": "402026093009174       Dachau                                            Dachau                                            44      "
+    },
+    {
+      "key": "09175",
+      "name": "Ebersberg",
+      "sitz": "Ebersberg",
+      "tk": "44",
+      "raw": "402026093009175       Ebersberg                                         Ebersberg                                         44      "
+    },
+    {
+      "key": "09176",
+      "name": "Eichstätt",
+      "sitz": "Eichstätt",
+      "tk": "44",
+      "raw": "402026093009176       Eichstätt                                         Eichstätt                                         44      "
+    },
+    {
+      "key": "09177",
+      "name": "Erding",
+      "sitz": "Erding",
+      "tk": "44",
+      "raw": "402026093009177       Erding                                            Erding                                            44      "
+    },
+    {
+      "key": "09178",
+      "name": "Freising",
+      "sitz": "Freising",
+      "tk": "44",
+      "raw": "402026093009178       Freising                                          Freising                                          44      "
+    },
+    {
+      "key": "09179",
+      "name": "Fürstenfeldbruck",
+      "sitz": "Fürstenfeldbruck",
+      "tk": "44",
+      "raw": "402026093009179       Fürstenfeldbruck                                  Fürstenfeldbruck                                  44      "
+    },
+    {
+      "key": "09180",
+      "name": "Garmisch-Partenkirchen",
+      "sitz": "Garmisch-Partenkirchen",
+      "tk": "44",
+      "raw": "402026093009180       Garmisch-Partenkirchen                            Garmisch-Partenkirchen                            44      "
+    },
+    {
+      "key": "09181",
+      "name": "Landsberg am Lech",
+      "sitz": "Landsberg am Lech",
+      "tk": "44",
+      "raw": "402026093009181       Landsberg am Lech                                 Landsberg am Lech                                 44      "
+    },
+    {
+      "key": "09182",
+      "name": "Miesbach",
+      "sitz": "Miesbach",
+      "tk": "44",
+      "raw": "402026093009182       Miesbach                                          Miesbach                                          44      "
+    },
+    {
+      "key": "09183",
+      "name": "Mühldorf a.Inn",
+      "sitz": "Mühldorf a.Inn",
+      "tk": "44",
+      "raw": "402026093009183       Mühldorf a.Inn                                    Mühldorf a.Inn                                    44      "
+    },
+    {
+      "key": "09184",
+      "name": "München",
+      "sitz": "München",
+      "tk": "44",
+      "raw": "402026093009184       München                                           München                                           44      "
+    },
+    {
+      "key": "09185",
+      "name": "Neuburg-Schrobenhausen",
+      "sitz": "Neuburg a.d.Donau",
+      "tk": "44",
+      "raw": "402026093009185       Neuburg-Schrobenhausen                            Neuburg a.d.Donau                                 44      "
+    },
+    {
+      "key": "09186",
+      "name": "Pfaffenhofen a.d.Ilm",
+      "sitz": "Pfaffenhofen a.d.Ilm",
+      "tk": "44",
+      "raw": "402026093009186       Pfaffenhofen a.d.Ilm                              Pfaffenhofen a.d.Ilm                              44      "
+    },
+    {
+      "key": "09187",
+      "name": "Rosenheim",
+      "sitz": "Rosenheim",
+      "tk": "44",
+      "raw": "402026093009187       Rosenheim                                         Rosenheim                                         44      "
+    },
+    {
+      "key": "09188",
+      "name": "Starnberg",
+      "sitz": "Starnberg",
+      "tk": "44",
+      "raw": "402026093009188       Starnberg                                         Starnberg                                         44      "
+    },
+    {
+      "key": "09189",
+      "name": "Traunstein",
+      "sitz": "Traunstein",
+      "tk": "44",
+      "raw": "402026093009189       Traunstein                                        Traunstein                                        44      "
+    },
+    {
+      "key": "09190",
+      "name": "Weilheim-Schongau",
+      "sitz": "Weilheim i.OB",
+      "tk": "44",
+      "raw": "402026093009190       Weilheim-Schongau                                 Weilheim i.OB                                     44      "
+    },
+    {
+      "key": "09261",
+      "name": "Landshut",
+      "sitz": "Landshut",
+      "tk": "41",
+      "raw": "402026093009261       Landshut                                          Landshut                                          41      "
+    },
+    {
+      "key": "09262",
+      "name": "Passau",
+      "sitz": "Passau",
+      "tk": "41",
+      "raw": "402026093009262       Passau                                            Passau                                            41      "
+    },
+    {
+      "key": "09263",
+      "name": "Straubing",
+      "sitz": "Straubing",
+      "tk": "41",
+      "raw": "402026093009263       Straubing                                         Straubing                                         41      "
+    },
+    {
+      "key": "09271",
+      "name": "Deggendorf",
+      "sitz": "Deggendorf",
+      "tk": "44",
+      "raw": "402026093009271       Deggendorf                                        Deggendorf                                        44      "
+    },
+    {
+      "key": "09272",
+      "name": "Freyung-Grafenau",
+      "sitz": "Freyung",
+      "tk": "44",
+      "raw": "402026093009272       Freyung-Grafenau                                  Freyung                                           44      "
+    },
+    {
+      "key": "09273",
+      "name": "Kelheim",
+      "sitz": "Kelheim",
+      "tk": "44",
+      "raw": "402026093009273       Kelheim                                           Kelheim                                           44      "
+    },
+    {
+      "key": "09274",
+      "name": "Landshut",
+      "sitz": "Landshut",
+      "tk": "44",
+      "raw": "402026093009274       Landshut                                          Landshut                                          44      "
+    },
+    {
+      "key": "09275",
+      "name": "Passau",
+      "sitz": "Passau",
+      "tk": "44",
+      "raw": "402026093009275       Passau                                            Passau                                            44      "
+    },
+    {
+      "key": "09276",
+      "name": "Regen",
+      "sitz": "Regen",
+      "tk": "44",
+      "raw": "402026093009276       Regen                                             Regen                                             44      "
+    },
+    {
+      "key": "09277",
+      "name": "Rottal-Inn",
+      "sitz": "Pfarrkirchen",
+      "tk": "44",
+      "raw": "402026093009277       Rottal-Inn                                        Pfarrkirchen                                      44      "
+    },
+    {
+      "key": "09278",
+      "name": "Straubing-Bogen",
+      "sitz": "Straubing",
+      "tk": "44",
+      "raw": "402026093009278       Straubing-Bogen                                   Straubing                                         44      "
+    },
+    {
+      "key": "09279",
+      "name": "Dingolfing-Landau",
+      "sitz": "Dingolfing",
+      "tk": "44",
+      "raw": "402026093009279       Dingolfing-Landau                                 Dingolfing                                        44      "
+    },
+    {
+      "key": "09361",
+      "name": "Amberg",
+      "sitz": "Amberg",
+      "tk": "41",
+      "raw": "402026093009361       Amberg                                            Amberg                                            41      "
+    },
+    {
+      "key": "09362",
+      "name": "Regensburg",
+      "sitz": "Regensburg",
+      "tk": "41",
+      "raw": "402026093009362       Regensburg                                        Regensburg                                        41      "
+    },
+    {
+      "key": "09363",
+      "name": "Weiden i.d.OPf.",
+      "sitz": "Weiden i.d.OPf.",
+      "tk": "41",
+      "raw": "402026093009363       Weiden i.d.OPf.                                   Weiden i.d.OPf.                                   41      "
+    },
+    {
+      "key": "09371",
+      "name": "Amberg-Sulzbach",
+      "sitz": "Amberg",
+      "tk": "44",
+      "raw": "402026093009371       Amberg-Sulzbach                                   Amberg                                            44      "
+    },
+    {
+      "key": "09372",
+      "name": "Cham",
+      "sitz": "Cham",
+      "tk": "44",
+      "raw": "402026093009372       Cham                                              Cham                                              44      "
+    },
+    {
+      "key": "09373",
+      "name": "Neumarkt i.d.OPf.",
+      "sitz": "Neumarkt i.d.OPf.",
+      "tk": "44",
+      "raw": "402026093009373       Neumarkt i.d.OPf.                                 Neumarkt i.d.OPf.                                 44      "
+    },
+    {
+      "key": "09374",
+      "name": "Neustadt a.d.Waldnaab",
+      "sitz": "Neustadt a.d.Waldnaab",
+      "tk": "44",
+      "raw": "402026093009374       Neustadt a.d.Waldnaab                             Neustadt a.d.Waldnaab                             44      "
+    },
+    {
+      "key": "09375",
+      "name": "Regensburg",
+      "sitz": "Regensburg",
+      "tk": "44",
+      "raw": "402026093009375       Regensburg                                        Regensburg                                        44      "
+    },
+    {
+      "key": "09376",
+      "name": "Schwandorf",
+      "sitz": "Schwandorf",
+      "tk": "44",
+      "raw": "402026093009376       Schwandorf                                        Schwandorf                                        44      "
+    },
+    {
+      "key": "09377",
+      "name": "Tirschenreuth",
+      "sitz": "Tirschenreuth",
+      "tk": "44",
+      "raw": "402026093009377       Tirschenreuth                                     Tirschenreuth                                     44      "
+    },
+    {
+      "key": "09461",
+      "name": "Bamberg",
+      "sitz": "Bamberg",
+      "tk": "41",
+      "raw": "402026093009461       Bamberg                                           Bamberg                                           41      "
+    },
+    {
+      "key": "09462",
+      "name": "Bayreuth",
+      "sitz": "Bayreuth",
+      "tk": "41",
+      "raw": "402026093009462       Bayreuth                                          Bayreuth                                          41      "
+    },
+    {
+      "key": "09463",
+      "name": "Coburg",
+      "sitz": "Coburg",
+      "tk": "41",
+      "raw": "402026093009463       Coburg                                            Coburg                                            41      "
+    },
+    {
+      "key": "09464",
+      "name": "Hof",
+      "sitz": "Hof",
+      "tk": "41",
+      "raw": "402026093009464       Hof                                               Hof                                               41      "
+    },
+    {
+      "key": "09471",
+      "name": "Bamberg",
+      "sitz": "Bamberg",
+      "tk": "44",
+      "raw": "402026093009471       Bamberg                                           Bamberg                                           44      "
+    },
+    {
+      "key": "09472",
+      "name": "Bayreuth",
+      "sitz": "Bayreuth",
+      "tk": "44",
+      "raw": "402026093009472       Bayreuth                                          Bayreuth                                          44      "
+    },
+    {
+      "key": "09473",
+      "name": "Coburg",
+      "sitz": "Coburg",
+      "tk": "44",
+      "raw": "402026093009473       Coburg                                            Coburg                                            44      "
+    },
+    {
+      "key": "09474",
+      "name": "Forchheim",
+      "sitz": "Forchheim",
+      "tk": "44",
+      "raw": "402026093009474       Forchheim                                         Forchheim                                         44      "
+    },
+    {
+      "key": "09475",
+      "name": "Hof",
+      "sitz": "Hof",
+      "tk": "44",
+      "raw": "402026093009475       Hof                                               Hof                                               44      "
+    },
+    {
+      "key": "09476",
+      "name": "Kronach",
+      "sitz": "Kronach",
+      "tk": "44",
+      "raw": "402026093009476       Kronach                                           Kronach                                           44      "
+    },
+    {
+      "key": "09477",
+      "name": "Kulmbach",
+      "sitz": "Kulmbach",
+      "tk": "44",
+      "raw": "402026093009477       Kulmbach                                          Kulmbach                                          44      "
+    },
+    {
+      "key": "09478",
+      "name": "Lichtenfels",
+      "sitz": "Lichtenfels",
+      "tk": "44",
+      "raw": "402026093009478       Lichtenfels                                       Lichtenfels                                       44      "
+    },
+    {
+      "key": "09479",
+      "name": "Wunsiedel i.Fichtelgebirge",
+      "sitz": "Wunsiedel",
+      "tk": "44",
+      "raw": "402026093009479       Wunsiedel i.Fichtelgebirge                        Wunsiedel                                         44      "
+    },
+    {
+      "key": "09561",
+      "name": "Ansbach",
+      "sitz": "Ansbach",
+      "tk": "41",
+      "raw": "402026093009561       Ansbach                                           Ansbach                                           41      "
+    },
+    {
+      "key": "09562",
+      "name": "Erlangen",
+      "sitz": "Erlangen",
+      "tk": "41",
+      "raw": "402026093009562       Erlangen                                          Erlangen                                          41      "
+    },
+    {
+      "key": "09563",
+      "name": "Fürth",
+      "sitz": "Fürth",
+      "tk": "41",
+      "raw": "402026093009563       Fürth                                             Fürth                                             41      "
+    },
+    {
+      "key": "09564",
+      "name": "Nürnberg",
+      "sitz": "Nürnberg",
+      "tk": "41",
+      "raw": "402026093009564       Nürnberg                                          Nürnberg                                          41      "
+    },
+    {
+      "key": "09565",
+      "name": "Schwabach",
+      "sitz": "Schwabach",
+      "tk": "41",
+      "raw": "402026093009565       Schwabach                                         Schwabach                                         41      "
+    },
+    {
+      "key": "09571",
+      "name": "Ansbach",
+      "sitz": "Ansbach",
+      "tk": "44",
+      "raw": "402026093009571       Ansbach                                           Ansbach                                           44      "
+    },
+    {
+      "key": "09572",
+      "name": "Erlangen-Höchstadt",
+      "sitz": "Erlangen",
+      "tk": "44",
+      "raw": "402026093009572       Erlangen-Höchstadt                                Erlangen                                          44      "
+    },
+    {
+      "key": "09573",
+      "name": "Fürth",
+      "sitz": "Zirndorf",
+      "tk": "44",
+      "raw": "402026093009573       Fürth                                             Zirndorf                                          44      "
+    },
+    {
+      "key": "09574",
+      "name": "Nürnberger Land",
+      "sitz": "Lauf a.d.Pegnitz",
+      "tk": "44",
+      "raw": "402026093009574       Nürnberger Land                                   Lauf a.d.Pegnitz                                  44      "
+    },
+    {
+      "key": "09575",
+      "name": "Neustadt a.d.Aisch-Bad Windsheim",
+      "sitz": "Neustadt a.d.Aisch",
+      "tk": "44",
+      "raw": "402026093009575       Neustadt a.d.Aisch-Bad Windsheim                  Neustadt a.d.Aisch                                44      "
+    },
+    {
+      "key": "09576",
+      "name": "Roth",
+      "sitz": "Roth",
+      "tk": "44",
+      "raw": "402026093009576       Roth                                              Roth                                              44      "
+    },
+    {
+      "key": "09577",
+      "name": "Weißenburg-Gunzenhausen",
+      "sitz": "Weißenburg i.Bay.",
+      "tk": "44",
+      "raw": "402026093009577       Weißenburg-Gunzenhausen                           Weißenburg i.Bay.                                 44      "
+    },
+    {
+      "key": "09661",
+      "name": "Aschaffenburg",
+      "sitz": "Aschaffenburg",
+      "tk": "41",
+      "raw": "402026093009661       Aschaffenburg                                     Aschaffenburg                                     41      "
+    },
+    {
+      "key": "09662",
+      "name": "Schweinfurt",
+      "sitz": "Schweinfurt",
+      "tk": "41",
+      "raw": "402026093009662       Schweinfurt                                       Schweinfurt                                       41      "
+    },
+    {
+      "key": "09663",
+      "name": "Würzburg",
+      "sitz": "Würzburg",
+      "tk": "41",
+      "raw": "402026093009663       Würzburg                                          Würzburg                                          41      "
+    },
+    {
+      "key": "09671",
+      "name": "Aschaffenburg",
+      "sitz": "Aschaffenburg",
+      "tk": "44",
+      "raw": "402026093009671       Aschaffenburg                                     Aschaffenburg                                     44      "
+    },
+    {
+      "key": "09672",
+      "name": "Bad Kissingen",
+      "sitz": "Bad Kissingen",
+      "tk": "44",
+      "raw": "402026093009672       Bad Kissingen                                     Bad Kissingen                                     44      "
+    },
+    {
+      "key": "09673",
+      "name": "Rhön-Grabfeld",
+      "sitz": "Bad Neustadt a.d.Saale",
+      "tk": "44",
+      "raw": "402026093009673       Rhön-Grabfeld                                     Bad Neustadt a.d.Saale                            44      "
+    },
+    {
+      "key": "09674",
+      "name": "Haßberge",
+      "sitz": "Haßfurt",
+      "tk": "44",
+      "raw": "402026093009674       Haßberge                                          Haßfurt                                           44      "
+    },
+    {
+      "key": "09675",
+      "name": "Kitzingen",
+      "sitz": "Kitzingen",
+      "tk": "44",
+      "raw": "402026093009675       Kitzingen                                         Kitzingen                                         44      "
+    },
+    {
+      "key": "09676",
+      "name": "Miltenberg",
+      "sitz": "Miltenberg",
+      "tk": "44",
+      "raw": "402026093009676       Miltenberg                                        Miltenberg                                        44      "
+    },
+    {
+      "key": "09677",
+      "name": "Main-Spessart",
+      "sitz": "Karlstadt",
+      "tk": "44",
+      "raw": "402026093009677       Main-Spessart                                     Karlstadt                                         44      "
+    },
+    {
+      "key": "09678",
+      "name": "Schweinfurt",
+      "sitz": "Schweinfurt",
+      "tk": "44",
+      "raw": "402026093009678       Schweinfurt                                       Schweinfurt                                       44      "
+    },
+    {
+      "key": "09679",
+      "name": "Würzburg",
+      "sitz": "Würzburg",
+      "tk": "44",
+      "raw": "402026093009679       Würzburg                                          Würzburg                                          44      "
+    },
+    {
+      "key": "09761",
+      "name": "Augsburg",
+      "sitz": "Augsburg",
+      "tk": "41",
+      "raw": "402026093009761       Augsburg                                          Augsburg                                          41      "
+    },
+    {
+      "key": "09762",
+      "name": "Kaufbeuren",
+      "sitz": "Kaufbeuren",
+      "tk": "41",
+      "raw": "402026093009762       Kaufbeuren                                        Kaufbeuren                                        41      "
+    },
+    {
+      "key": "09763",
+      "name": "Kempten (Allgäu)",
+      "sitz": "Kempten (Allgäu)",
+      "tk": "41",
+      "raw": "402026093009763       Kempten (Allgäu)                                  Kempten (Allgäu)                                  41      "
+    },
+    {
+      "key": "09764",
+      "name": "Memmingen",
+      "sitz": "Memmingen",
+      "tk": "41",
+      "raw": "402026093009764       Memmingen                                         Memmingen                                         41      "
+    },
+    {
+      "key": "09771",
+      "name": "Aichach-Friedberg",
+      "sitz": "Aichach",
+      "tk": "44",
+      "raw": "402026093009771       Aichach-Friedberg                                 Aichach                                           44      "
+    },
+    {
+      "key": "09772",
+      "name": "Augsburg",
+      "sitz": "Augsburg",
+      "tk": "44",
+      "raw": "402026093009772       Augsburg                                          Augsburg                                          44      "
+    },
+    {
+      "key": "09773",
+      "name": "Dillingen a.d.Donau",
+      "sitz": "Dillingen a.d.Donau",
+      "tk": "44",
+      "raw": "402026093009773       Dillingen a.d.Donau                               Dillingen a.d.Donau                               44      "
+    },
+    {
+      "key": "09774",
+      "name": "Günzburg",
+      "sitz": "Günzburg",
+      "tk": "44",
+      "raw": "402026093009774       Günzburg                                          Günzburg                                          44      "
+    },
+    {
+      "key": "09775",
+      "name": "Neu-Ulm",
+      "sitz": "Neu-Ulm",
+      "tk": "44",
+      "raw": "402026093009775       Neu-Ulm                                           Neu-Ulm                                           44      "
+    },
+    {
+      "key": "09776",
+      "name": "Lindau (Bodensee)",
+      "sitz": "Lindau (Bodensee)",
+      "tk": "44",
+      "raw": "402026093009776       Lindau (Bodensee)                                 Lindau (Bodensee)                                 44      "
+    },
+    {
+      "key": "09777",
+      "name": "Ostallgäu",
+      "sitz": "Marktoberdorf",
+      "tk": "44",
+      "raw": "402026093009777       Ostallgäu                                         Marktoberdorf                                     44      "
+    },
+    {
+      "key": "09778",
+      "name": "Unterallgäu",
+      "sitz": "Mindelheim",
+      "tk": "44",
+      "raw": "402026093009778       Unterallgäu                                       Mindelheim                                        44      "
+    },
+    {
+      "key": "09779",
+      "name": "Donau-Ries",
+      "sitz": "Donauwörth",
+      "tk": "44",
+      "raw": "402026093009779       Donau-Ries                                        Donauwörth                                        44      "
+    },
+    {
+      "key": "09780",
+      "name": "Oberallgäu",
+      "sitz": "Sonthofen",
+      "tk": "44",
+      "raw": "402026093009780       Oberallgäu                                        Sonthofen                                         44      "
+    },
+    {
+      "key": "10041",
+      "name": "Regionalverband Saarbrücken",
+      "sitz": "Saarbrücken, Landeshauptstadt",
+      "tk": "45",
+      "raw": "402026093010041       Regionalverband Saarbrücken                       Saarbrücken, Landeshauptstadt                     45      "
+    },
+    {
+      "key": "10042",
+      "name": "Merzig-Wadern",
+      "sitz": "Merzig, Kreisstadt",
+      "tk": "44",
+      "raw": "402026093010042       Merzig-Wadern                                     Merzig, Kreisstadt                                44      "
+    },
+    {
+      "key": "10043",
+      "name": "Neunkirchen",
+      "sitz": "Ottweiler",
+      "tk": "44",
+      "raw": "402026093010043       Neunkirchen                                       Ottweiler                                         44      "
+    },
+    {
+      "key": "10044",
+      "name": "Saarlouis",
+      "sitz": "Saarlouis, Kreisstadt",
+      "tk": "44",
+      "raw": "402026093010044       Saarlouis                                         Saarlouis, Kreisstadt                             44      "
+    },
+    {
+      "key": "10045",
+      "name": "Saarpfalz-Kreis",
+      "sitz": "Homburg, Kreisstadt",
+      "tk": "44",
+      "raw": "402026093010045       Saarpfalz-Kreis                                   Homburg, Kreisstadt                               44      "
+    },
+    {
+      "key": "10046",
+      "name": "St. Wendel",
+      "sitz": "St. Wendel, Kreisstadt",
+      "tk": "44",
+      "raw": "402026093010046       St. Wendel                                        St. Wendel, Kreisstadt                            44      "
+    },
+    {
+      "key": "11000",
+      "name": "Berlin, Stadt",
+      "sitz": "Berlin",
+      "tk": "41",
+      "raw": "402026093011000       Berlin, Stadt                                     Berlin                                            41      "
+    },
+    {
+      "key": "12051",
+      "name": "Brandenburg an der Havel, Stadt",
+      "sitz": "Brandenburg an der Havel",
+      "tk": "41",
+      "raw": "402026093012051       Brandenburg an der Havel, Stadt                   Brandenburg an der Havel                          41      "
+    },
+    {
+      "key": "12052",
+      "name": "Cottbus, Stadt",
+      "sitz": "Cottbus",
+      "tk": "41",
+      "raw": "402026093012052       Cottbus, Stadt                                    Cottbus                                           41      "
+    },
+    {
+      "key": "12053",
+      "name": "Frankfurt (Oder), Stadt",
+      "sitz": "Frankfurt (Oder)",
+      "tk": "41",
+      "raw": "402026093012053       Frankfurt (Oder), Stadt                           Frankfurt (Oder)                                  41      "
+    },
+    {
+      "key": "12054",
+      "name": "Potsdam, Stadt",
+      "sitz": "Potsdam",
+      "tk": "41",
+      "raw": "402026093012054       Potsdam, Stadt                                    Potsdam                                           41      "
+    },
+    {
+      "key": "12060",
+      "name": "Barnim",
+      "sitz": "Eberswalde",
+      "tk": "44",
+      "raw": "402026093012060       Barnim                                            Eberswalde                                        44      "
+    },
+    {
+      "key": "12061",
+      "name": "Dahme-Spreewald",
+      "sitz": "Lübben(Spreewald)",
+      "tk": "44",
+      "raw": "402026093012061       Dahme-Spreewald                                   Lübben(Spreewald)                                 44      "
+    },
+    {
+      "key": "12062",
+      "name": "Elbe-Elster",
+      "sitz": "Herzberg/Elster",
+      "tk": "44",
+      "raw": "402026093012062       Elbe-Elster                                       Herzberg/Elster                                   44      "
+    },
+    {
+      "key": "12063",
+      "name": "Havelland",
+      "sitz": "Rathenow",
+      "tk": "44",
+      "raw": "402026093012063       Havelland                                         Rathenow                                          44      "
+    },
+    {
+      "key": "12064",
+      "name": "Märkisch-Oderland",
+      "sitz": "Seelow",
+      "tk": "44",
+      "raw": "402026093012064       Märkisch-Oderland                                 Seelow                                            44      "
+    },
+    {
+      "key": "12065",
+      "name": "Oberhavel",
+      "sitz": "Oranienburg",
+      "tk": "44",
+      "raw": "402026093012065       Oberhavel                                         Oranienburg                                       44      "
+    },
+    {
+      "key": "12066",
+      "name": "Oberspreewald-Lausitz",
+      "sitz": "Senftenberg",
+      "tk": "44",
+      "raw": "402026093012066       Oberspreewald-Lausitz                             Senftenberg                                       44      "
+    },
+    {
+      "key": "12067",
+      "name": "Oder-Spree",
+      "sitz": "Beeskow",
+      "tk": "44",
+      "raw": "402026093012067       Oder-Spree                                        Beeskow                                           44      "
+    },
+    {
+      "key": "12068",
+      "name": "Ostprignitz-Ruppin",
+      "sitz": "Neuruppin",
+      "tk": "44",
+      "raw": "402026093012068       Ostprignitz-Ruppin                                Neuruppin                                         44      "
+    },
+    {
+      "key": "12069",
+      "name": "Potsdam-Mittelmark",
+      "sitz": "Bad Belzig",
+      "tk": "44",
+      "raw": "402026093012069       Potsdam-Mittelmark                                Bad Belzig                                        44      "
+    },
+    {
+      "key": "12070",
+      "name": "Prignitz",
+      "sitz": "Perleberg",
+      "tk": "44",
+      "raw": "402026093012070       Prignitz                                          Perleberg                                         44      "
+    },
+    {
+      "key": "12071",
+      "name": "Spree-Neiße",
+      "sitz": "Forst(Lausitz)",
+      "tk": "44",
+      "raw": "402026093012071       Spree-Neiße                                       Forst(Lausitz)                                    44      "
+    },
+    {
+      "key": "12072",
+      "name": "Teltow-Fläming",
+      "sitz": "Luckenwalde",
+      "tk": "44",
+      "raw": "402026093012072       Teltow-Fläming                                    Luckenwalde                                       44      "
+    },
+    {
+      "key": "12073",
+      "name": "Uckermark",
+      "sitz": "Prenzlau",
+      "tk": "44",
+      "raw": "402026093012073       Uckermark                                         Prenzlau                                          44      "
+    },
+    {
+      "key": "13003",
+      "name": "Rostock",
+      "sitz": "Rostock",
+      "tk": "41",
+      "raw": "402026093013003       Rostock                                           Rostock                                           41      "
+    },
+    {
+      "key": "13004",
+      "name": "Schwerin",
+      "sitz": "Schwerin",
+      "tk": "41",
+      "raw": "402026093013004       Schwerin                                          Schwerin                                          41      "
+    },
+    {
+      "key": "13071",
+      "name": "Mecklenburgische Seenplatte",
+      "sitz": "Neubrandenburg",
+      "tk": "44",
+      "raw": "402026093013071       Mecklenburgische Seenplatte                       Neubrandenburg                                    44      "
+    },
+    {
+      "key": "13072",
+      "name": "Landkreis Rostock",
+      "sitz": "Güstrow",
+      "tk": "44",
+      "raw": "402026093013072       Landkreis Rostock                                 Güstrow                                           44      "
+    },
+    {
+      "key": "13073",
+      "name": "Vorpommern-Rügen",
+      "sitz": "Stralsund",
+      "tk": "44",
+      "raw": "402026093013073       Vorpommern-Rügen                                  Stralsund                                         44      "
+    },
+    {
+      "key": "13074",
+      "name": "Nordwestmecklenburg",
+      "sitz": "Wismar",
+      "tk": "44",
+      "raw": "402026093013074       Nordwestmecklenburg                               Wismar                                            44      "
+    },
+    {
+      "key": "13075",
+      "name": "Vorpommern-Greifswald",
+      "sitz": "Greifswald",
+      "tk": "44",
+      "raw": "402026093013075       Vorpommern-Greifswald                             Greifswald                                        44      "
+    },
+    {
+      "key": "13076",
+      "name": "Ludwigslust-Parchim",
+      "sitz": "Schwerin",
+      "tk": "44",
+      "raw": "402026093013076       Ludwigslust-Parchim                               Schwerin                                          44      "
+    },
+    {
+      "key": "14511",
+      "name": "Chemnitz, Stadt",
+      "sitz": "Chemnitz",
+      "tk": "41",
+      "raw": "402026093014511       Chemnitz, Stadt                                   Chemnitz                                          41      "
+    },
+    {
+      "key": "14521",
+      "name": "Erzgebirgskreis",
+      "sitz": "Annaberg-Buchholz",
+      "tk": "44",
+      "raw": "402026093014521       Erzgebirgskreis                                   Annaberg-Buchholz                                 44      "
+    },
+    {
+      "key": "14522",
+      "name": "Mittelsachsen",
+      "sitz": "Freiberg",
+      "tk": "44",
+      "raw": "402026093014522       Mittelsachsen                                     Freiberg                                          44      "
+    },
+    {
+      "key": "14523",
+      "name": "Vogtlandkreis",
+      "sitz": "Plauen",
+      "tk": "44",
+      "raw": "402026093014523       Vogtlandkreis                                     Plauen                                            44      "
+    },
+    {
+      "key": "14524",
+      "name": "Zwickau",
+      "sitz": "Zwickau",
+      "tk": "44",
+      "raw": "402026093014524       Zwickau                                           Zwickau                                           44      "
+    },
+    {
+      "key": "14612",
+      "name": "Dresden, Stadt",
+      "sitz": "Dresden",
+      "tk": "41",
+      "raw": "402026093014612       Dresden, Stadt                                    Dresden                                           41      "
+    },
+    {
+      "key": "14625",
+      "name": "Bautzen",
+      "sitz": "Bautzen",
+      "tk": "44",
+      "raw": "402026093014625       Bautzen                                           Bautzen                                           44      "
+    },
+    {
+      "key": "14626",
+      "name": "Görlitz",
+      "sitz": "Görlitz",
+      "tk": "44",
+      "raw": "402026093014626       Görlitz                                           Görlitz                                           44      "
+    },
+    {
+      "key": "14627",
+      "name": "Meißen",
+      "sitz": "Meißen",
+      "tk": "44",
+      "raw": "402026093014627       Meißen                                            Meißen                                            44      "
+    },
+    {
+      "key": "14628",
+      "name": "Sächsische Schweiz-Osterzgebirge",
+      "sitz": "Pirna",
+      "tk": "44",
+      "raw": "402026093014628       Sächsische Schweiz-Osterzgebirge                  Pirna                                             44      "
+    },
+    {
+      "key": "14713",
+      "name": "Leipzig, Stadt",
+      "sitz": "Leipzig",
+      "tk": "41",
+      "raw": "402026093014713       Leipzig, Stadt                                    Leipzig                                           41      "
+    },
+    {
+      "key": "14729",
+      "name": "Leipzig",
+      "sitz": "Borna",
+      "tk": "44",
+      "raw": "402026093014729       Leipzig                                           Borna                                             44      "
+    },
+    {
+      "key": "14730",
+      "name": "Nordsachsen",
+      "sitz": "Torgau",
+      "tk": "44",
+      "raw": "402026093014730       Nordsachsen                                       Torgau                                            44      "
+    },
+    {
+      "key": "15001",
+      "name": "Dessau-Roßlau, Stadt",
+      "sitz": "Dessau-Roßlau",
+      "tk": "41",
+      "raw": "402026093015001       Dessau-Roßlau, Stadt                              Dessau-Roßlau                                     41      "
+    },
+    {
+      "key": "15002",
+      "name": "Halle (Saale), Stadt",
+      "sitz": "Halle (Saale)",
+      "tk": "41",
+      "raw": "402026093015002       Halle (Saale), Stadt                              Halle (Saale)                                     41      "
+    },
+    {
+      "key": "15003",
+      "name": "Magdeburg, Landeshauptstadt",
+      "sitz": "Magdeburg",
+      "tk": "41",
+      "raw": "402026093015003       Magdeburg, Landeshauptstadt                       Magdeburg                                         41      "
+    },
+    {
+      "key": "15081",
+      "name": "Altmarkkreis Salzwedel",
+      "sitz": "Salzwedel",
+      "tk": "44",
+      "raw": "402026093015081       Altmarkkreis Salzwedel                            Salzwedel                                         44      "
+    },
+    {
+      "key": "15082",
+      "name": "Anhalt-Bitterfeld",
+      "sitz": "Köthen (Anhalt)",
+      "tk": "44",
+      "raw": "402026093015082       Anhalt-Bitterfeld                                 Köthen (Anhalt)                                   44      "
+    },
+    {
+      "key": "15083",
+      "name": "Börde",
+      "sitz": "Haldensleben",
+      "tk": "44",
+      "raw": "402026093015083       Börde                                             Haldensleben                                      44      "
+    },
+    {
+      "key": "15084",
+      "name": "Burgenlandkreis",
+      "sitz": "Naumburg (Saale)",
+      "tk": "44",
+      "raw": "402026093015084       Burgenlandkreis                                   Naumburg (Saale)                                  44      "
+    },
+    {
+      "key": "15085",
+      "name": "Harz",
+      "sitz": "Halberstadt",
+      "tk": "44",
+      "raw": "402026093015085       Harz                                              Halberstadt                                       44      "
+    },
+    {
+      "key": "15086",
+      "name": "Jerichower Land",
+      "sitz": "Burg",
+      "tk": "44",
+      "raw": "402026093015086       Jerichower Land                                   Burg                                              44      "
+    },
+    {
+      "key": "15087",
+      "name": "Mansfeld-Südharz",
+      "sitz": "Sangerhausen",
+      "tk": "44",
+      "raw": "402026093015087       Mansfeld-Südharz                                  Sangerhausen                                      44      "
+    },
+    {
+      "key": "15088",
+      "name": "Saalekreis",
+      "sitz": "Merseburg",
+      "tk": "44",
+      "raw": "402026093015088       Saalekreis                                        Merseburg                                         44      "
+    },
+    {
+      "key": "15089",
+      "name": "Salzlandkreis",
+      "sitz": "Bernburg (Saale)",
+      "tk": "44",
+      "raw": "402026093015089       Salzlandkreis                                     Bernburg (Saale)                                  44      "
+    },
+    {
+      "key": "15090",
+      "name": "Stendal",
+      "sitz": "Stendal",
+      "tk": "44",
+      "raw": "402026093015090       Stendal                                           Stendal                                           44      "
+    },
+    {
+      "key": "15091",
+      "name": "Wittenberg",
+      "sitz": "Lutherstadt Wittenberg",
+      "tk": "44",
+      "raw": "402026093015091       Wittenberg                                        Lutherstadt Wittenberg                            44      "
+    },
+    {
+      "key": "16051",
+      "name": "Erfurt, Stadt",
+      "sitz": "Erfurt",
+      "tk": "41",
+      "raw": "402026093016051       Erfurt, Stadt                                     Erfurt                                            41      "
+    },
+    {
+      "key": "16052",
+      "name": "Gera, Stadt",
+      "sitz": "Gera",
+      "tk": "41",
+      "raw": "402026093016052       Gera, Stadt                                       Gera                                              41      "
+    },
+    {
+      "key": "16053",
+      "name": "Jena, Stadt",
+      "sitz": "Jena",
+      "tk": "41",
+      "raw": "402026093016053       Jena, Stadt                                       Jena                                              41      "
+    },
+    {
+      "key": "16054",
+      "name": "Suhl, Stadt",
+      "sitz": "Suhl",
+      "tk": "41",
+      "raw": "402026093016054       Suhl, Stadt                                       Suhl                                              41      "
+    },
+    {
+      "key": "16055",
+      "name": "Weimar, Stadt",
+      "sitz": "Weimar",
+      "tk": "41",
+      "raw": "402026093016055       Weimar, Stadt                                     Weimar                                            41      "
+    },
+    {
+      "key": "16061",
+      "name": "Eichsfeld",
+      "sitz": "Heilbad Heiligenstadt",
+      "tk": "44",
+      "raw": "402026093016061       Eichsfeld                                         Heilbad Heiligenstadt                             44      "
+    },
+    {
+      "key": "16062",
+      "name": "Nordhausen",
+      "sitz": "Nordhausen",
+      "tk": "44",
+      "raw": "402026093016062       Nordhausen                                        Nordhausen                                        44      "
+    },
+    {
+      "key": "16063",
+      "name": "Wartburgkreis",
+      "sitz": "Bad Salzungen",
+      "tk": "44",
+      "raw": "402026093016063       Wartburgkreis                                     Bad Salzungen                                     44      "
+    },
+    {
+      "key": "16064",
+      "name": "Unstrut-Hainich-Kreis",
+      "sitz": "Mühlhausen/Thüringen",
+      "tk": "44",
+      "raw": "402026093016064       Unstrut-Hainich-Kreis                             Mühlhausen/Thüringen                              44      "
+    },
+    {
+      "key": "16065",
+      "name": "Kyffhäuserkreis",
+      "sitz": "Sondershausen",
+      "tk": "44",
+      "raw": "402026093016065       Kyffhäuserkreis                                   Sondershausen                                     44      "
+    },
+    {
+      "key": "16066",
+      "name": "Schmalkalden-Meiningen",
+      "sitz": "Meiningen",
+      "tk": "44",
+      "raw": "402026093016066       Schmalkalden-Meiningen                            Meiningen                                         44      "
+    },
+    {
+      "key": "16067",
+      "name": "Gotha",
+      "sitz": "Gotha/Thür.",
+      "tk": "44",
+      "raw": "402026093016067       Gotha                                             Gotha/Thür.                                       44      "
+    },
+    {
+      "key": "16068",
+      "name": "Sömmerda",
+      "sitz": "Sömmerda",
+      "tk": "44",
+      "raw": "402026093016068       Sömmerda                                          Sömmerda                                          44      "
+    },
+    {
+      "key": "16069",
+      "name": "Hildburghausen",
+      "sitz": "Hildburghausen",
+      "tk": "44",
+      "raw": "402026093016069       Hildburghausen                                    Hildburghausen                                    44      "
+    },
+    {
+      "key": "16070",
+      "name": "Ilm-Kreis",
+      "sitz": "Arnstadt",
+      "tk": "44",
+      "raw": "402026093016070       Ilm-Kreis                                         Arnstadt                                          44      "
+    },
+    {
+      "key": "16071",
+      "name": "Weimarer Land",
+      "sitz": "Apolda",
+      "tk": "44",
+      "raw": "402026093016071       Weimarer Land                                     Apolda                                            44      "
+    },
+    {
+      "key": "16072",
+      "name": "Sonneberg",
+      "sitz": "Sonneberg",
+      "tk": "44",
+      "raw": "402026093016072       Sonneberg                                         Sonneberg                                         44      "
+    },
+    {
+      "key": "16073",
+      "name": "Saalfeld-Rudolstadt",
+      "sitz": "Saalfeld/Saale",
+      "tk": "44",
+      "raw": "402026093016073       Saalfeld-Rudolstadt                               Saalfeld/Saale                                    44      "
+    },
+    {
+      "key": "16074",
+      "name": "Saale-Holzland-Kreis",
+      "sitz": "Eisenberg",
+      "tk": "44",
+      "raw": "402026093016074       Saale-Holzland-Kreis                              Eisenberg                                         44      "
+    },
+    {
+      "key": "16075",
+      "name": "Saale-Orla-Kreis",
+      "sitz": "Schleiz",
+      "tk": "44",
+      "raw": "402026093016075       Saale-Orla-Kreis                                  Schleiz                                           44      "
+    },
+    {
+      "key": "16076",
+      "name": "Greiz",
+      "sitz": "Greiz",
+      "tk": "44",
+      "raw": "402026093016076       Greiz                                             Greiz                                             44      "
+    },
+    {
+      "key": "16077",
+      "name": "Altenburger Land",
+      "sitz": "Altenburg",
+      "tk": "44",
+      "raw": "402026093016077       Altenburger Land                                  Altenburg                                         44      "
+    }
+  ],
+  "gemeindenCount": 10943
+}

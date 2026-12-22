@@ -1,0 +1,31 @@
+{
+  "frozenAt": "2026-12-21",
+  "rule": "incomplete target cities descending by municipality population of 31.12.2025, AGS tie-break; after batch1 (198 complete)",
+  "denominator": 369,
+  "completeBefore": 198,
+  "partialBefore": 0,
+  "withoutCardBefore": 171,
+  "note": "Poradie 'Wetzlar 06534014' v odovzdaní batch1 bolo preklep: 06534014 je Marburg-Biedenkopf; Wetzlar je 06532023 (54865) a nasleduje až ako 21.",
+  "selected": [
+    { "rank": 1, "ags": "06534014", "name": "Marburg, Universitätsstadt", "land": "Hessen", "population": 73571, "role": "district-seat", "kreis": "Marburg-Biedenkopf" },
+    { "rank": 2, "ags": "05962032", "name": "Lüdenscheid, Stadt", "land": "Nordrhein-Westfalen", "population": 70810, "role": "district-seat", "kreis": "Märkischer Kreis" },
+    { "rank": 3, "ags": "07138045", "name": "Neuwied, Stadt", "land": "Rheinland-Pfalz", "population": 67201, "role": "district-seat", "kreis": "Neuwied" },
+    { "rank": 4, "ags": "05758012", "name": "Herford, Hansestadt", "land": "Nordrhein-Westfalen", "population": 67074, "role": "district-seat", "kreis": "Herford" },
+    { "rank": 5, "ags": "03351006", "name": "Celle, Stadt", "land": "Niedersachsen", "population": 66930, "role": "district-seat", "kreis": "Celle" },
+    { "rank": 6, "ags": "06631009", "name": "Fulda, Stadt", "land": "Hessen", "population": 65755, "role": "district-seat", "kreis": "Fulda" },
+    { "rank": 7, "ags": "16055000", "name": "Weimar, Stadt", "land": "Thüringen", "population": 65566, "role": "independent", "kreis": "Weimar, Stadt" },
+    { "rank": 8, "ags": "14523320", "name": "Plauen, Stadt, Hochschulstadt", "land": "Sachsen", "population": 64893, "role": "district-seat", "kreis": "Vogtlandkreis" },
+    { "rank": 9, "ags": "05362008", "name": "Bergheim, Stadt", "land": "Nordrhein-Westfalen", "population": 61976, "role": "district-seat", "kreis": "Rhein-Erft-Kreis" },
+    { "rank": 10, "ags": "05170048", "name": "Wesel, Stadt", "land": "Nordrhein-Westfalen", "population": 60717, "role": "district-seat", "kreis": "Wesel" },
+    { "rank": 11, "ags": "05366016", "name": "Euskirchen, Stadt", "land": "Nordrhein-Westfalen", "population": 59977, "role": "district-seat", "kreis": "Euskirchen" },
+    { "rank": 12, "ags": "13071107", "name": "Neubrandenburg, Vier-Tore-Stadt", "land": "Mecklenburg-Vorpommern", "population": 59494, "role": "district-seat", "kreis": "Mecklenburgische Seenplatte" },
+    { "rank": 13, "ags": "03252006", "name": "Hameln, Stadt", "land": "Niedersachsen", "population": 58152, "role": "district-seat", "kreis": "Hameln-Pyrmont" },
+    { "rank": 14, "ags": "05978036", "name": "Unna, Stadt", "land": "Nordrhein-Westfalen", "population": 57961, "role": "district-seat", "kreis": "Unna" },
+    { "rank": 15, "ags": "03456015", "name": "Nordhorn, Stadt", "land": "Niedersachsen", "population": 57372, "role": "district-seat", "kreis": "Grafschaft Bentheim" },
+    { "rank": 16, "ags": "06434001", "name": "Bad Homburg v. d. Höhe, Stadt, Kurstadt", "land": "Hessen", "population": 56938, "role": "district-seat", "kreis": "Hochtaunuskreis" },
+    { "rank": 17, "ags": "12053000", "name": "Frankfurt (Oder), Stadt", "land": "Brandenburg", "population": 56586, "role": "independent", "kreis": "Frankfurt (Oder), Stadt" },
+    { "rank": 18, "ags": "13075039", "name": "Greifswald, Universitäts- und Hansestadt", "land": "Mecklenburg-Vorpommern", "population": 56154, "role": "district-seat", "kreis": "Vorpommern-Greifswald" },
+    { "rank": 19, "ags": "13073088", "name": "Stralsund, Hansestadt", "land": "Mecklenburg-Vorpommern", "population": 55481, "role": "district-seat", "kreis": "Vorpommern-Rügen" },
+    { "rank": 20, "ags": "14626110", "name": "Görlitz, Stadt, Hochschulstadt", "land": "Sachsen", "population": 55065, "role": "district-seat", "kreis": "Görlitz" }
+  ]
+}

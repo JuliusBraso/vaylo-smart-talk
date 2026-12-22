@@ -1,0 +1,953 @@
+npm warn Unknown env config "devdir". This will stop working in the next major version of npm.
+[
+  {
+    "ags": "15085135",
+    "situation": "arrival",
+    "office": "3.9 Bürgerbüro, Standesamt der Stadt Halberstadt, Holzmarkt 1",
+    "sourceUrl": "https://www.halberstadt.de/de/leistungdetail/leistung/581/wohnort/6174/zustaendigestellen/171/hauptwohnsitz_anmelden.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.halberstadt.de/de/leistungdetail/leistung/581/wohnort/6174/zustaendigestellen/171/hauptwohnsitz_anmelden.html"
+  },
+  {
+    "ags": "15085135",
+    "situation": "other",
+    "office": "3.9 Bürgerbüro, Standesamt der Stadt Halberstadt, Holzmarkt 1",
+    "sourceUrl": "https://www.halberstadt.de/de/leistungdetail/leistung/581/wohnort/6174/zustaendigestellen/171/hauptwohnsitz_anmelden.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.halberstadt.de/de/leistungdetail/leistung/581/wohnort/6174/zustaendigestellen/171/hauptwohnsitz_anmelden.html"
+  },
+  {
+    "ags": "15085135",
+    "situation": "same",
+    "office": "3.9 Bürgerbüro, Standesamt der Stadt Halberstadt, Holzmarkt 1",
+    "sourceUrl": "https://www.halberstadt.de/de/leistungdetail/leistung/581/wohnort/6174/zustaendigestellen/171/hauptwohnsitz_anmelden.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.halberstadt.de/de/leistungdetail/leistung/581/wohnort/6174/zustaendigestellen/171/hauptwohnsitz_anmelden.html"
+  },
+  {
+    "ags": "15085135",
+    "situation": "leave",
+    "office": "3.9 Bürgerbüro, Standesamt der Stadt Halberstadt, Holzmarkt 1",
+    "sourceUrl": "https://www.halberstadt.de/de/leistungdetail/leistung/605/zustaendigestelle/171/wohnsitz_abmelden.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://www.halberstadt.de/de/leistungdetail/leistung/605/zustaendigestelle/171/wohnsitz_abmelden.html"
+  },
+  {
+    "ags": "03453004",
+    "situation": "arrival",
+    "office": "Sachgebiet Bürgeramt der Stadt Cloppenburg, Sevelter Str. 8",
+    "sourceUrl": "https://www.cloppenburg.de/buergerservice/dienstleistungen/hauptwohnsitz-anmelden-900000206-0.html?myMedium=1",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.cloppenburg.de/buergerservice/dienstleistungen/hauptwohnsitz-anmelden-900000206-0.html?myMedium=1"
+  },
+  {
+    "ags": "03453004",
+    "situation": "other",
+    "office": "Sachgebiet Bürgeramt der Stadt Cloppenburg, Sevelter Str. 8",
+    "sourceUrl": "https://www.cloppenburg.de/buergerservice/dienstleistungen/hauptwohnsitz-anmelden-900000206-0.html?myMedium=1",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.cloppenburg.de/buergerservice/dienstleistungen/hauptwohnsitz-anmelden-900000206-0.html?myMedium=1"
+  },
+  {
+    "ags": "03453004",
+    "situation": "same",
+    "office": "Sachgebiet Bürgeramt der Stadt Cloppenburg, Sevelter Str. 8",
+    "sourceUrl": "https://www.cloppenburg.de/buergerservice/dienstleistungen/wohnsitz-ummeldung-900000178-0.html?myMedium=1",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.cloppenburg.de/buergerservice/dienstleistungen/wohnsitz-ummeldung-900000178-0.html?myMedium=1"
+  },
+  {
+    "ags": "03453004",
+    "situation": "leave",
+    "office": "Sachgebiet Bürgeramt der Stadt Cloppenburg, Sevelter Str. 8",
+    "sourceUrl": "https://www.cloppenburg.de/buergerservice/dienstleistungen/wohnsitz-abmeldung-900000077-0.html?myMedium=1",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://www.cloppenburg.de/buergerservice/dienstleistungen/wohnsitz-abmeldung-900000077-0.html?myMedium=1"
+  },
+  {
+    "ags": "16064046",
+    "situation": "other",
+    "office": "Bürgerbüro der Stadt Mühlhausen, Obermarkt 21",
+    "sourceUrl": "https://www.muehlhausen.de/rathaus-erkunden/stadtverwaltung/buergerdienste-sicherheit-ordnung/buergerdienste/",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.muehlhausen.de/rathaus-erkunden/stadtverwaltung/buergerdienste-sicherheit-ordnung/buergerdienste/"
+  },
+  {
+    "ags": "16064046",
+    "situation": "same",
+    "office": "Bürgerbüro der Stadt Mühlhausen, Obermarkt 21",
+    "sourceUrl": "https://www.muehlhausen.de/rathaus-erkunden/stadtverwaltung/buergerdienste-sicherheit-ordnung/buergerdienste/",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.muehlhausen.de/rathaus-erkunden/stadtverwaltung/buergerdienste-sicherheit-ordnung/buergerdienste/"
+  },
+  {
+    "ags": "16064046",
+    "situation": "leave",
+    "office": "Bürgerbüro der Stadt Mühlhausen, Obermarkt 21",
+    "sourceUrl": "https://thportal.de/terminverwaltung/muehlhausen/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://thportal.de/terminverwaltung/muehlhausen/select2?md=1"
+  },
+  {
+    "ags": "06533009",
+    "situation": "arrival",
+    "office": "Bürgerbüro der Kreisstadt Limburg a. d. Lahn, Werner-Senger-Straße 10",
+    "sourceUrl": "https://www.limburg.de/Rathaus-Leben/Anliegen-von-A-bis-Z/Wohnung-Anmeldung-als-Hauptwohnung.php?FID=3252.151.1&ModID=10",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.limburg.de/Rathaus-Leben/Anliegen-von-A-bis-Z/Wohnung-Anmeldung-als-Hauptwohnung.php?FID=3252.151.1&ModID=10"
+  },
+  {
+    "ags": "06533009",
+    "situation": "other",
+    "office": "Bürgerbüro der Kreisstadt Limburg a. d. Lahn, Werner-Senger-Straße 10",
+    "sourceUrl": "https://www.limburg.de/Rathaus-Leben/Anliegen-von-A-bis-Z/Wohnung-Anmeldung-als-Hauptwohnung.php?FID=3252.151.1&ModID=10",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.limburg.de/Rathaus-Leben/Anliegen-von-A-bis-Z/Wohnung-Anmeldung-als-Hauptwohnung.php?FID=3252.151.1&ModID=10"
+  },
+  {
+    "ags": "06533009",
+    "situation": "same",
+    "office": "Bürgerbüro der Kreisstadt Limburg a. d. Lahn, Werner-Senger-Straße 10",
+    "sourceUrl": "https://www.limburg.de/Rathaus-Leben/Anliegen-von-A-bis-Z/Wohnung-Anmeldung-als-Hauptwohnung.php?FID=3252.151.1&ModID=10",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.limburg.de/Rathaus-Leben/Anliegen-von-A-bis-Z/Wohnung-Anmeldung-als-Hauptwohnung.php?FID=3252.151.1&ModID=10"
+  },
+  {
+    "ags": "06533009",
+    "situation": "leave",
+    "office": "Bürgerbüro der Kreisstadt Limburg a. d. Lahn, Werner-Senger-Straße 10",
+    "sourceUrl": "https://www.limburg.de/Rathaus-Leben/Anliegen-von-A-bis-Z/Wohnsitz-Abmeldung.php?FID=358.740.1&ModID=10",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://www.limburg.de/Rathaus-Leben/Anliegen-von-A-bis-Z/Wohnsitz-Abmeldung.php?FID=358.740.1&ModID=10"
+  },
+  {
+    "ags": "06438001",
+    "situation": "arrival",
+    "office": "Bürgerservice im Rathaus der Kreisstadt Dietzenbach, Europaplatz 1",
+    "sourceUrl": "https://verwaltungsportal.hessen.de/leistung?leistung_id=L100001_8966931&regschl=064380001001",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://verwaltungsportal.hessen.de/leistung?leistung_id=L100001_8966931&regschl=064380001001"
+  },
+  {
+    "ags": "06438001",
+    "situation": "other",
+    "office": "Bürgerservice im Rathaus der Kreisstadt Dietzenbach, Europaplatz 1",
+    "sourceUrl": "https://verwaltungsportal.hessen.de/leistung?leistung_id=L100001_8966931&regschl=064380001001",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://verwaltungsportal.hessen.de/leistung?leistung_id=L100001_8966931&regschl=064380001001"
+  },
+  {
+    "ags": "06438001",
+    "situation": "same",
+    "office": "Bürgerservice im Rathaus der Kreisstadt Dietzenbach, Europaplatz 1",
+    "sourceUrl": "https://verwaltungsportal.hessen.de/leistung?leistung_id=L100001_8966931&regschl=064380001001",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://verwaltungsportal.hessen.de/leistung?leistung_id=L100001_8966931&regschl=064380001001"
+  },
+  {
+    "ags": "06438001",
+    "situation": "leave",
+    "office": "Bürgerservice im Rathaus der Kreisstadt Dietzenbach, Europaplatz 1",
+    "sourceUrl": "https://verwaltungsportal.hessen.de/leistung?leistung_id=L100001_8968283&regschl=064380001001",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://verwaltungsportal.hessen.de/leistung?leistung_id=L100001_8968283&regschl=064380001001"
+  },
+  {
+    "ags": "07339030",
+    "situation": "arrival",
+    "office": "32/2 Pass- und Meldewesen der Stadt Ingelheim am Rhein, Bahnhofstraße 2",
+    "sourceUrl": "https://termine-reservieren.de/termine/ingelheim/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://termine-reservieren.de/termine/ingelheim/select2?md=1"
+  },
+  {
+    "ags": "07339030",
+    "situation": "other",
+    "office": "32/2 Pass- und Meldewesen der Stadt Ingelheim am Rhein, Bahnhofstraße 2",
+    "sourceUrl": "https://termine-reservieren.de/termine/ingelheim/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://termine-reservieren.de/termine/ingelheim/select2?md=1"
+  },
+  {
+    "ags": "07339030",
+    "situation": "same",
+    "office": "32/2 Pass- und Meldewesen der Stadt Ingelheim am Rhein, Bahnhofstraße 2",
+    "sourceUrl": "https://termine-reservieren.de/termine/ingelheim/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://termine-reservieren.de/termine/ingelheim/select2?md=1"
+  },
+  {
+    "ags": "07339030",
+    "situation": "leave",
+    "office": "32/2 Pass- und Meldewesen der Stadt Ingelheim am Rhein, Bahnhofstraße 2",
+    "sourceUrl": "https://www.ingelheim.de/buergerservice/leistungen/RLP:entry:8966482:073390030030:ANLR/wohnsitz-abmeldung/",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://www.ingelheim.de/buergerservice/leistungen/RLP:entry:8966482:073390030030:ANLR/wohnsitz-abmeldung/"
+  },
+  {
+    "ags": "05566084",
+    "situation": "other",
+    "office": "Einwohner- und Meldewesen der Kreisstadt Steinfurt, Emsdettener Straße 40",
+    "sourceUrl": "https://www.steinfurt.de/Dienstleistungen/Anmeldung-Einwohner-und-Meldewesen.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.steinfurt.de/Dienstleistungen/Anmeldung-Einwohner-und-Meldewesen.html"
+  },
+  {
+    "ags": "05566084",
+    "situation": "leave",
+    "office": "Einwohner- und Meldewesen der Kreisstadt Steinfurt, Emsdettener Straße 40",
+    "sourceUrl": "https://www.steinfurt.de/Dienstleistungen/Abmeldung-Einwohner-und-Meldewesen.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://www.steinfurt.de/Dienstleistungen/Abmeldung-Einwohner-und-Meldewesen.html"
+  },
+  {
+    "ags": "15088220",
+    "situation": "arrival",
+    "office": "Einwohnermeldewesen der Stadt Merseburg, Burgstraße 1",
+    "sourceUrl": "https://www.merseburg.de/de/meldeangelegenheiten/an-um-und-abmeldung-eines-wohnsitzes.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.merseburg.de/de/meldeangelegenheiten/an-um-und-abmeldung-eines-wohnsitzes.html"
+  },
+  {
+    "ags": "15088220",
+    "situation": "other",
+    "office": "Einwohnermeldewesen der Stadt Merseburg, Burgstraße 1",
+    "sourceUrl": "https://www.merseburg.de/de/meldeangelegenheiten/an-um-und-abmeldung-eines-wohnsitzes.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.merseburg.de/de/meldeangelegenheiten/an-um-und-abmeldung-eines-wohnsitzes.html"
+  },
+  {
+    "ags": "15088220",
+    "situation": "same",
+    "office": "Einwohnermeldewesen der Stadt Merseburg, Burgstraße 1",
+    "sourceUrl": "https://www.merseburg.de/de/meldeangelegenheiten/an-um-und-abmeldung-eines-wohnsitzes.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.merseburg.de/de/meldeangelegenheiten/an-um-und-abmeldung-eines-wohnsitzes.html"
+  },
+  {
+    "ags": "15088220",
+    "situation": "leave",
+    "office": "Einwohnermeldewesen der Stadt Merseburg, Burgstraße 1",
+    "sourceUrl": "https://terminvergabe.merseburg.de/book-appointment",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://terminvergabe.merseburg.de/book-appointment"
+  },
+  {
+    "ags": "03457013",
+    "situation": "arrival",
+    "office": "Bürgerbüro der Stadt Leer (Ostfriesland), Rathausstraße 1",
+    "sourceUrl": "https://openrathaus.leer.de/dienstleistungen/-/egov-bis-detail/dienstleistung/72160/show",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://openrathaus.leer.de/dienstleistungen/-/egov-bis-detail/dienstleistung/72160/show"
+  },
+  {
+    "ags": "03457013",
+    "situation": "other",
+    "office": "Bürgerbüro der Stadt Leer (Ostfriesland), Rathausstraße 1",
+    "sourceUrl": "https://openrathaus.leer.de/dienstleistungen/-/egov-bis-detail/dienstleistung/72160/show",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://openrathaus.leer.de/dienstleistungen/-/egov-bis-detail/dienstleistung/72160/show"
+  },
+  {
+    "ags": "03457013",
+    "situation": "same",
+    "office": "Bürgerbüro der Stadt Leer (Ostfriesland), Rathausstraße 1",
+    "sourceUrl": "https://openrathaus.leer.de/dienstleistungen/-/egov-bis-detail/dienstleistung/1511/show",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://openrathaus.leer.de/dienstleistungen/-/egov-bis-detail/dienstleistung/1511/show"
+  },
+  {
+    "ags": "03457013",
+    "situation": "leave",
+    "office": "Bürgerbüro der Stadt Leer (Ostfriesland), Rathausstraße 1",
+    "sourceUrl": "https://openrathaus.leer.de/dienstleistungen/-/egov-bis-detail/dienstleistung/72162/show",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://openrathaus.leer.de/dienstleistungen/-/egov-bis-detail/dienstleistung/72162/show"
+  },
+  {
+    "ags": "16054000",
+    "situation": "other",
+    "office": "Stadtverwaltung Suhl – Einwohner-, Zulassungs- und Fahrerlaubnisbehörde, Friedrich-König-Straße 42",
+    "sourceUrl": "https://buerger.thueringen.de/detail?areaId=13132&ags=16054000&pstId=214091823&infotype=0",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://buerger.thueringen.de/detail?areaId=13132&ags=16054000&pstId=214091823&infotype=0"
+  },
+  {
+    "ags": "16054000",
+    "situation": "same",
+    "office": "Stadtverwaltung Suhl – Einwohner-, Zulassungs- und Fahrerlaubnisbehörde, Friedrich-König-Straße 42",
+    "sourceUrl": "https://buerger.thueringen.de/detail?areaId=13132&ags=16054000&pstId=355404&infotype=0",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://buerger.thueringen.de/detail?areaId=13132&ags=16054000&pstId=355404&infotype=0"
+  },
+  {
+    "ags": "16054000",
+    "situation": "leave",
+    "office": "Stadtverwaltung Suhl – Einwohner-, Zulassungs- und Fahrerlaubnisbehörde, Friedrich-König-Straße 42",
+    "sourceUrl": "https://buerger.thueringen.de/detail?areaId=13132&ags=16054000&pstId=354354&infotype=0",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://buerger.thueringen.de/detail?areaId=13132&ags=16054000&pstId=354354&infotype=0"
+  },
+  {
+    "ags": "03460009",
+    "situation": "arrival",
+    "office": "Bürgerbüro der Stadt Vechta, Burgstraße 6",
+    "sourceUrl": "https://www.kommune365.de/stadt-vechta/dienstleistung/1982_wohnsitz-anmeldung?kommune=stadt-vechta",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.kommune365.de/stadt-vechta/dienstleistung/1982_wohnsitz-anmeldung?kommune=stadt-vechta"
+  },
+  {
+    "ags": "03460009",
+    "situation": "other",
+    "office": "Bürgerbüro der Stadt Vechta, Burgstraße 6",
+    "sourceUrl": "https://www.kommune365.de/stadt-vechta/dienstleistung/1982_wohnsitz-anmeldung?kommune=stadt-vechta",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.kommune365.de/stadt-vechta/dienstleistung/1982_wohnsitz-anmeldung?kommune=stadt-vechta"
+  },
+  {
+    "ags": "03460009",
+    "situation": "same",
+    "office": "Bürgerbüro der Stadt Vechta, Burgstraße 6",
+    "sourceUrl": "https://www.kommune365.de/stadt-vechta/dienstleistung/1984_wohnsitz-ummeldung",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.kommune365.de/stadt-vechta/dienstleistung/1984_wohnsitz-ummeldung"
+  },
+  {
+    "ags": "03460009",
+    "situation": "leave",
+    "office": "Bürgerbüro der Stadt Vechta, Burgstraße 6",
+    "sourceUrl": "https://www.kommune365.de/stadt-vechta/dienstleistung/1983_wohnsitz-abmeldung",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://www.kommune365.de/stadt-vechta/dienstleistung/1983_wohnsitz-abmeldung"
+  },
+  {
+    "ags": "07320000",
+    "situation": "arrival",
+    "office": "Einwohnermeldeamt der Stadt Zweibrücken, Maxstraße 1",
+    "sourceUrl": "https://www.zweibruecken.de/de/buergerservice/leistungen/RLP:entry:8967090:073200000000:ANLR/wohnsitz-anmelden/",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.zweibruecken.de/de/buergerservice/leistungen/RLP:entry:8967090:073200000000:ANLR/wohnsitz-anmelden/"
+  },
+  {
+    "ags": "07320000",
+    "situation": "other",
+    "office": "Einwohnermeldeamt der Stadt Zweibrücken, Maxstraße 1",
+    "sourceUrl": "https://www.zweibruecken.de/de/buergerservice/leistungen/RLP:entry:8967090:073200000000:ANLR/wohnsitz-anmelden/",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.zweibruecken.de/de/buergerservice/leistungen/RLP:entry:8967090:073200000000:ANLR/wohnsitz-anmelden/"
+  },
+  {
+    "ags": "07320000",
+    "situation": "same",
+    "office": "Einwohnermeldeamt der Stadt Zweibrücken, Maxstraße 1",
+    "sourceUrl": "https://www.zweibruecken.de/de/verwaltung/aemter/ordnungsamt/buergerbuero/einwohnermelde-und-passangelegenheiten/an-ab-und-ummeldungen/",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.zweibruecken.de/de/verwaltung/aemter/ordnungsamt/buergerbuero/einwohnermelde-und-passangelegenheiten/an-ab-und-ummeldungen/"
+  },
+  {
+    "ags": "01061046",
+    "situation": "arrival",
+    "office": "Einwohnermeldeamt der Stadt Itzehoe, Reichenstraße 23",
+    "sourceUrl": "https://www.itzehoe.de/rathaus/rathaus/was-erledige-ich-wo/detail/wohnort-anmeldung-der-alleinigen-wohnung-oder-der-hauptwohnung-820",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.itzehoe.de/rathaus/rathaus/was-erledige-ich-wo/detail/wohnort-anmeldung-der-alleinigen-wohnung-oder-der-hauptwohnung-820"
+  },
+  {
+    "ags": "01061046",
+    "situation": "other",
+    "office": "Einwohnermeldeamt der Stadt Itzehoe, Reichenstraße 23",
+    "sourceUrl": "https://www.itzehoe.de/rathaus/rathaus/was-erledige-ich-wo/detail/wohnort-anmeldung-der-alleinigen-wohnung-oder-der-hauptwohnung-820",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.itzehoe.de/rathaus/rathaus/was-erledige-ich-wo/detail/wohnort-anmeldung-der-alleinigen-wohnung-oder-der-hauptwohnung-820"
+  },
+  {
+    "ags": "01061046",
+    "situation": "same",
+    "office": "Einwohnermeldeamt der Stadt Itzehoe, Reichenstraße 23",
+    "sourceUrl": "https://www.itzehoe.de/rathaus/rathaus/was-erledige-ich-wo/detail/wohnort-anmeldung-der-alleinigen-wohnung-oder-der-hauptwohnung-820",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.itzehoe.de/rathaus/rathaus/was-erledige-ich-wo/detail/wohnort-anmeldung-der-alleinigen-wohnung-oder-der-hauptwohnung-820"
+  },
+  {
+    "ags": "01061046",
+    "situation": "leave",
+    "office": "Einwohnermeldeamt der Stadt Itzehoe, Reichenstraße 23",
+    "sourceUrl": "https://www.itzehoe.de/rathaus/rathaus/was-erledige-ich-wo/detail/wohnung-abmeldung-396",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://www.itzehoe.de/rathaus/rathaus/was-erledige-ich-wo/detail/wohnung-abmeldung-396"
+  },
+  {
+    "ags": "03360025",
+    "situation": "arrival",
+    "office": "Bürgeramt der Hansestadt Uelzen, Herzogenplatz 2",
+    "sourceUrl": "https://terminverwaltung.hansestadt-uelzen.de/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://terminverwaltung.hansestadt-uelzen.de/select2?md=1"
+  },
+  {
+    "ags": "03360025",
+    "situation": "other",
+    "office": "Bürgeramt der Hansestadt Uelzen, Herzogenplatz 2",
+    "sourceUrl": "https://terminverwaltung.hansestadt-uelzen.de/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://terminverwaltung.hansestadt-uelzen.de/select2?md=1"
+  },
+  {
+    "ags": "03360025",
+    "situation": "same",
+    "office": "Bürgeramt der Hansestadt Uelzen, Herzogenplatz 2",
+    "sourceUrl": "https://terminverwaltung.hansestadt-uelzen.de/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://terminverwaltung.hansestadt-uelzen.de/select2?md=1"
+  },
+  {
+    "ags": "03360025",
+    "situation": "leave",
+    "office": "Bürgeramt der Hansestadt Uelzen, Herzogenplatz 2",
+    "sourceUrl": "https://openrathaus.hansestadt-uelzen.de/dienstleistungen/-/egov-bis-detail/dienstleistung/30221/show",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://openrathaus.hansestadt-uelzen.de/dienstleistungen/-/egov-bis-detail/dienstleistung/30221/show"
+  },
+  {
+    "ags": "03256022",
+    "situation": "arrival",
+    "office": "Stadtkontor der Stadt Nienburg/Weser, Kirchplatz 4",
+    "sourceUrl": "https://www.nienburg.de/buergerservice/dienstleistungen/hauptwohnsitz-anmelden-900000113-0.html?myMedium=1",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.nienburg.de/buergerservice/dienstleistungen/hauptwohnsitz-anmelden-900000113-0.html?myMedium=1"
+  },
+  {
+    "ags": "03256022",
+    "situation": "other",
+    "office": "Stadtkontor der Stadt Nienburg/Weser, Kirchplatz 4",
+    "sourceUrl": "https://www.nienburg.de/buergerservice/dienstleistungen/hauptwohnsitz-anmelden-900000113-0.html?myMedium=1",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.nienburg.de/buergerservice/dienstleistungen/hauptwohnsitz-anmelden-900000113-0.html?myMedium=1"
+  },
+  {
+    "ags": "03256022",
+    "situation": "same",
+    "office": "Stadtkontor der Stadt Nienburg/Weser, Kirchplatz 4",
+    "sourceUrl": "https://www.nienburg.de/buergerservice/dienstleistungen/wohnsitz-ummeldung-900000114-0.html?myMedium=1",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.nienburg.de/buergerservice/dienstleistungen/wohnsitz-ummeldung-900000114-0.html?myMedium=1"
+  },
+  {
+    "ags": "03256022",
+    "situation": "leave",
+    "office": "Stadtkontor der Stadt Nienburg/Weser, Kirchplatz 4",
+    "sourceUrl": "https://www.nienburg.de/buergerservice/dienstleistungen/wohnsitz-abmeldung-900000112-0.html?myMedium=1",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://www.nienburg.de/buergerservice/dienstleistungen/wohnsitz-abmeldung-900000112-0.html?myMedium=1"
+  },
+  {
+    "ags": "12068320",
+    "situation": "arrival",
+    "office": "Bürgerbüro der Stadt Neuruppin, Karl-Liebknecht-Straße 33",
+    "sourceUrl": "https://neuruppin.de/buergerdienste/wohnsitz",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://neuruppin.de/buergerdienste/wohnsitz"
+  },
+  {
+    "ags": "12068320",
+    "situation": "other",
+    "office": "Bürgerbüro der Stadt Neuruppin, Karl-Liebknecht-Straße 33",
+    "sourceUrl": "https://neuruppin.de/buergerdienste/wohnsitz",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://neuruppin.de/buergerdienste/wohnsitz"
+  },
+  {
+    "ags": "12068320",
+    "situation": "same",
+    "office": "Bürgerbüro der Stadt Neuruppin, Karl-Liebknecht-Straße 33",
+    "sourceUrl": "https://neuruppin.de/buergerdienste/wohnsitz",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://neuruppin.de/buergerdienste/wohnsitz"
+  },
+  {
+    "ags": "12068320",
+    "situation": "leave",
+    "office": "Bürgerbüro der Stadt Neuruppin, Karl-Liebknecht-Straße 33",
+    "sourceUrl": "https://termine-reservieren.de/termine/neuruppin/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://termine-reservieren.de/termine/neuruppin/select2?md=1"
+  },
+  {
+    "ags": "15084355",
+    "situation": "arrival",
+    "office": "Bürgerbüro der Stadtverwaltung Naumburg (Saale), Markt 1",
+    "sourceUrl": "https://www.naumburg.de/de/neue-seite-1473169001.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.naumburg.de/de/neue-seite-1473169001.html"
+  },
+  {
+    "ags": "15084355",
+    "situation": "other",
+    "office": "Bürgerbüro der Stadtverwaltung Naumburg (Saale), Markt 1",
+    "sourceUrl": "https://www.naumburg.de/de/neue-seite-1473169001.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.naumburg.de/de/neue-seite-1473169001.html"
+  },
+  {
+    "ags": "15084355",
+    "situation": "same",
+    "office": "Bürgerbüro der Stadtverwaltung Naumburg (Saale), Markt 1",
+    "sourceUrl": "https://www.naumburg.de/de/neue-seite-1473169001.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.naumburg.de/de/neue-seite-1473169001.html"
+  },
+  {
+    "ags": "10042113",
+    "situation": "arrival",
+    "office": "Bürgerbüro der Kreisstadt Merzig, Brauerstraße 5",
+    "sourceUrl": "https://www.merzig.de/rathaus-buergerservice/rathaus-online/buergerservice/meldeangelegenheiten/",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.merzig.de/rathaus-buergerservice/rathaus-online/buergerservice/meldeangelegenheiten/"
+  },
+  {
+    "ags": "10042113",
+    "situation": "other",
+    "office": "Bürgerbüro der Kreisstadt Merzig, Brauerstraße 5",
+    "sourceUrl": "https://www.merzig.de/rathaus-buergerservice/rathaus-online/buergerservice/meldeangelegenheiten/",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.merzig.de/rathaus-buergerservice/rathaus-online/buergerservice/meldeangelegenheiten/"
+  },
+  {
+    "ags": "10042113",
+    "situation": "same",
+    "office": "Bürgerbüro der Kreisstadt Merzig, Brauerstraße 5",
+    "sourceUrl": "https://www.merzig.de/rathaus-buergerservice/rathaus-online/buergerservice/meldeangelegenheiten/",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.merzig.de/rathaus-buergerservice/rathaus-online/buergerservice/meldeangelegenheiten/"
+  },
+  {
+    "ags": "10042113",
+    "situation": "leave",
+    "office": "Bürgerbüro der Kreisstadt Merzig, Brauerstraße 5",
+    "sourceUrl": "https://www.binfo.de/buergerdienste/SL/app/m/kreisstadt-merzig/abmeldunghawaw",
+    "kind": "online",
+    "label": {
+      "de": "Online-Abmeldung ins Ausland öffnen",
+      "sk": "Otvoriť online odhlásenie do zahraničia",
+      "en": "Open online deregistration when moving abroad"
+    },
+    "href": "https://www.binfo.de/buergerdienste/SL/app/m/kreisstadt-merzig/abmeldunghawaw"
+  },
+  {
+    "ags": "16077001",
+    "situation": "arrival",
+    "office": "Meldewesen der Stadt Altenburg, Kornmarkt 1",
+    "sourceUrl": "https://www.stadt-altenburg.de/seite/497749/wohnung-anmeldung.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung öffnen",
+      "sk": "Otvoriť informácie o prihlásení",
+      "en": "Open registration information"
+    },
+    "href": "https://www.stadt-altenburg.de/seite/497749/wohnung-anmeldung.html"
+  },
+  {
+    "ags": "16077001",
+    "situation": "other",
+    "office": "Meldewesen der Stadt Altenburg, Kornmarkt 1",
+    "sourceUrl": "https://www.stadt-altenburg.de/seite/497749/wohnung-anmeldung.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Anmeldung der neuen Adresse öffnen",
+      "sk": "Otvoriť informácie o prihlásení novej adresy",
+      "en": "Open information on registering the new address"
+    },
+    "href": "https://www.stadt-altenburg.de/seite/497749/wohnung-anmeldung.html"
+  },
+  {
+    "ags": "16077001",
+    "situation": "same",
+    "office": "Meldewesen der Stadt Altenburg, Kornmarkt 1",
+    "sourceUrl": "https://www.stadt-altenburg.de/seite/497741/wohnung-ummeldung.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Ummeldung öffnen",
+      "sk": "Otvoriť informácie o prehlásení v tom istom meste",
+      "en": "Open intra-city reregistration information"
+    },
+    "href": "https://www.stadt-altenburg.de/seite/497741/wohnung-ummeldung.html"
+  },
+  {
+    "ags": "16077001",
+    "situation": "leave",
+    "office": "Meldewesen der Stadt Altenburg, Kornmarkt 1",
+    "sourceUrl": "https://www.stadt-altenburg.de/seite/497750/wohnung-abmeldung.html",
+    "kind": "information",
+    "label": {
+      "de": "Informationen zur Abmeldung öffnen",
+      "sk": "Otvoriť informácie o odhlásení",
+      "en": "Open deregistration information"
+    },
+    "href": "https://www.stadt-altenburg.de/seite/497750/wohnung-abmeldung.html"
+  },
+  {
+    "ags": "06632002",
+    "situation": "arrival",
+    "office": "Bürgerbüro der Kreisstadt Bad Hersfeld, Am Markt 1",
+    "sourceUrl": "https://tevis.ekom21.de/bhe/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://tevis.ekom21.de/bhe/select2?md=1"
+  },
+  {
+    "ags": "06632002",
+    "situation": "other",
+    "office": "Bürgerbüro der Kreisstadt Bad Hersfeld, Am Markt 1",
+    "sourceUrl": "https://tevis.ekom21.de/bhe/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://tevis.ekom21.de/bhe/select2?md=1"
+  },
+  {
+    "ags": "06632002",
+    "situation": "same",
+    "office": "Bürgerbüro der Kreisstadt Bad Hersfeld, Am Markt 1",
+    "sourceUrl": "https://tevis.ekom21.de/bhe/select2?md=1",
+    "kind": "appointment",
+    "label": {
+      "de": "Terminreservierung öffnen",
+      "sk": "Otvoriť rezerváciu termínu",
+      "en": "Open appointment booking"
+    },
+    "href": "https://tevis.ekom21.de/bhe/select2?md=1"
+  }
+]
+count 73

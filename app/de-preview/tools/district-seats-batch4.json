@@ -1,0 +1,31 @@
+{
+  "frozenAt": "2026-12-22",
+  "rule": "incomplete target cities descending by municipality population of 31.12.2025, AGS tie-break; after batch3 (238 complete)",
+  "denominator": 369,
+  "completeBefore": 238,
+  "partialBefore": 0,
+  "withoutCardBefore": 131,
+  "note": "Poradie z district-seats-rank.txt po uzavretí Oranienburgu a Goslaru. Prvých päť: Borken, Heinsberg, Wismar, Gifhorn, Aurich. Poradie sa nelíši od posledného rankingu.",
+  "selected": [
+    { "rank": 1, "ags": "05554012", "name": "Borken, Stadt", "land": "Nordrhein-Westfalen", "population": 43170, "role": "district-seat", "kreis": "Borken" },
+    { "rank": 2, "ags": "05370016", "name": "Heinsberg, Stadt", "land": "Nordrhein-Westfalen", "population": 43116, "role": "district-seat", "kreis": "Heinsberg" },
+    { "rank": 3, "ags": "13074087", "name": "Wismar, Hansestadt", "land": "Mecklenburg-Vorpommern", "population": 43103, "role": "district-seat", "kreis": "Nordwestmecklenburg" },
+    { "rank": 4, "ags": "03151009", "name": "Gifhorn, Stadt", "land": "Niedersachsen", "population": 42816, "role": "district-seat", "kreis": "Gifhorn" },
+    { "rank": 5, "ags": "03452001", "name": "Aurich, Stadt", "land": "Niedersachsen", "population": 42575, "role": "district-seat", "kreis": "Aurich" },
+    { "rank": 6, "ags": "05382060", "name": "Siegburg, Stadt", "land": "Nordrhein-Westfalen", "population": 42204, "role": "district-seat", "kreis": "Rhein-Sieg-Kreis" },
+    { "rank": 7, "ags": "12060052", "name": "Eberswalde, Stadt", "land": "Brandenburg", "population": 41867, "role": "district-seat", "kreis": "Barnim" },
+    { "rank": 8, "ags": "14522180", "name": "Freiberg, Stadt, Universitätsstadt", "land": "Sachsen", "population": 41205, "role": "district-seat", "kreis": "Mittelsachsen" },
+    { "rank": 9, "ags": "16062041", "name": "Nordhausen, Stadt", "land": "Thüringen", "population": 40301, "role": "district-seat", "kreis": "Nordhausen" },
+    { "rank": 10, "ags": "14628270", "name": "Pirna, Stadt", "land": "Sachsen", "population": 40039, "role": "district-seat", "kreis": "Sächsische Schweiz-Osterzgebirge" },
+    { "rank": 11, "ags": "05158024", "name": "Mettmann, Stadt", "land": "Nordrhein-Westfalen", "population": 39595, "role": "district-seat", "kreis": "Mettmann" },
+    { "rank": 12, "ags": "07317000", "name": "Pirmasens, Stadt", "land": "Rheinland-Pfalz", "population": 39389, "role": "independent", "kreis": "Pirmasens, kreisfreie Stadt" },
+    { "rank": 13, "ags": "06436007", "name": "Hofheim am Taunus, Kreisstadt", "land": "Hessen", "population": 39149, "role": "district-seat", "kreis": "Main-Taunus-Kreis" },
+    { "rank": 14, "ags": "05558012", "name": "Coesfeld, Stadt", "land": "Nordrhein-Westfalen", "population": 38197, "role": "district-seat", "kreis": "Coesfeld" },
+    { "rank": 15, "ags": "15090535", "name": "Stendal, Hansestadt", "land": "Sachsen-Anhalt", "population": 37750, "role": "district-seat", "kreis": "Stendal" },
+    { "rank": 16, "ags": "05570052", "name": "Warendorf, Stadt", "land": "Nordrhein-Westfalen", "population": 37705, "role": "district-seat", "kreis": "Warendorf" },
+    { "rank": 17, "ags": "10044115", "name": "Saarlouis, Kreisstadt", "land": "Saarland", "population": 37675, "role": "district-seat", "kreis": "Saarlouis" },
+    { "rank": 18, "ags": "14625020", "name": "Bautzen / Budyšin, Stadt, Hochschulstadt / Wysokošulske město", "land": "Sachsen", "population": 37306, "role": "district-seat", "kreis": "Bautzen" },
+    { "rank": 19, "ags": "03353040", "name": "Winsen (Luhe), Stadt", "land": "Niedersachsen", "population": 37050, "role": "district-seat", "kreis": "Harburg" },
+    { "rank": 20, "ags": "03454035", "name": "Meppen, Stadt", "land": "Niedersachsen", "population": 36984, "role": "district-seat", "kreis": "Emsland" }
+  ]
+}

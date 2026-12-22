@@ -1,0 +1,133 @@
+source Statistisches Bundesamt (Destatis), Alle politisch selbständigen Gemeinden mit ausgewählten Merkmalen am 30.09.2026
+territorial 30.09.2026
+populationDate 31.12.2025
+register 10747
+populationRows 10943
+duplicatePopulation 0 
+unmatchedRegister 0
+unmatchedPopulation 196
+03151501 Giebel, gemfr. Gebiet 0
+03153504 Harz (Landkreis Goslar), gemfr. Gebiet 0
+03154501 Brunsleberfeld, gemfr. Gebiet 0
+03154502 Helmstedt, gemfr. Gebiet 0
+03154503 Königslutter, gemfr. Gebiet 0
+03154504 Mariental, gemfr. Gebiet 0
+03154506 Schöningen, gemfr. Gebiet 0
+03155501 Solling (Landkreis Northeim), gemfr. Geb. 0
+03158501 Am Großen Rhode, gemfr. Gebiet 0
+03158502 Barnstorf-Warle, gemfr. Gebiet 0
+03158503 Voigtsdahlum, gemfr. Gebiet 0
+03159501 Harz (Landkreis Göttingen), gemfr. Geb. 0
+03255501 Boffzen, gemfr. Gebiet 0
+03255502 Eimen, gemfr. Gebiet 0
+03255503 Eschershausen, gemfr. Gebiet 0
+03255504 Grünenplan, gemfr. Gebiet 0
+03255505 Holzminden, gemfr. Gebiet 0
+03255506 Merxhausen, gemfr. Gebiet 0
+03255508 Wenzen, gemfr. Gebiet 0
+03351501 Lohheide, gemfr. Bezirk 700
+03354501 Gartow, gemfr. Gebiet 0
+03354502 Göhrde, gemfr. Gebiet 0
+03358501 Osterheide, gemfr. Bezirk 414
+03452501 Nordseeinsel Memmert, gemfr. Gebiet 0
+03457501 Insel Lütje Hörn, gemfr. Gebiet 0
+06431200 Michelbuch, gemfr. Gebiet 0
+06435200 Gutsbezirk Spessart, gemfr. Gebiet 0
+06633200 Gutsbezirk Reinhardswald, gemfr. Gebiet 0
+06636200 Gutsbezirk Kaufunger Wald, gemfr. Gebiet 0
+07000999 Gemeinsames deutsch-luxemburgisches Hoheitsgebiet 0
+08317971 Rheinau, gemeindefreies Gebiet 0
+08415971 Gutsbezirk Münsingen, gemeindefreies Gebiet 0
+09172452 Eck 0
+09172454 Schellenberger Forst 0
+09173451 Pupplinger Au 0
+09173452 Wolfratshauser Forst 0
+09175451 Anzinger Forst 0
+09175452 Ebersberger Forst 0
+09175453 Eglhartinger Forst 0
+09176451 Haunstetter Forst 0
+large 79
+completeLarge 79
+remainingLarge 0
+RANK	CITY	LAND	AGS	POP	A	B	C	D	COMPLETE
+1	Berlin, Stadt	Berlin	11000000	3700577	verified	verified	verified	verified	yes
+2	Hamburg, Freie und Hansestadt	Hamburg	02000000	1869473	verified	verified	verified	verified	yes
+3	München, Landeshauptstadt	Bayern	09162000	1505036	verified	verified	verified	verified	yes
+4	Köln, Stadt	Nordrhein-Westfalen	05315000	1025523	verified	verified	verified	verified	yes
+5	Frankfurt am Main, Stadt	Hessen	06412000	760656	verified	verified	verified	verified	yes
+6	Düsseldorf, Stadt	Nordrhein-Westfalen	05111000	619444	verified	verified	verified	verified	yes
+7	Leipzig, Stadt	Sachsen	14713000	615932	verified	verified	verified	verified	yes
+8	Stuttgart, Landeshauptstadt	Baden-Württemberg	08111000	609365	verified	verified	verified	verified	yes
+9	Dortmund, Stadt	Nordrhein-Westfalen	05913000	600880	verified	verified	verified	verified	yes
+10	Bremen, Stadt	Bremen	04011000	588413	verified	verified	verified	verified	yes
+11	Essen, Stadt	Nordrhein-Westfalen	05113000	573618	verified	verified	verified	verified	yes
+12	Dresden, Stadt	Sachsen	14612000	562764	verified	verified	verified	verified	yes
+13	Nürnberg	Bayern	09564000	531159	verified	verified	verified	verified	yes
+14	Hannover, Landeshauptstadt	Niedersachsen	03241001	522803	verified	verified	verified	verified	yes
+15	Duisburg, Stadt	Nordrhein-Westfalen	05112000	500810	verified	verified	verified	verified	yes
+16	Bochum, Stadt	Nordrhein-Westfalen	05911000	358880	verified	verified	verified	verified	yes
+17	Wuppertal, Stadt	Nordrhein-Westfalen	05124000	357243	verified	verified	verified	verified	yes
+18	Bielefeld, Stadt	Nordrhein-Westfalen	05711000	331419	verified	verified	verified	verified	yes
+19	Bonn, Stadt	Nordrhein-Westfalen	05314000	323587	verified	verified	verified	verified	yes
+20	Mannheim, Universitätsstadt	Baden-Württemberg	08222000	319536	verified	verified	verified	verified	yes
+21	Karlsruhe, Stadt	Baden-Württemberg	08212000	309247	verified	verified	verified	verified	yes
+22	Münster, Stadt	Nordrhein-Westfalen	05515000	306368	verified	verified	verified	verified	yes
+23	Augsburg	Bayern	09761000	301786	verified	verified	verified	verified	yes
+24	Wiesbaden, Landeshauptstadt	Hessen	06414000	288584	verified	verified	verified	verified	yes
+25	Mönchengladbach, Stadt	Nordrhein-Westfalen	05116000	267176	verified	verified	verified	verified	yes
+26	Gelsenkirchen, Stadt	Nordrhein-Westfalen	05513000	266199	verified	verified	verified	verified	yes
+27	Aachen, Stadt	Nordrhein-Westfalen	05334002	263703	verified	verified	verified	verified	yes
+28	Braunschweig, Stadt	Niedersachsen	03101000	252811	verified	verified	verified	verified	yes
+29	Kiel, Landeshauptstadt	Schleswig-Holstein	01002000	251842	verified	verified	verified	verified	yes
+30	Chemnitz, Stadt	Sachsen	14511000	247252	verified	verified	verified	verified	yes
+31	Magdeburg, Landeshauptstadt	Sachsen-Anhalt	15003000	244494	verified	verified	verified	verified	yes
+32	Freiburg im Breisgau, Stadt	Baden-Württemberg	08311000	238299	verified	verified	verified	verified	yes
+33	Krefeld, Stadt	Nordrhein-Westfalen	05114000	230738	verified	verified	verified	verified	yes
+34	Halle (Saale), Stadt	Sachsen-Anhalt	15002000	226186	verified	verified	verified	verified	yes
+35	Mainz, Stadt	Rheinland-Pfalz	07315000	223888	verified	verified	verified	verified	yes
+36	Erfurt, Stadt	Thüringen	16051000	217159	verified	verified	verified	verified	yes
+37	Lübeck, Hansestadt	Schleswig-Holstein	01003000	217061	verified	verified	verified	verified	yes
+38	Oberhausen, Stadt	Nordrhein-Westfalen	05119000	213178	verified	verified	verified	verified	yes
+39	Rostock, Hanse- und Universitätsstadt	Mecklenburg-Vorpommern	13003000	204929	verified	verified	verified	verified	yes
+40	Kassel, documenta-Stadt	Hessen	06611000	196799	verified	verified	verified	verified	yes
+41	Hagen, Stadt der FernUniversität	Nordrhein-Westfalen	05914000	189983	verified	verified	verified	verified	yes
+42	Potsdam, Stadt	Brandenburg	12054000	185137	verified	verified	verified	verified	yes
+43	Saarbrücken, Landeshauptstadt	Saarland	10041100	182859	verified	verified	verified	verified	yes
+44	Hamm, Stadt	Nordrhein-Westfalen	05915000	179108	verified	verified	verified	verified	yes
+45	Ludwigshafen am Rhein, Stadt	Rheinland-Pfalz	07314000	177355	verified	verified	verified	verified	yes
+46	Oldenburg (Oldb), Stadt	Niedersachsen	03403000	177055	verified	verified	verified	verified	yes
+47	Mülheim an der Ruhr, Stadt	Nordrhein-Westfalen	05117000	171674	verified	verified	verified	verified	yes
+48	Leverkusen, Stadt	Nordrhein-Westfalen	05316000	168299	verified	verified	verified	verified	yes
+49	Darmstadt, Wissenschaftsstadt	Hessen	06411000	168253	verified	verified	verified	verified	yes
+50	Osnabrück, Stadt	Niedersachsen	03404000	166257	verified	verified	verified	verified	yes
+51	Solingen, Klingenstadt	Nordrhein-Westfalen	05122000	164621	verified	verified	verified	verified	yes
+52	Herne, Stadt	Nordrhein-Westfalen	05916000	156266	verified	verified	verified	verified	yes
+53	Heidelberg, Stadt	Baden-Württemberg	08221000	156092	verified	verified	verified	verified	yes
+54	Paderborn, Stadt	Nordrhein-Westfalen	05774032	155906	verified	verified	verified	verified	yes
+55	Neuss, Stadt	Nordrhein-Westfalen	05162024	153767	verified	verified	verified	verified	yes
+56	Regensburg	Bayern	09362000	151517	verified	verified	verified	verified	yes
+57	Ingolstadt	Bayern	09161000	140799	verified	verified	verified	verified	yes
+58	Pforzheim, Stadt	Baden-Württemberg	08231000	134422	verified	verified	verified	verified	yes
+59	Würzburg	Bayern	09663000	133753	verified	verified	verified	verified	yes
+60	Offenbach am Main, Stadt	Hessen	06413000	133195	verified	verified	verified	verified	yes
+61	Heilbronn, Universitätsstadt	Baden-Württemberg	08121000	132516	verified	verified	verified	verified	yes
+62	Fürth	Bayern	09563000	131344	verified	verified	verified	verified	yes
+63	Göttingen, Stadt	Niedersachsen	03159016	130521	verified	verified	verified	verified	yes
+64	Ulm, Universitätsstadt	Baden-Württemberg	08421000	130288	verified	verified	verified	verified	yes
+65	Wolfsburg, Stadt	Niedersachsen	03103000	129813	verified	verified	verified	verified	yes
+66	Reutlingen, Stadt	Baden-Württemberg	08415061	119040	verified	verified	verified	verified	yes
+67	Bremerhaven, Stadt	Bremen	04012000	118502	verified	verified	verified	verified	yes
+68	Bottrop, Stadt	Nordrhein-Westfalen	05512000	118482	verified	verified	verified	verified	yes
+69	Erlangen	Bayern	09562000	116450	verified	verified	verified	verified	yes
+70	Recklinghausen, Stadt	Nordrhein-Westfalen	05562032	114851	verified	verified	verified	verified	yes
+71	Remscheid, Stadt	Nordrhein-Westfalen	05120000	113333	verified	verified	verified	verified	yes
+72	Koblenz, Stadt	Rheinland-Pfalz	07111000	113020	verified	verified	verified	verified	yes
+73	Bergisch Gladbach, Stadt	Nordrhein-Westfalen	05378004	111174	verified	verified	verified	verified	yes
+74	Jena, Stadt	Thüringen	16053000	109353	verified	verified	verified	verified	yes
+75	Trier, Stadt	Rheinland-Pfalz	07211000	105054	verified	verified	verified	verified	yes
+76	Salzgitter, Stadt	Niedersachsen	03102000	104433	verified	verified	verified	verified	yes
+77	Siegen, Universitätsstadt	Nordrhein-Westfalen	05970040	102450	verified	verified	verified	verified	yes
+78	Moers, Stadt	Nordrhein-Westfalen	05170024	101298	verified	verified	verified	verified	yes
+79	Kaiserslautern, Stadt	Rheinland-Pfalz	07312000	100247	verified	verified	verified	verified	yes
+SELECTED
+NEXT

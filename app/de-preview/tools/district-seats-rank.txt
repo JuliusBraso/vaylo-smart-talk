@@ -1,0 +1,420 @@
+source Statistisches Bundesamt (Destatis), GV100AD, Gemeindeverzeichnis, Gebietsstand 30.09.2026, Satzart 40 Sitz der Kreisverwaltung und Textkennzeichen 41/42/43/44/45
+sourceDate 30.09.2026
+checked 2026-12-21
+populationSource Statistisches Bundesamt (Destatis), Alle politisch selbständigen Gemeinden mit ausgewählten Merkmalen am 30.09.2026
+populationDate 31.12.2025
+territorial 30.09.2026
+kreise 401
+independent 107
+districts 294
+uniqueAgs 369
+unresolved 0
+missingPopulation 0
+complete 272
+partial 6
+withoutCard 91
+incomplete 97
+SPECIAL
+10041	Regionalverband Saarbrücken, Sitz Saarbrücken, Landeshauptstadt.
+01056	Hauptsatzung Kreis Pinneberg § 1: Die Verwaltung führt ihre Geschäfte in Elmshorn. Der Kreistag hat seinen Sitz in der Kreisstadt Pinneberg. Zielgemeinde ist deshalb Elmshorn, nicht die namensgebende Kreisstadt.
+03241	Region Hannover, Sitz Hannover. Hannover ist kreisangehörige Stadt der Region, keine kreisfreie Stadt.
+05334	Städteregion Aachen, Sitz Aachen. Aachen ist kreisangehörige Stadt der Städteregion.
+13076	GV100AD nennt als Sitz Schwerin. Das ist die Postanschrift. Die Hauptsatzung legt den Verwaltungssitz nach Parchim. Ludwigslust ist Dienststelle, keine zweite Kreisstadt.
+09371	Destatis nennt den Sitz Amberg. In Bayern gibt es zwei Gemeinden dieses Namens; die Hausanschrift des Landratsamts liegt in der kreisfreien Stadt Amberg, nicht in Amberg im Unterallgäu.
+RANK	CITY	LAND	AGS	POP	ROLES	A	B	C	D	COMPLETE
+1	Berlin, Stadt	Berlin	11000000	3700577	independent:11000:Berlin, Stadt	verified	verified	verified	verified	yes
+2	Hamburg, Freie und Hansestadt	Hamburg	02000000	1869473	independent:02000:Hamburg, Freie und Hansestadt	verified	verified	verified	verified	yes
+3	München, Landeshauptstadt	Bayern	09162000	1505036	independent:09162:München, Landeshauptstadt|district-seat:09184:München	verified	verified	verified	verified	yes
+4	Köln, Stadt	Nordrhein-Westfalen	05315000	1025523	independent:05315:Köln, Stadt	verified	verified	verified	verified	yes
+5	Frankfurt am Main, Stadt	Hessen	06412000	760656	independent:06412:Frankfurt am Main, Stadt	verified	verified	verified	verified	yes
+6	Düsseldorf, Stadt	Nordrhein-Westfalen	05111000	619444	independent:05111:Düsseldorf, Stadt	verified	verified	verified	verified	yes
+7	Leipzig, Stadt	Sachsen	14713000	615932	independent:14713:Leipzig, Stadt	verified	verified	verified	verified	yes
+8	Stuttgart, Landeshauptstadt	Baden-Württemberg	08111000	609365	independent:08111:Stuttgart, Stadtkreis	verified	verified	verified	verified	yes
+9	Dortmund, Stadt	Nordrhein-Westfalen	05913000	600880	independent:05913:Dortmund, Stadt	verified	verified	verified	verified	yes
+10	Bremen, Stadt	Bremen	04011000	588413	independent:04011:Bremen, Stadt	verified	verified	verified	verified	yes
+11	Essen, Stadt	Nordrhein-Westfalen	05113000	573618	independent:05113:Essen, Stadt	verified	verified	verified	verified	yes
+12	Dresden, Stadt	Sachsen	14612000	562764	independent:14612:Dresden, Stadt	verified	verified	verified	verified	yes
+13	Nürnberg	Bayern	09564000	531159	independent:09564:Nürnberg	verified	verified	verified	verified	yes
+14	Hannover, Landeshauptstadt	Niedersachsen	03241001	522803	district-seat:03241:Region Hannover	verified	verified	verified	verified	yes
+15	Duisburg, Stadt	Nordrhein-Westfalen	05112000	500810	independent:05112:Duisburg, Stadt	verified	verified	verified	verified	yes
+16	Bochum, Stadt	Nordrhein-Westfalen	05911000	358880	independent:05911:Bochum, Stadt	verified	verified	verified	verified	yes
+17	Wuppertal, Stadt	Nordrhein-Westfalen	05124000	357243	independent:05124:Wuppertal, Stadt	verified	verified	verified	verified	yes
+18	Bielefeld, Stadt	Nordrhein-Westfalen	05711000	331419	independent:05711:Bielefeld, Stadt	verified	verified	verified	verified	yes
+19	Bonn, Stadt	Nordrhein-Westfalen	05314000	323587	independent:05314:Bonn, Stadt	verified	verified	verified	verified	yes
+20	Mannheim, Universitätsstadt	Baden-Württemberg	08222000	319536	independent:08222:Mannheim, Stadtkreis	verified	verified	verified	verified	yes
+21	Karlsruhe, Stadt	Baden-Württemberg	08212000	309247	independent:08212:Karlsruhe, Stadtkreis|district-seat:08215:Karlsruhe	verified	verified	verified	verified	yes
+22	Münster, Stadt	Nordrhein-Westfalen	05515000	306368	independent:05515:Münster, Stadt	verified	verified	verified	verified	yes
+23	Augsburg	Bayern	09761000	301786	independent:09761:Augsburg|district-seat:09772:Augsburg	verified	verified	verified	verified	yes
+24	Wiesbaden, Landeshauptstadt	Hessen	06414000	288584	independent:06414:Wiesbaden, Landeshauptstadt	verified	verified	verified	verified	yes
+25	Mönchengladbach, Stadt	Nordrhein-Westfalen	05116000	267176	independent:05116:Mönchengladbach, Stadt	verified	verified	verified	verified	yes
+26	Gelsenkirchen, Stadt	Nordrhein-Westfalen	05513000	266199	independent:05513:Gelsenkirchen, Stadt	verified	verified	verified	verified	yes
+27	Aachen, Stadt	Nordrhein-Westfalen	05334002	263703	district-seat:05334:Städteregion Aachen	verified	verified	verified	verified	yes
+28	Braunschweig, Stadt	Niedersachsen	03101000	252811	independent:03101:Braunschweig, Stadt	verified	verified	verified	verified	yes
+29	Kiel, Landeshauptstadt	Schleswig-Holstein	01002000	251842	independent:01002:Kiel, Landeshauptstadt	verified	verified	verified	verified	yes
+30	Chemnitz, Stadt	Sachsen	14511000	247252	independent:14511:Chemnitz, Stadt	verified	verified	verified	verified	yes
+31	Magdeburg, Landeshauptstadt	Sachsen-Anhalt	15003000	244494	independent:15003:Magdeburg, Landeshauptstadt	verified	verified	verified	verified	yes
+32	Freiburg im Breisgau, Stadt	Baden-Württemberg	08311000	238299	independent:08311:Freiburg im Breisgau, Stadtkreis|district-seat:08315:Breisgau-Hochschwarzwald	verified	verified	verified	verified	yes
+33	Krefeld, Stadt	Nordrhein-Westfalen	05114000	230738	independent:05114:Krefeld, Stadt	verified	verified	verified	verified	yes
+34	Halle (Saale), Stadt	Sachsen-Anhalt	15002000	226186	independent:15002:Halle (Saale), Stadt	verified	verified	verified	verified	yes
+35	Mainz, Stadt	Rheinland-Pfalz	07315000	223888	independent:07315:Mainz, kreisfreie Stadt	verified	verified	verified	verified	yes
+36	Erfurt, Stadt	Thüringen	16051000	217159	independent:16051:Erfurt, Stadt	verified	verified	verified	verified	yes
+37	Lübeck, Hansestadt	Schleswig-Holstein	01003000	217061	independent:01003:Lübeck, Hansestadt	verified	verified	verified	verified	yes
+38	Oberhausen, Stadt	Nordrhein-Westfalen	05119000	213178	independent:05119:Oberhausen, Stadt	verified	verified	verified	verified	yes
+39	Rostock, Hanse- und Universitätsstadt	Mecklenburg-Vorpommern	13003000	204929	independent:13003:Rostock	verified	verified	verified	verified	yes
+40	Kassel, documenta-Stadt	Hessen	06611000	196799	independent:06611:Kassel, documenta-Stadt|district-seat:06633:Kassel	verified	verified	verified	verified	yes
+41	Hagen, Stadt der FernUniversität	Nordrhein-Westfalen	05914000	189983	independent:05914:Hagen, Stadt der FernUniversität	verified	verified	verified	verified	yes
+42	Potsdam, Stadt	Brandenburg	12054000	185137	independent:12054:Potsdam, Stadt	verified	verified	verified	verified	yes
+43	Saarbrücken, Landeshauptstadt	Saarland	10041100	182859	district-seat:10041:Regionalverband Saarbrücken	verified	verified	verified	verified	yes
+44	Hamm, Stadt	Nordrhein-Westfalen	05915000	179108	independent:05915:Hamm, Stadt	verified	verified	verified	verified	yes
+45	Ludwigshafen am Rhein, Stadt	Rheinland-Pfalz	07314000	177355	independent:07314:Ludwigshafen am Rhein, kreisfreie Stadt|district-seat:07338:Rhein-Pfalz-Kreis	verified	verified	verified	verified	yes
+46	Oldenburg (Oldb), Stadt	Niedersachsen	03403000	177055	independent:03403:Oldenburg (Oldb), Stadt	verified	verified	verified	verified	yes
+47	Mülheim an der Ruhr, Stadt	Nordrhein-Westfalen	05117000	171674	independent:05117:Mülheim an der Ruhr, Stadt	verified	verified	verified	verified	yes
+48	Leverkusen, Stadt	Nordrhein-Westfalen	05316000	168299	independent:05316:Leverkusen, Stadt	verified	verified	verified	verified	yes
+49	Darmstadt, Wissenschaftsstadt	Hessen	06411000	168253	independent:06411:Darmstadt, Wissenschaftsstadt|district-seat:06432:Darmstadt-Dieburg	verified	verified	verified	verified	yes
+50	Osnabrück, Stadt	Niedersachsen	03404000	166257	independent:03404:Osnabrück, Stadt|district-seat:03459:Osnabrück	verified	verified	verified	verified	yes
+51	Solingen, Klingenstadt	Nordrhein-Westfalen	05122000	164621	independent:05122:Solingen, Klingenstadt	verified	verified	verified	verified	yes
+52	Herne, Stadt	Nordrhein-Westfalen	05916000	156266	independent:05916:Herne, Stadt	verified	verified	verified	verified	yes
+53	Heidelberg, Stadt	Baden-Württemberg	08221000	156092	independent:08221:Heidelberg, Stadtkreis|district-seat:08226:Rhein-Neckar-Kreis	verified	verified	verified	verified	yes
+54	Paderborn, Stadt	Nordrhein-Westfalen	05774032	155906	district-seat:05774:Paderborn	verified	verified	verified	verified	yes
+55	Neuss, Stadt	Nordrhein-Westfalen	05162024	153767	district-seat:05162:Rhein-Kreis Neuss	verified	verified	verified	verified	yes
+56	Regensburg	Bayern	09362000	151517	independent:09362:Regensburg|district-seat:09375:Regensburg	verified	verified	verified	verified	yes
+57	Ingolstadt	Bayern	09161000	140799	independent:09161:Ingolstadt	verified	verified	verified	verified	yes
+58	Pforzheim, Stadt	Baden-Württemberg	08231000	134422	independent:08231:Pforzheim, Stadtkreis|district-seat:08236:Enzkreis	verified	verified	verified	verified	yes
+59	Würzburg	Bayern	09663000	133753	independent:09663:Würzburg|district-seat:09679:Würzburg	verified	verified	verified	verified	yes
+60	Offenbach am Main, Stadt	Hessen	06413000	133195	independent:06413:Offenbach am Main, Stadt	verified	verified	verified	verified	yes
+61	Heilbronn, Universitätsstadt	Baden-Württemberg	08121000	132516	independent:08121:Heilbronn, Stadtkreis|district-seat:08125:Heilbronn	verified	verified	verified	verified	yes
+62	Fürth	Bayern	09563000	131344	independent:09563:Fürth	verified	verified	verified	verified	yes
+63	Göttingen, Stadt	Niedersachsen	03159016	130521	district-seat:03159:Göttingen	verified	verified	verified	verified	yes
+64	Ulm, Universitätsstadt	Baden-Württemberg	08421000	130288	independent:08421:Ulm, Stadtkreis|district-seat:08425:Alb-Donau-Kreis	verified	verified	verified	verified	yes
+65	Wolfsburg, Stadt	Niedersachsen	03103000	129813	independent:03103:Wolfsburg, Stadt	verified	verified	verified	verified	yes
+66	Reutlingen, Stadt	Baden-Württemberg	08415061	119040	district-seat:08415:Reutlingen	verified	verified	verified	verified	yes
+67	Bremerhaven, Stadt	Bremen	04012000	118502	independent:04012:Bremerhaven, Stadt	verified	verified	verified	verified	yes
+68	Bottrop, Stadt	Nordrhein-Westfalen	05512000	118482	independent:05512:Bottrop, Stadt	verified	verified	verified	verified	yes
+69	Erlangen	Bayern	09562000	116450	independent:09562:Erlangen|district-seat:09572:Erlangen-Höchstadt	verified	verified	verified	verified	yes
+70	Recklinghausen, Stadt	Nordrhein-Westfalen	05562032	114851	district-seat:05562:Recklinghausen	verified	verified	verified	verified	yes
+71	Remscheid, Stadt	Nordrhein-Westfalen	05120000	113333	independent:05120:Remscheid, Stadt	verified	verified	verified	verified	yes
+72	Koblenz, Stadt	Rheinland-Pfalz	07111000	113020	independent:07111:Koblenz, kreisfreie Stadt|district-seat:07137:Mayen-Koblenz	verified	verified	verified	verified	yes
+73	Bergisch Gladbach, Stadt	Nordrhein-Westfalen	05378004	111174	district-seat:05378:Rheinisch-Bergischer Kreis	verified	verified	verified	verified	yes
+74	Jena, Stadt	Thüringen	16053000	109353	independent:16053:Jena, Stadt	verified	verified	verified	verified	yes
+75	Trier, Stadt	Rheinland-Pfalz	07211000	105054	independent:07211:Trier, kreisfreie Stadt|district-seat:07235:Trier-Saarburg	verified	verified	verified	verified	yes
+76	Salzgitter, Stadt	Niedersachsen	03102000	104433	independent:03102:Salzgitter, Stadt	verified	verified	verified	verified	yes
+77	Siegen, Universitätsstadt	Nordrhein-Westfalen	05970040	102450	district-seat:05970:Siegen-Wittgenstein	verified	verified	verified	verified	yes
+78	Kaiserslautern, Stadt	Rheinland-Pfalz	07312000	100247	independent:07312:Kaiserslautern, kreisfreie Stadt|district-seat:07335:Kaiserslautern	verified	verified	verified	verified	yes
+79	Gütersloh, Stadt	Nordrhein-Westfalen	05754008	99854	district-seat:05754:Gütersloh	verified	verified	verified	verified	yes
+80	Hanau, Brüder-Grimm-Stadt	Hessen	06415000	98582	independent:06415:Hanau, Brüder-Grimm-Stadt	verified	verified	verified	verified	yes
+81	Hildesheim, Stadt	Niedersachsen	03254021	98207	district-seat:03254:Hildesheim	verified	verified	verified	verified	yes
+82	Schwerin, Landeshauptstadt	Mecklenburg-Vorpommern	13004000	97922	independent:13004:Schwerin	verified	verified	verified	verified	yes
+83	Flensburg, Stadt	Schleswig-Holstein	01001000	95568	independent:01001:Flensburg, Stadt	verified	verified	verified	verified	yes
+84	Esslingen am Neckar, Stadt	Baden-Württemberg	08116019	95419	district-seat:08116:Esslingen	verified	verified	verified	verified	yes
+85	Gera, Stadt	Thüringen	16052000	95162	independent:16052:Gera, Stadt	verified	verified	verified	verified	yes
+86	Cottbus/Chóśebuz, Stadt	Brandenburg	12052000	95140	independent:12052:Cottbus, Stadt	verified	verified	verified	verified	yes
+87	Düren, Stadt	Nordrhein-Westfalen	05358008	94539	district-seat:05358:Düren	verified	verified	verified	verified	yes
+88	Ludwigsburg, Stadt	Baden-Württemberg	08118048	93002	district-seat:08118:Ludwigsburg	verified	verified	verified	verified	yes
+89	Tübingen, Universitätsstadt	Baden-Württemberg	08416041	92607	district-seat:08416:Tübingen	verified	verified	verified	verified	yes
+90	Villingen-Schwenningen, Stadt	Baden-Württemberg	08326074	89766	district-seat:08326:Schwarzwald-Baar-Kreis	verified	verified	verified	verified	yes
+91	Gießen, Universitätsstadt	Hessen	06531005	88544	district-seat:06531:Gießen	verified	verified	verified	verified	yes
+92	Worms, Stadt	Rheinland-Pfalz	07319000	86921	independent:07319:Worms, kreisfreie Stadt	verified	verified	verified	verified	yes
+93	Konstanz, Universitätsstadt	Baden-Württemberg	08335043	86691	district-seat:08335:Konstanz	verified	verified	verified	verified	yes
+94	Zwickau, Stadt, Hochschulstadt	Sachsen	14524330	86405	district-seat:14524:Zwickau	verified	verified	verified	verified	yes
+95	Minden, Stadt	Nordrhein-Westfalen	05770024	83598	district-seat:05770:Minden-Lübbecke	verified	verified	verified	verified	yes
+96	Delmenhorst, Stadt	Niedersachsen	03401000	81274	independent:03401:Delmenhorst, Stadt	verified	verified	verified	verified	yes
+97	Neumünster, Stadt	Schleswig-Holstein	01004000	80145	independent:01004:Neumünster, Stadt	verified	verified	verified	verified	yes
+98	Viersen, Stadt	Nordrhein-Westfalen	05166032	78227	district-seat:05166:Viersen	verified	verified	verified	verified	yes
+99	Bamberg	Bayern	09461000	77218	independent:09461:Bamberg|district-seat:09471:Bamberg	verified	verified	verified	verified	yes
+100	Wilhelmshaven, Stadt	Niedersachsen	03405000	75324	independent:03405:Wilhelmshaven, Stadt	verified	verified	verified	verified	yes
+101	Dessau-Roßlau, Stadt	Sachsen-Anhalt	15001000	75035	independent:15001:Dessau-Roßlau, Stadt	verified	verified	verified	verified	yes
+102	Lüneburg, Hansestadt	Niedersachsen	03355022	74502	district-seat:03355:Lüneburg	verified	verified	verified	verified	yes
+103	Detmold, Stadt	Nordrhein-Westfalen	05766020	74438	district-seat:05766:Lippe	verified	verified	verified	verified	yes
+104	Brandenburg an der Havel, Stadt	Brandenburg	12051000	73945	independent:12051:Brandenburg an der Havel, Stadt	verified	verified	verified	verified	yes
+105	Marburg, Universitätsstadt	Hessen	06534014	73571	district-seat:06534:Marburg-Biedenkopf	verified	verified	verified	verified	yes
+106	Aschaffenburg	Bayern	09661000	73326	independent:09661:Aschaffenburg|district-seat:09671:Aschaffenburg	verified	verified	verified	verified	yes
+107	Bayreuth	Bayern	09462000	72919	independent:09462:Bayreuth|district-seat:09472:Bayreuth	verified	verified	verified	verified	yes
+108	Landshut	Bayern	09261000	71922	independent:09261:Landshut|district-seat:09274:Landshut	verified	verified	verified	verified	yes
+109	Lüdenscheid, Stadt	Nordrhein-Westfalen	05962032	70810	district-seat:05962:Märkischer Kreis	verified	verified	verified	verified	yes
+110	Kempten (Allgäu)	Bayern	09763000	67916	independent:09763:Kempten (Allgäu)	verified	verified	verified	verified	yes
+111	Aalen, Stadt	Baden-Württemberg	08136088	67675	district-seat:08136:Ostalbkreis	verified	verified	verified	verified	yes
+112	Neuwied, Stadt	Rheinland-Pfalz	07138045	67201	district-seat:07138:Neuwied	verified	verified	verified	verified	yes
+113	Herford, Hansestadt	Nordrhein-Westfalen	05758012	67074	district-seat:05758:Herford	verified	verified	verified	verified	yes
+114	Celle, Stadt	Niedersachsen	03351006	66930	district-seat:03351:Celle	verified	verified	verified	verified	yes
+115	Rosenheim	Bayern	09163000	65808	independent:09163:Rosenheim|district-seat:09187:Rosenheim	verified	verified	verified	verified	yes
+116	Fulda, Stadt	Hessen	06631009	65755	district-seat:06631:Fulda	verified	verified	verified	verified	yes
+117	Weimar, Stadt	Thüringen	16055000	65566	independent:16055:Weimar, Stadt	verified	verified	verified	verified	yes
+118	Plauen, Stadt, Hochschulstadt	Sachsen	14523320	64893	district-seat:14523:Vogtlandkreis	verified	verified	verified	verified	yes
+119	Offenburg, Stadt	Baden-Württemberg	08317096	63437	district-seat:08317:Ortenaukreis	verified	verified	verified	verified	yes
+120	Neu-Ulm, GKSt	Bayern	09775135	62843	district-seat:09775:Neu-Ulm	verified	verified	verified	verified	yes
+121	Friedrichshafen, Stadt	Baden-Württemberg	08435016	62781	district-seat:08435:Bodenseekreis	verified	verified	verified	verified	yes
+122	Bergheim, Stadt	Nordrhein-Westfalen	05362008	61976	district-seat:05362:Rhein-Erft-Kreis	verified	verified	verified	verified	yes
+123	Wesel, Stadt	Nordrhein-Westfalen	05170048	60717	district-seat:05170:Wesel	verified	verified	verified	verified	yes
+124	Euskirchen, Stadt	Nordrhein-Westfalen	05366016	59977	district-seat:05366:Euskirchen	verified	verified	verified	verified	yes
+125	Neubrandenburg, Vier-Tore-Stadt	Mecklenburg-Vorpommern	13071107	59494	district-seat:13071:Mecklenburgische Seenplatte	verified	verified	verified	verified	yes
+126	Göppingen, Stadt	Baden-Württemberg	08117026	58678	district-seat:08117:Göppingen	verified	verified	verified	verified	yes
+127	Hameln, Stadt	Niedersachsen	03252006	58152	district-seat:03252:Hameln-Pyrmont	verified	verified	verified	verified	yes
+128	Unna, Stadt	Nordrhein-Westfalen	05978036	57961	district-seat:05978:Unna	verified	verified	verified	verified	yes
+129	Nordhorn, Stadt	Niedersachsen	03456015	57372	district-seat:03456:Grafschaft Bentheim	verified	verified	verified	verified	yes
+130	Waiblingen, Stadt	Baden-Württemberg	08119079	57186	district-seat:08119:Rems-Murr-Kreis	verified	verified	verified	verified	yes
+131	Baden-Baden, Stadt	Baden-Württemberg	08211000	56952	independent:08211:Baden-Baden, Stadtkreis	verified	verified	verified	verified	yes
+132	Bad Homburg v. d. Höhe, Stadt, Kurstadt	Hessen	06434001	56938	district-seat:06434:Hochtaunuskreis	verified	verified	verified	verified	yes
+133	Frankfurt (Oder), Stadt	Brandenburg	12053000	56586	independent:12053:Frankfurt (Oder), Stadt	verified	verified	verified	verified	yes
+134	Greifswald, Universitäts- und Hansestadt	Mecklenburg-Vorpommern	13075039	56154	district-seat:13075:Vorpommern-Greifswald	verified	verified	verified	verified	yes
+135	Stralsund, Hansestadt	Mecklenburg-Vorpommern	13073088	55481	district-seat:13073:Vorpommern-Rügen	verified	verified	verified	verified	yes
+136	Görlitz, Stadt, Hochschulstadt	Sachsen	14626110	55065	district-seat:14626:Görlitz	verified	verified	verified	verified	yes
+137	Wetzlar, Stadt	Hessen	06532023	54865	district-seat:06532:Lahn-Dill-Kreis	verified	verified	verified	verified	yes
+138	Schweinfurt	Bayern	09662000	54539	independent:09662:Schweinfurt|district-seat:09678:Schweinfurt	verified	verified	verified	verified	yes
+139	Bad Kreuznach, Stadt	Rheinland-Pfalz	07133006	54347	district-seat:07133:Bad Kreuznach	verified	verified	verified	verified	yes
+140	Passau	Bayern	09262000	53523	independent:09262:Passau|district-seat:09275:Passau	verified	verified	verified	verified	yes
+141	Kleve, Stadt	Nordrhein-Westfalen	05154036	53094	district-seat:05154:Kleve	verified	verified	verified	verified	yes
+142	Neustadt an der Weinstraße, Stadt	Rheinland-Pfalz	07316000	52882	independent:07316:Neustadt an der Weinstraße, kreisfreie Stadt	verified	verified	verified	verified	yes
+143	Wolfenbüttel, Stadt	Niedersachsen	03158037	52511	district-seat:03158:Wolfenbüttel	verified	verified	verified	verified	yes
+144	Elmshorn, Stadt	Schleswig-Holstein	01056015	51375	district-seat:01056:Pinneberg	verified	verified	verified	verified	yes
+145	Gummersbach, Stadt	Nordrhein-Westfalen	05374012	51332	district-seat:05374:Oberbergischer Kreis	verified	verified	verified	verified	yes
+146	Lörrach, Stadt	Baden-Württemberg	08336050	51274	district-seat:08336:Lörrach	verified	verified	verified	verified	yes
+147	Böblingen, Stadt	Baden-Württemberg	08115003	51204	district-seat:08115:Böblingen	verified	verified	verified	verified	yes
+148	Peine, Stadt	Niedersachsen	03157006	51005	district-seat:03157:Peine	verified	verified	verified	verified	yes
+149	Rastatt, Stadt	Baden-Württemberg	08216043	50753	district-seat:08216:Rastatt	verified	verified	verified	verified	yes
+150	Heidenheim an der Brenz, Stadt	Baden-Württemberg	08135019	50612	district-seat:08135:Heidenheim	verified	verified	verified	verified	yes
+151	Ravensburg, Stadt	Baden-Württemberg	08436064	50549	district-seat:08436:Ravensburg	verified	verified	verified	verified	yes
+152	Oranienburg, Stadt	Brandenburg	12065256	49824	district-seat:12065:Oberhavel	verified	verified	verified	verified	yes
+153	Cuxhaven, Stadt	Niedersachsen	03352011	49545	district-seat:03352:Cuxhaven	verified	verified	verified	verified	yes
+154	Straubing	Bayern	09263000	49061	independent:09263:Straubing|district-seat:09278:Straubing-Bogen	verified	verified	verified	verified	yes
+155	Speyer, Stadt	Rheinland-Pfalz	07318000	49035	independent:07318:Speyer, kreisfreie Stadt	verified	verified	verified	verified	yes
+156	Emden, Stadt	Niedersachsen	03402000	49009	independent:03402:Emden, Stadt	verified	verified	verified	verified	yes
+157	Freising, GKSt	Bayern	09178124	48953	district-seat:09178:Freising	verified	verified	verified	verified	yes
+158	Stade, Hansestadt	Niedersachsen	03359038	48699	district-seat:03359:Stade	verified	verified	verified	verified	yes
+159	Landau in der Pfalz, Stadt	Rheinland-Pfalz	07313000	48280	independent:07313:Landau in der Pfalz, kreisfreie Stadt|district-seat:07337:Südliche Weinstraße	verified	verified	verified	verified	yes
+160	Frankenthal (Pfalz), Stadt	Rheinland-Pfalz	07311000	48134	independent:07311:Frankenthal (Pfalz), kreisfreie Stadt	verified	verified	verified	verified	yes
+161	Soest, Stadt	Nordrhein-Westfalen	05974040	47752	district-seat:05974:Soest	verified	verified	verified	verified	yes
+162	Dachau, GKSt	Bayern	09174115	47461	district-seat:09174:Dachau	verified	verified	verified	verified	yes
+163	Goslar, Stadt	Niedersachsen	03153017	47454	district-seat:03153:Goslar	verified	verified	verified	verified	yes
+164	Hof	Bayern	09464000	46624	independent:09464:Hof|district-seat:09475:Hof	verified	verified	verified	verified	yes
+165	Kaufbeuren	Bayern	09762000	46282	independent:09762:Kaufbeuren	verified	verified	verified	verified	yes
+166	Gotha, Stadt	Thüringen	16067029	45904	district-seat:16067:Gotha	verified	verified	verified	verified	yes
+167	Wittenberg, Lutherstadt	Sachsen-Anhalt	15091375	44937	district-seat:15091:Wittenberg	verified	verified	verified	verified	yes
+168	Memmingen	Bayern	09764000	44378	independent:09764:Memmingen	verified	verified	verified	verified	yes
+169	Homburg, Kreisstadt	Saarland	10045114	43412	district-seat:10045:Saarpfalz-Kreis	verified	verified	verified	verified	yes
+170	Borken, Stadt	Nordrhein-Westfalen	05554012	43170	district-seat:05554:Borken	verified	verified	verified	verified	yes
+171	Heinsberg, Stadt	Nordrhein-Westfalen	05370016	43116	district-seat:05370:Heinsberg	verified	verified	verified	verified	yes
+172	Wismar, Hansestadt	Mecklenburg-Vorpommern	13074087	43103	district-seat:13074:Nordwestmecklenburg	verified	verified	verified	verified	yes
+173	Gifhorn, Stadt	Niedersachsen	03151009	42816	district-seat:03151:Gifhorn	verified	verified	verified	verified	yes
+174	Schwäbisch Hall, Stadt	Baden-Württemberg	08127076	42705	district-seat:08127:Schwäbisch Hall	verified	verified	verified	verified	yes
+175	Amberg	Bayern	09361000	42631	independent:09361:Amberg|district-seat:09371:Amberg-Sulzbach	verified	verified	verified	verified	yes
+176	Aurich, Stadt	Niedersachsen	03452001	42575	district-seat:03452:Aurich	verified	verified	verified	verified	yes
+177	Weiden i.d.OPf.	Bayern	09363000	42453	independent:09363:Weiden i.d.OPf.	verified	verified	verified	verified	yes
+178	Siegburg, Stadt	Nordrhein-Westfalen	05382060	42204	district-seat:05382:Rhein-Sieg-Kreis	verified	verified	verified	verified	yes
+179	Eberswalde, Stadt	Brandenburg	12060052	41867	district-seat:12060:Barnim	verified	verified	verified	verified	yes
+180	Neumarkt i.d.OPf., GKSt	Bayern	09373147	41258	district-seat:09373:Neumarkt i.d.OPf.	verified	verified	verified	verified	yes
+181	Freiberg, Stadt, Universitätsstadt	Sachsen	14522180	41205	district-seat:14522:Mittelsachsen	verified	verified	verified	verified	yes
+182	Coburg	Bayern	09463000	40970	independent:09463:Coburg|district-seat:09473:Coburg	verified	verified	verified	verified	yes
+183	Schwabach	Bayern	09565000	40702	independent:09565:Schwabach	verified	verified	verified	verified	yes
+184	Ansbach	Bayern	09561000	40554	independent:09561:Ansbach|district-seat:09571:Ansbach	verified	verified	verified	verified	yes
+185	Nordhausen, Stadt	Thüringen	16062041	40301	district-seat:16062:Nordhausen	verified	verified	verified	verified	yes
+186	Pirna, Stadt	Sachsen	14628270	40039	district-seat:14628:Sächsische Schweiz-Osterzgebirge	verified	verified	verified	verified	yes
+187	Mettmann, Stadt	Nordrhein-Westfalen	05158024	39595	district-seat:05158:Mettmann	verified	verified	verified	verified	yes
+188	Pirmasens, Stadt	Rheinland-Pfalz	07317000	39389	independent:07317:Pirmasens, kreisfreie Stadt|district-seat:07340:Südwestpfalz	verified	verified	verified	verified	yes
+189	Hofheim am Taunus, Kreisstadt	Hessen	06436007	39149	district-seat:06436:Main-Taunus-Kreis	verified	verified	verified	verified	yes
+190	Coesfeld, Stadt	Nordrhein-Westfalen	05558012	38197	district-seat:05558:Coesfeld	verified	verified	verified	verified	yes
+191	Stendal, Hansestadt	Sachsen-Anhalt	15090535	37750	district-seat:15090:Stendal	verified	verified	verified	verified	yes
+192	Warendorf, Stadt	Nordrhein-Westfalen	05570052	37705	district-seat:05570:Warendorf	verified	verified	verified	verified	yes
+193	Saarlouis, Kreisstadt	Saarland	10044115	37675	district-seat:10044:Saarlouis	verified	verified	verified	verified	yes
+194	Fürstenfeldbruck, GKSt	Bayern	09179121	37666	district-seat:09179:Fürstenfeldbruck	verified	verified	verified	verified	yes
+195	Erding, GKSt	Bayern	09177117	37341	district-seat:09177:Erding	verified	verified	verified	verified	yes
+196	Bautzen / Budyšin, Stadt, Hochschulstadt / Wysokošulske město	Sachsen	14625020	37306	district-seat:14625:Bautzen	verified	verified	verified	verified	yes
+197	Tuttlingen, Stadt	Baden-Württemberg	08327050	37093	district-seat:08327:Tuttlingen	verified	verified	verified	verified	yes
+198	Winsen (Luhe), Stadt	Niedersachsen	03353040	37050	district-seat:03353:Harburg	verified	verified	verified	verified	yes
+199	Meppen, Stadt	Niedersachsen	03454035	36984	district-seat:03454:Emsland	verified	verified	verified	verified	yes
+200	Halberstadt, Stadt	Sachsen-Anhalt	15085135	36615	district-seat:15085:Harz	verified	verified	verified	verified	yes
+201	Cloppenburg, Stadt	Niedersachsen	03453004	36535	district-seat:03453:Cloppenburg	verified	verified	verified	verified	yes
+202	Mühlhausen/Thüringen, Stadt	Thüringen	16064046	36155	district-seat:16064:Unstrut-Hainich-Kreis	missing	verified	verified	verified	no
+203	Limburg a. d. Lahn, Kreisstadt	Hessen	06533009	35802	district-seat:06533:Limburg-Weilburg	verified	verified	verified	verified	yes
+204	Balingen, Stadt	Baden-Württemberg	08417002	35744	district-seat:08417:Zollernalbkreis	verified	verified	verified	verified	yes
+205	Dietzenbach, Kreisstadt	Hessen	06438001	35458	district-seat:06438:Offenbach	verified	verified	verified	verified	yes
+206	Deggendorf, GKSt	Bayern	09271119	35166	district-seat:09271:Deggendorf	verified	verified	verified	verified	yes
+207	Ingelheim am Rhein, Stadt	Rheinland-Pfalz	07339030	34903	district-seat:07339:Mainz-Bingen	verified	verified	verified	verified	yes
+208	Steinfurt, Stadt	Nordrhein-Westfalen	05566084	34822	district-seat:05566:Steinfurt	missing	missing	verified	verified	no
+209	Merseburg, Stadt	Sachsen-Anhalt	15088220	34491	district-seat:15088:Saalekreis	verified	verified	verified	verified	yes
+210	Leer (Ostfriesland), Stadt	Niedersachsen	03457013	34277	district-seat:03457:Leer	verified	verified	verified	verified	yes
+211	Biberach an der Riß, Stadt	Baden-Württemberg	08426021	34275	district-seat:08426:Biberach	verified	verified	verified	verified	yes
+212	Suhl, Stadt	Thüringen	16054000	33976	independent:16054:Suhl, Stadt	missing	verified	verified	verified	no
+213	Vechta, Stadt	Niedersachsen	03460009	33768	district-seat:03460:Vechta	verified	verified	verified	verified	yes
+214	Forchheim, GKSt	Bayern	09474126	33359	district-seat:09474:Forchheim	verified	verified	verified	verified	yes
+215	Zweibrücken, Stadt	Rheinland-Pfalz	07320000	33178	independent:07320:Zweibrücken, kreisfreie Stadt	verified	verified	verified	missing	no
+216	Itzehoe, Stadt	Schleswig-Holstein	01061046	32850	district-seat:01061:Steinburg	verified	verified	verified	verified	yes
+217	Uelzen, Hansestadt	Niedersachsen	03360025	32703	district-seat:03360:Uelzen	verified	verified	verified	verified	yes
+218	Nienburg (Weser), Stadt	Niedersachsen	03256022	32644	district-seat:03256:Nienburg (Weser)	verified	verified	verified	verified	yes
+219	Neuruppin, Stadt	Brandenburg	12068320	31887	district-seat:12068:Ostprignitz-Ruppin	verified	verified	verified	verified	yes
+220	Naumburg (Saale), Stadt	Sachsen-Anhalt	15084355	31617	district-seat:15084:Burgenlandkreis	verified	verified	verified	missing	no
+221	Merzig, Kreisstadt	Saarland	10042113	31341	district-seat:10042:Merzig-Wadern	verified	verified	verified	verified	yes
+222	Altenburg, Stadt	Thüringen	16077001	30867	district-seat:16077:Altenburger Land	verified	verified	verified	verified	yes
+223	Bad Hersfeld, Kreisstadt, Kurstadt	Hessen	06632002	30632	district-seat:06632:Hersfeld-Rotenburg	verified	verified	verified	missing	no
+224	Bernburg (Saale), Stadt	Sachsen-Anhalt	15089030	30572	district-seat:15089:Salzlandkreis	missing	missing	missing	missing	no
+225	Friedberg (Hessen), Kreisstadt	Hessen	06440008	30448	district-seat:06440:Wetteraukreis	missing	missing	missing	missing	no
+226	Rendsburg, Stadt	Schleswig-Holstein	01058135	30305	district-seat:01058:Rendsburg-Eckernförde	missing	missing	missing	missing	no
+227	Neuburg a.d.Donau, GKSt	Bayern	09185149	30039	district-seat:09185:Neuburg-Schrobenhausen	verified	verified	verified	verified	yes
+228	Schwandorf, GKSt	Bayern	09376161	29836	district-seat:09376:Schwandorf	verified	verified	verified	verified	yes
+229	Osterholz-Scharmbeck, Stadt	Niedersachsen	03356007	29757	district-seat:03356:Osterholz	missing	missing	missing	missing	no
+230	Emmendingen, Stadt	Baden-Württemberg	08316011	29530	district-seat:08316:Emmendingen	verified	verified	verified	verified	yes
+231	Meschede, Kreis- und  Hochschulstadt	Nordrhein-Westfalen	05958032	29446	district-seat:05958:Hochsauerlandkreis	missing	missing	missing	missing	no
+232	Landsberg am Lech, GKSt	Bayern	09181130	29230	district-seat:09181:Landsberg am Lech	verified	verified	verified	verified	yes
+233	Meißen, Stadt	Sachsen	14627140	28863	district-seat:14627:Meißen	missing	missing	missing	missing	no
+234	Güstrow, Barlachstadt	Mecklenburg-Vorpommern	13072043	28861	district-seat:13072:Landkreis Rostock	missing	missing	missing	missing	no
+235	Arnstadt, Stadt	Thüringen	16070004	28509	district-seat:16070:Ilm-Kreis	missing	missing	missing	missing	no
+236	Saalfeld/Saale, Stadt	Thüringen	16073077	28474	district-seat:16073:Saalfeld-Rudolstadt	missing	missing	missing	missing	no
+237	Bad Neuenahr-Ahrweiler, Stadt	Rheinland-Pfalz	07131007	28264	district-seat:07131:Ahrweiler	missing	missing	missing	missing	no
+238	Garmisch-Partenkirchen, M	Bayern	09180117	28088	district-seat:09180:Garmisch-Partenkirchen	verified	verified	verified	verified	yes
+239	Heppenheim (Bergstraße), Kreisstadt	Hessen	06431011	28031	district-seat:06431:Bergstraße	missing	missing	missing	missing	no
+240	Höxter, Stadt	Nordrhein-Westfalen	05762020	27908	district-seat:05762:Höxter	missing	missing	missing	missing	no
+241	Schwelm, Stadt	Nordrhein-Westfalen	05954024	27880	district-seat:05954:Ennepe-Ruhr-Kreis	missing	missing	missing	missing	no
+242	Verden (Aller), Stadt	Niedersachsen	03361012	27273	district-seat:03361:Verden	missing	missing	missing	missing	no
+243	Pfaffenhofen a.d.Ilm, St	Bayern	09186143	27228	district-seat:09186:Pfaffenhofen a.d.Ilm	verified	verified	verified	verified	yes
+244	Northeim, Stadt	Niedersachsen	03155011	27174	district-seat:03155:Northeim	missing	missing	missing	missing	no
+245	Kulmbach, GKSt	Bayern	09477128	26511	district-seat:09477:Kulmbach	verified	verified	verified	verified	yes
+246	Zirndorf, St	Bayern	09573134	26229	district-seat:09573:Fürth	verified	verified	verified	verified	yes
+247	Lauf a.d.Pegnitz, St	Bayern	09574138	25754	district-seat:09574:Nürnberger Land	verified	verified	verified	verified	yes
+248	Lindau (Bodensee), GKSt	Bayern	09776116	25702	district-seat:09776:Lindau (Bodensee)	verified	verified	verified	verified	yes
+249	Schleswig, Stadt	Schleswig-Holstein	01059075	25567	district-seat:01059:Schleswig-Flensburg	missing	missing	missing	missing	no
+250	Roth, St	Bayern	09576143	25473	district-seat:09576:Roth	verified	verified	verified	verified	yes
+251	Groß-Gerau, Stadt	Hessen	06433006	25401	district-seat:06433:Groß-Gerau	missing	missing	missing	missing	no
+252	St. Wendel, Kreisstadt	Saarland	10046117	25365	district-seat:10046:St. Wendel	missing	missing	missing	missing	no
+253	Sangerhausen, Stadt	Sachsen-Anhalt	15087370	25163	district-seat:15087:Mansfeld-Südharz	missing	missing	missing	missing	no
+254	Waldshut-Tiengen, Stadt	Baden-Württemberg	08337126	25084	district-seat:08337:Waldshut	verified	verified	verified	verified	yes
+255	Helmstedt, Stadt	Niedersachsen	03154028	25048	district-seat:03154:Helmstedt	missing	missing	missing	missing	no
+256	Rottweil, Stadt	Baden-Württemberg	08325049	25001	district-seat:08325:Rottweil	verified	verified	verified	verified	yes
+257	Bad Oldesloe, Stadt	Schleswig-Holstein	01062004	24981	district-seat:01062:Stormarn	missing	missing	missing	missing	no
+258	Meiningen, Stadt	Thüringen	16066042	24810	district-seat:16066:Schmalkalden-Meiningen	missing	missing	missing	missing	no
+259	Rathenow, Stadt	Brandenburg	12063252	24761	district-seat:12063:Havelland	missing	missing	missing	missing	no
+260	Calw, Stadt	Baden-Württemberg	08235085	24750	district-seat:08235:Calw	verified	verified	verified	verified	yes
+261	Starnberg, St	Bayern	09188139	24602	district-seat:09188:Starnberg	verified	verified	verified	verified	yes
+262	Freudenstadt, Stadt	Baden-Württemberg	08237028	24537	district-seat:08237:Freudenstadt	verified	verified	verified	verified	yes
+263	Olpe, Stadt	Nordrhein-Westfalen	05966024	24518	district-seat:05966:Olpe	missing	missing	missing	missing	no
+264	Mosbach, Stadt	Baden-Württemberg	08225058	24393	district-seat:08225:Neckar-Odenwald-Kreis	verified	verified	verified	verified	yes
+265	Husum, Stadt	Schleswig-Holstein	01054056	23976	district-seat:01054:Nordfriesland	missing	missing	missing	missing	no
+266	Westerstede, Stadt	Niedersachsen	03451007	23956	district-seat:03451:Ammerland	missing	missing	missing	missing	no
+267	Köthen (Anhalt), Stadt	Sachsen-Anhalt	15082180	23831	district-seat:15082:Anhalt-Bitterfeld	missing	missing	missing	missing	no
+268	Weilheim i.OB, St	Bayern	09190157	23406	district-seat:09190:Weilheim-Schongau	verified	verified	verified	verified	yes
+269	Gelnhausen, Barbarossastadt, Kreisstadt	Hessen	06435010	23401	district-seat:06435:Main-Kinzig-Kreis	missing	missing	missing	missing	no
+270	Rotenburg (Wümme), Stadt	Niedersachsen	03357039	23211	district-seat:03357:Rotenburg (Wümme)	missing	missing	missing	missing	no
+271	Bad Kissingen, GKSt	Bayern	09672114	23191	district-seat:09672:Bad Kissingen	verified	verified	verified	verified	yes
+272	Senftenberg/Zły Komorow, Stadt	Brandenburg	12066304	23147	district-seat:12066:Oberspreewald-Lausitz	missing	missing	missing	missing	no
+273	Kitzingen, GKSt	Bayern	09675141	23028	district-seat:09675:Kitzingen	verified	verified	verified	verified	yes
+274	Salzwedel, Hansestadt	Sachsen-Anhalt	15081455	22924	district-seat:15081:Altmarkkreis Salzwedel	missing	missing	missing	missing	no
+275	Burg, Stadt	Sachsen-Anhalt	15086015	22838	district-seat:15086:Jerichower Land	missing	missing	missing	missing	no
+276	Korbach, Hansestadt, Kreisstadt	Hessen	06635015	22789	district-seat:06635:Waldeck-Frankenberg	missing	missing	missing	missing	no
+277	Sonneberg, Stadt	Thüringen	16072018	22649	district-seat:16072:Sonneberg	missing	missing	missing	missing	no
+278	Mühldorf a.Inn, St	Bayern	09183128	22624	district-seat:09183:Mühldorf a.Inn	verified	verified	verified	verified	yes
+279	Apolda, Stadt	Thüringen	16071001	22572	district-seat:16071:Weimarer Land	missing	missing	missing	missing	no
+280	Stadthagen, Stadt	Niedersachsen	03257035	22556	district-seat:03257:Schaumburg	missing	missing	missing	missing	no
+281	Bad Salzungen, Stadt	Thüringen	16063003	22234	district-seat:16063:Wartburgkreis	missing	missing	missing	missing	no
+282	Heide, Stadt	Schleswig-Holstein	01051044	22125	district-seat:01051:Dithmarschen	missing	missing	missing	missing	no
+283	Aichach, St	Bayern	09771113	22011	district-seat:09771:Aichach-Friedberg	verified	verified	verified	verified	yes
+284	Sonthofen, St	Bayern	09780139	21641	district-seat:09780:Oberallgäu	verified	verified	verified	verified	yes
+285	Germersheim, Stadt	Rheinland-Pfalz	07334007	21532	district-seat:07334:Germersheim	missing	missing	missing	missing	no
+286	Wildeshausen, Stadt	Niedersachsen	03458014	21347	district-seat:03458:Oldenburg	missing	missing	missing	missing	no
+287	Günzburg, GKSt	Bayern	09774135	21291	district-seat:09774:Günzburg	verified	verified	verified	verified	yes
+288	Luckenwalde, Stadt	Brandenburg	12072232	21077	district-seat:12072:Teltow-Fläming	missing	missing	missing	missing	no
+289	Traunstein, GKSt	Bayern	09189155	20977	district-seat:09189:Traunstein	verified	verified	verified	verified	yes
+290	Dingolfing, St	Bayern	09279112	20890	district-seat:09279:Dingolfing-Landau	verified	verified	verified	verified	yes
+291	Sondershausen, Stadt	Thüringen	16065067	20590	district-seat:16065:Kyffhäuserkreis	missing	missing	missing	missing	no
+292	Lichtenfels, St	Bayern	09478139	20452	district-seat:09478:Lichtenfels	verified	verified	verified	verified	yes
+293	Borna, Stadt	Sachsen	14729050	20129	district-seat:14729:Leipzig	missing	missing	missing	missing	no
+294	Donauwörth, GKSt	Bayern	09779131	20024	district-seat:09779:Donau-Ries	verified	verified	verified	verified	yes
+295	Wittmund, Stadt	Niedersachsen	03462019	19951	district-seat:03462:Wittmund	missing	missing	missing	missing	no
+296	Torgau, Stadt	Sachsen	14730310	19855	district-seat:14730:Nordsachsen	missing	missing	missing	missing	no
+297	Bad Tölz, St	Bayern	09173112	19652	district-seat:09173:Bad Tölz-Wolfratshausen	verified	verified	verified	verified	yes
+298	Dillingen a.d.Donau, GKSt	Bayern	09773125	19643	district-seat:09773:Dillingen a.d.Donau	verified	verified	verified	verified	yes
+299	Alzey, Stadt	Rheinland-Pfalz	07331003	19305	district-seat:07331:Alzey-Worms	missing	missing	missing	missing	no
+300	Wittlich, Stadt	Rheinland-Pfalz	07231134	19186	district-seat:07231:Bernkastel-Wittlich	missing	missing	missing	missing	no
+301	Haldensleben, Stadt	Sachsen-Anhalt	15083270	19170	district-seat:15083:Börde	missing	missing	missing	missing	no
+302	Greiz, Stadt	Thüringen	16076022	19136	district-seat:16076:Greiz	missing	missing	missing	missing	no
+303	Bad Dürkheim, Stadt	Rheinland-Pfalz	07332002	19002	district-seat:07332:Bad Dürkheim	missing	missing	missing	missing	no
+304	Holzminden, Stadt	Niedersachsen	03255023	18921	district-seat:03255:Holzminden	missing	missing	missing	missing	no
+305	Annaberg-Buchholz, Stadt	Sachsen	14521020	18882	district-seat:14521:Erzgebirgskreis	missing	missing	missing	missing	no
+306	Prenzlau, Stadt	Brandenburg	12073452	18779	district-seat:12073:Uckermark	missing	missing	missing	missing	no
+307	Eschwege, Kreisstadt	Hessen	06636003	18687	district-seat:06636:Werra-Meißner-Kreis	missing	missing	missing	missing	no
+308	Bad Segeberg, Stadt	Schleswig-Holstein	01060005	18508	district-seat:01060:Segeberg	missing	missing	missing	missing	no
+309	Sömmerda, Stadt	Thüringen	16068051	18465	district-seat:16068:Sömmerda	missing	missing	missing	missing	no
+310	Marktoberdorf, St	Bayern	09777151	18463	district-seat:09777:Ostallgäu	verified	verified	verified	verified	yes
+311	Bad Reichenhall, GKSt	Bayern	09172114	18284	district-seat:09172:Berchtesgadener Land	verified	verified	verified	verified	yes
+312	Weißenburg i.Bay., GKSt	Bayern	09577177	18172	district-seat:09577:Weißenburg-Gunzenhausen	verified	verified	verified	verified	yes
+313	Heilbad Heiligenstadt, Stadt	Thüringen	16061045	18072	district-seat:16061:Eichsfeld	missing	missing	missing	missing	no
+314	Parchim, Stadt	Mecklenburg-Vorpommern	13076108	17825	district-seat:13076:Ludwigslust-Parchim	missing	missing	missing	missing	no
+315	Diepholz, Stadt	Niedersachsen	03251012	17677	district-seat:03251:Diepholz	missing	missing	missing	missing	no
+316	Cham, St	Bayern	09372116	17617	district-seat:09372:Cham	verified	verified	verified	verified	yes
+317	Eutin, Stadt	Schleswig-Holstein	01055012	17177	district-seat:01055:Ostholstein	missing	missing	missing	missing	no
+318	Kelheim, St	Bayern	09273137	17108	district-seat:09273:Kelheim	verified	verified	verified	verified	yes
+319	Forst (Lausitz)/Baršć (Łužyca), Stadt	Brandenburg	12071076	16933	district-seat:12071:Spree-Neiße	missing	missing	missing	missing	no
+320	Sigmaringen, Stadt	Baden-Württemberg	08437104	16756	district-seat:08437:Sigmaringen	verified	verified	verified	verified	yes
+321	Kronach, St	Bayern	09476145	16497	district-seat:09476:Kronach	verified	verified	verified	verified	yes
+322	Künzelsau, Stadt	Baden-Württemberg	08126046	16457	district-seat:08126:Hohenlohekreis	verified	verified	verified	verified	yes
+323	Bitburg, Stadt	Rheinland-Pfalz	07232018	15559	district-seat:07232:Eifelkreis Bitburg-Prüm	missing	missing	missing	missing	no
+324	Bad Neustadt a.d.Saale, St	Bayern	09673114	15405	district-seat:09673:Rhön-Grabfeld	verified	verified	verified	verified	yes
+325	Mindelheim, St	Bayern	09778173	15296	district-seat:09778:Unterallgäu	verified	verified	verified	verified	yes
+326	Brake (Unterweser), Stadt	Niedersachsen	03461002	15144	district-seat:03461:Wesermarsch	missing	missing	missing	missing	no
+327	Ratzeburg, Stadt	Schleswig-Holstein	01053100	14952	district-seat:01053:Herzogtum Lauenburg	missing	missing	missing	missing	no
+328	Montabaur, Stadt	Rheinland-Pfalz	07143048	14937	district-seat:07143:Westerwaldkreis	missing	missing	missing	missing	no
+329	Karlstadt, St	Bayern	09677148	14719	district-seat:09677:Main-Spessart	verified	verified	verified	verified	yes
+330	Jever, Stadt	Niedersachsen	03455007	14671	district-seat:03455:Friesland	missing	missing	missing	missing	no
+331	Homberg (Efze), Reformationsstadt, Kreisstadt	Hessen	06634009	14562	district-seat:06634:Schwalm-Eder-Kreis	missing	missing	missing	missing	no
+332	Ottweiler, Stadt	Saarland	10043115	14177	district-seat:10043:Neunkirchen	missing	missing	missing	missing	no
+333	Eichstätt, GKSt	Bayern	09176123	14066	district-seat:09176:Eichstätt	verified	verified	verified	verified	yes
+334	Lübben (Spreewald) / Lubin (Błota), Stadt	Brandenburg	12061316	13992	district-seat:12061:Dahme-Spreewald	missing	missing	missing	missing	no
+335	Erbach, Kreisstadt	Hessen	06437006	13858	district-seat:06437:Odenwaldkreis	missing	missing	missing	missing	no
+336	Haßfurt, St	Bayern	09674147	13780	district-seat:09674:Haßberge	verified	verified	verified	verified	yes
+337	Tauberbischofsheim, Stadt	Baden-Württemberg	08128115	13341	district-seat:08128:Main-Tauber-Kreis	verified	verified	verified	verified	yes
+338	Neustadt a.d.Aisch, St	Bayern	09575153	13293	district-seat:09575:Neustadt a.d.Aisch-Bad Windsheim	verified	verified	verified	verified	yes
+339	Lauterbach (Hessen), Kreisstadt	Hessen	06535011	13027	district-seat:06535:Vogelsbergkreis	missing	missing	missing	missing	no
+340	Altötting, St	Bayern	09171111	12980	district-seat:09171:Altötting	verified	verified	verified	verified	yes
+341	Pfarrkirchen, St	Bayern	09277138	12842	district-seat:09277:Rottal-Inn	verified	verified	verified	verified	yes
+342	Bad Fallingbostel, Stadt	Niedersachsen	03358008	12749	district-seat:03358:Heidekreis	missing	missing	missing	missing	no
+343	Ebersberg, St	Bayern	09175115	12340	district-seat:09175:Ebersberg	verified	verified	verified	verified	yes
+344	Perleberg, Stadt	Brandenburg	12070296	11917	district-seat:12070:Prignitz	missing	missing	missing	missing	no
+345	Bad Schwalbach, Kreisstadt, Heilbad	Hessen	06439002	11572	district-seat:06439:Rheingau-Taunus-Kreis	missing	missing	missing	missing	no
+346	Hildburghausen, Stadt	Thüringen	16069024	11495	district-seat:16069:Hildburghausen	missing	missing	missing	missing	no
+347	Miesbach, St	Bayern	09182125	11334	district-seat:09182:Miesbach	verified	verified	verified	verified	yes
+348	Bad Belzig, Stadt	Brandenburg	12069020	11109	district-seat:12069:Potsdam-Mittelmark	missing	missing	missing	missing	no
+349	Regen, St	Bayern	09276138	10951	district-seat:09276:Regen	verified	verified	verified	verified	yes
+350	Eisenberg, Stadt	Thüringen	16074018	10585	district-seat:16074:Saale-Holzland-Kreis	missing	missing	missing	missing	no
+351	Bad Ems, Stadt	Rheinland-Pfalz	07141006	10048	district-seat:07141:Rhein-Lahn-Kreis	missing	missing	missing	missing	no
+352	Miltenberg, St	Bayern	09676139	9283	district-seat:09676:Miltenberg	verified	verified	verified	verified	yes
+353	Lüchow (Wendland), Stadt	Niedersachsen	03354018	9125	district-seat:03354:Lüchow-Dannenberg	missing	missing	missing	missing	no
+354	Wunsiedel, St	Bayern	09479169	8936	district-seat:09479:Wunsiedel i.Fichtelgebirge	verified	verified	verified	verified	yes
+355	Plön, Stadt	Schleswig-Holstein	01057057	8851	district-seat:01057:Plön	missing	missing	missing	missing	no
+356	Herzberg (Elster), Stadt	Brandenburg	12062224	8753	district-seat:12062:Elbe-Elster	missing	missing	missing	missing	no
+357	Tirschenreuth, St	Bayern	09377154	8467	district-seat:09377:Tirschenreuth	verified	verified	verified	verified	yes
+358	Schleiz, Stadt	Thüringen	16075098	8336	district-seat:16075:Saale-Orla-Kreis	missing	missing	missing	missing	no
+359	Simmern/ Hunsrück, Stadt	Rheinland-Pfalz	07140144	8227	district-seat:07140:Rhein-Hunsrück-Kreis	missing	missing	missing	missing	no
+360	Beeskow, Stadt	Brandenburg	12067036	7930	district-seat:12067:Oder-Spree	missing	missing	missing	missing	no
+361	Kirchheimbolanden, Stadt	Rheinland-Pfalz	07333039	7921	district-seat:07333:Donnersbergkreis	missing	missing	missing	missing	no
+362	Daun, Stadt	Rheinland-Pfalz	07233501	7488	district-seat:07233:Vulkaneifel	missing	missing	missing	missing	no
+363	Freyung, St	Bayern	09272118	7059	district-seat:09272:Freyung-Grafenau	verified	verified	verified	verified	yes
+364	Birkenfeld, Stadt	Rheinland-Pfalz	07134010	7042	district-seat:07134:Birkenfeld	missing	missing	missing	missing	no
+365	Altenkirchen (Westerwald), Stadt	Rheinland-Pfalz	07132501	6797	district-seat:07132:Altenkirchen (Westerwald)	missing	missing	missing	missing	no
+366	Neustadt a.d.Waldnaab, St	Bayern	09374139	5948	district-seat:09374:Neustadt a.d.Waldnaab	verified	verified	verified	verified	yes
+367	Seelow, Stadt	Brandenburg	12064448	5421	district-seat:12064:Märkisch-Oderland	missing	missing	missing	missing	no
+368	Kusel, Stadt	Rheinland-Pfalz	07336055	5108	district-seat:07336:Kusel	missing	missing	missing	missing	no
+369	Cochem, Stadt	Rheinland-Pfalz	07135020	4897	district-seat:07135:Cochem-Zell	missing	missing	missing	missing	no
+SELECTED
+1	Mühlhausen/Thüringen, Stadt	Thüringen	16064046	36155	district-seat:Unstrut-Hainich-Kreis	missing/verified/verified/verified
+2	Steinfurt, Stadt	Nordrhein-Westfalen	05566084	34822	district-seat:Steinfurt	missing/missing/verified/verified
+3	Suhl, Stadt	Thüringen	16054000	33976	independent:Suhl, Stadt	missing/verified/verified/verified
+4	Zweibrücken, Stadt	Rheinland-Pfalz	07320000	33178	independent:Zweibrücken, kreisfreie Stadt	verified/verified/verified/missing
+5	Naumburg (Saale), Stadt	Sachsen-Anhalt	15084355	31617	district-seat:Burgenlandkreis	verified/verified/verified/missing
+6	Bad Hersfeld, Kreisstadt, Kurstadt	Hessen	06632002	30632	district-seat:Hersfeld-Rotenburg	verified/verified/verified/missing
+7	Bernburg (Saale), Stadt	Sachsen-Anhalt	15089030	30572	district-seat:Salzlandkreis	missing/missing/missing/missing
+8	Friedberg (Hessen), Kreisstadt	Hessen	06440008	30448	district-seat:Wetteraukreis	missing/missing/missing/missing
+9	Rendsburg, Stadt	Schleswig-Holstein	01058135	30305	district-seat:Rendsburg-Eckernförde	missing/missing/missing/missing
+10	Osterholz-Scharmbeck, Stadt	Niedersachsen	03356007	29757	district-seat:Osterholz	missing/missing/missing/missing
+11	Meschede, Kreis- und  Hochschulstadt	Nordrhein-Westfalen	05958032	29446	district-seat:Hochsauerlandkreis	missing/missing/missing/missing
+12	Meißen, Stadt	Sachsen	14627140	28863	district-seat:Meißen	missing/missing/missing/missing
+13	Güstrow, Barlachstadt	Mecklenburg-Vorpommern	13072043	28861	district-seat:Landkreis Rostock	missing/missing/missing/missing
+14	Arnstadt, Stadt	Thüringen	16070004	28509	district-seat:Ilm-Kreis	missing/missing/missing/missing
+15	Saalfeld/Saale, Stadt	Thüringen	16073077	28474	district-seat:Saalfeld-Rudolstadt	missing/missing/missing/missing
+16	Bad Neuenahr-Ahrweiler, Stadt	Rheinland-Pfalz	07131007	28264	district-seat:Ahrweiler	missing/missing/missing/missing
+17	Heppenheim (Bergstraße), Kreisstadt	Hessen	06431011	28031	district-seat:Bergstraße	missing/missing/missing/missing
+18	Höxter, Stadt	Nordrhein-Westfalen	05762020	27908	district-seat:Höxter	missing/missing/missing/missing
+19	Schwelm, Stadt	Nordrhein-Westfalen	05954024	27880	district-seat:Ennepe-Ruhr-Kreis	missing/missing/missing/missing
+20	Verden (Aller), Stadt	Niedersachsen	03361012	27273	district-seat:Verden	missing/missing/missing/missing
+NEXT
+Northeim, Stadt	Niedersachsen	03155011	27174	missing/missing/missing/missing
+Schleswig, Stadt	Schleswig-Holstein	01059075	25567	missing/missing/missing/missing
+Groß-Gerau, Stadt	Hessen	06433006	25401	missing/missing/missing/missing
+St. Wendel, Kreisstadt	Saarland	10046117	25365	missing/missing/missing/missing
+Sangerhausen, Stadt	Sachsen-Anhalt	15087370	25163	missing/missing/missing/missing

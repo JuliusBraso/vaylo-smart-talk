@@ -1,0 +1,274 @@
+[
+  {
+    "ags": "09190111",
+    "name": "Altenstadt",
+    "plz": "86972",
+    "query": "plz=86972&behoerde=94442150494&gemeinde=308746333678",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901119",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/vgaltenstadt/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190113",
+    "name": "Antdorf",
+    "plz": "82387",
+    "query": "plz=82387&behoerde=96442136497&gemeinde=520635722667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901269",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09190114",
+    "name": "Bernbeuren",
+    "plz": "86975",
+    "query": "plz=86975&behoerde=22553181512&gemeinde=342301887678",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/bernbeuren/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190115",
+    "name": "Bernried",
+    "plz": "82347",
+    "query": "plz=82347&behoerde=72886512512&gemeinde=5995438920251",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901150",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/bernried/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190117",
+    "name": "Böbing",
+    "plz": "82389",
+    "query": "plz=82389&behoerde=25886491517&gemeinde=537413499667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901459",
+    "leaveOnline": "https://serviceportal.komuna.net/rottenbuch/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190118",
+    "name": "Burggen",
+    "plz": "86977",
+    "query": "plz=86977&behoerde=14442010525&gemeinde=359079664678",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/bernbeuren/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190120",
+    "name": "Eberfing",
+    "plz": "82390",
+    "query": "plz=82390&behoerde=55330846536&gemeinde=554191276667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901319",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09190121",
+    "name": "Eglfing",
+    "plz": "82436",
+    "query": "plz=82436&behoerde=41219717540&gemeinde=872969039667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901319",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09190126",
+    "name": "Habach",
+    "plz": "82392",
+    "query": "plz=82392&behoerde=00108427579&gemeinde=570969053667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901269",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09190129",
+    "name": "Hohenfurch",
+    "plz": "86978",
+    "query": "plz=86978&behoerde=26219472593&gemeinde=375857441678",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901119",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/vgaltenstadt/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190130",
+    "name": "Hohenpeißenberg",
+    "plz": "82383",
+    "query": "plz=82383&behoerde=93330580593&gemeinde=470302391667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901300",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/hohenpeissenberg/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190131",
+    "name": "Huglfing",
+    "plz": "82386",
+    "query": "plz=82386&behoerde=45663897597&gemeinde=487080168667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901319",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09190132",
+    "name": "Iffeldorf",
+    "plz": "82393",
+    "query": "plz=82393&behoerde=79886113598&gemeinde=587746830667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901529",
+    "leaveOnline": "https://serviceportal.komuna.net/seeshaupt/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190133",
+    "name": "Ingenried",
+    "plz": "86980",
+    "query": "plz=86980&behoerde=47663883600&gemeinde=392635218678",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901119",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/vgaltenstadt/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190135",
+    "name": "Oberhausen",
+    "plz": "82386",
+    "query": "plz=82386&behoerde=38663596662&gemeinde=503857945667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901319",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09190136",
+    "name": "Obersöchering",
+    "plz": "82395",
+    "query": "plz=82395&behoerde=08441352667&gemeinde=604524607667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901269",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09190138",
+    "name": "Pähl",
+    "plz": "82396",
+    "query": "plz=82396&behoerde=28552439672&gemeinde=621302384667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901380",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/paehl/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190139",
+    "name": "Peißenberg",
+    "plz": "82380",
+    "query": "plz=82380&behoerde=96330209673&gemeinde=453524614667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901390",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/peissenberg/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190140",
+    "name": "Peiting",
+    "plz": "86971",
+    "query": "plz=86971&behoerde=13107986674&gemeinde=291968556678",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901400",
+    "leaveOnline": "https://formular.komuna.net/intelliform/forms/peiting/verwaltung/pool/abmeldung-ausland/index?x=1777944"
+  },
+  {
+    "ags": "09190141",
+    "name": "Penzberg",
+    "plz": "82377",
+    "query": "plz=82377&behoerde=72442304461&gemeinde=436746837667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901410",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/penzberg/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190142",
+    "name": "Polling",
+    "plz": "82398",
+    "query": "plz=82398&behoerde=84885728681&gemeinde=638080161667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901420",
+    "leaveOnline": "https://serviceportal.komuna.net/polling/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190143",
+    "name": "Prem",
+    "plz": "86984",
+    "query": "plz=86984&behoerde=36552383684&gemeinde=442968549678",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901549",
+    "leaveOnline": "https://serviceportal.komuna.net/steingaden/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190144",
+    "name": "Raisting",
+    "plz": "82399",
+    "query": "plz=82399&behoerde=38552369687&gemeinde=654857938667",
+    "ewa": null,
+    "leaveOnline": null
+  },
+  {
+    "ags": "09190145",
+    "name": "Rottenbuch",
+    "plz": "82401",
+    "query": "plz=82401&behoerde=31774522702&gemeinde=671635715667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901459",
+    "leaveOnline": "https://serviceportal.komuna.net/rottenbuch/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190148",
+    "name": "Schongau",
+    "plz": "86956",
+    "query": "plz=86956&behoerde=26108945467&gemeinde=275190779678",
+    "ewa": null,
+    "leaveOnline": null
+  },
+  {
+    "ags": "09190149",
+    "name": "Schwabbruck",
+    "plz": "86986",
+    "query": "plz=86986&behoerde=73996682715&gemeinde=459746326678",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901119",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/vgaltenstadt/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190151",
+    "name": "Schwabsoien",
+    "plz": "86987",
+    "query": "plz=86987&behoerde=07552236716&gemeinde=476524103678",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901119",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/vgaltenstadt/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190152",
+    "name": "Seeshaupt",
+    "plz": "82402",
+    "query": "plz=82402&behoerde=76663330719&gemeinde=688413492667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901529",
+    "leaveOnline": "https://serviceportal.komuna.net/seeshaupt/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190153",
+    "name": "Sindelsdorf",
+    "plz": "82404",
+    "query": "plz=82404&behoerde=28329985722&gemeinde=705191269667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901269",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09190154",
+    "name": "Steingaden",
+    "plz": "86989",
+    "query": "plz=86989&behoerde=15552180728&gemeinde=493301880678",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901549",
+    "leaveOnline": "https://serviceportal.komuna.net/steingaden/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190157",
+    "name": "Weilheim",
+    "plz": "82362",
+    "query": "plz=82362&behoerde=47553356474&gemeinde=419969060667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901570",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/weilheim/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09190158",
+    "name": "Wessobrunn",
+    "plz": "82405",
+    "query": "plz=82405&behoerde=23440897765&gemeinde=7941216144252",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901580",
+    "leaveOnline": "https://serviceportal.komuna.net/wessobrunn/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190159",
+    "name": "Wielenbach",
+    "plz": "82407",
+    "query": "plz=82407&behoerde=91218667766&gemeinde=738746823667",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/wielenbach/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09190160",
+    "name": "Wildsteig",
+    "plz": "82409",
+    "query": "plz=82409&behoerde=76440876769&gemeinde=755524600667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1901549",
+    "leaveOnline": "https://serviceportal.komuna.net/steingaden/rsp/abmeldunginsausland/start"
+  }
+]

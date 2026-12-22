@@ -1,0 +1,134 @@
+[
+  {
+    "ags": "09179111",
+    "name": "Adelshofen",
+    "plz": "82276",
+    "query": "plz=82276&behoerde=23331070488&gemeinde=050857966667",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791369",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82276&behoerde=23331070488&gemeinde=050857966667",
+    "abLeaveOnline": "https://serviceportal.komuna.net/mammendorf/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09179113",
+    "name": "Alling",
+    "plz": "82239",
+    "query": "plz=82239&behoerde=26664380493&gemeinde=950191304666",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791130",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82239&behoerde=26664380493&gemeinde=950191304666",
+    "abLeaveOnline": "https://serviceportal.komuna.net/alling/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09179114",
+    "name": "Althegnenberg",
+    "plz": "82278",
+    "query": "plz=82278&behoerde=95108812495&gemeinde=067635743667",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791369",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82278&behoerde=95108812495&gemeinde=067635743667",
+    "abLeaveOnline": "https://serviceportal.komuna.net/mammendorf/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09179117",
+    "name": "Egenhofen",
+    "plz": "82281",
+    "query": "plz=82281&behoerde=06997501539&gemeinde=101191297667",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791170",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82281&behoerde=06997501539&gemeinde=101191297667",
+    "abLeaveOnline": "https://serviceportal.komuna.net/egenhofen/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09179118",
+    "name": "Eichenau",
+    "plz": "82223",
+    "query": "plz=82223&behoerde=08997487542&gemeinde=883080196666",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791180",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82223&behoerde=08997487542&gemeinde=883080196666",
+    "abLeaveOnline": "https://www.buergerservice-portal.de/bayern/eichenau/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09179119",
+    "name": "Emmering",
+    "plz": "82275",
+    "query": "plz=82275&behoerde=94219696544&gemeinde=034080189667",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791190",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82275&behoerde=94219696544&gemeinde=034080189667",
+    "abLeaveOnline": "https://www.buergerservice-portal.de/bayern/emmering/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09179121",
+    "name": "Fürstenfeldbruck",
+    "plz": "82256",
+    "query": "plz=82256&behoerde=46331259447&gemeinde=966969081666",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791210",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82256&behoerde=46331259447&gemeinde=966969081666",
+    "abLeaveOnline": "https://www.buergerservice-portal.de/bayern/fuerstenfeldbruck/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09179123",
+    "name": "Germering",
+    "plz": "82110",
+    "query": "plz=82110&behoerde=64442360449&gemeinde=698524649666",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791230",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82110&behoerde=64442360449&gemeinde=698524649666",
+    "abLeaveOnline": "https://www.buergerservice-portal.de/bayern/germering/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09179125",
+    "name": "Grafrath",
+    "plz": "82284",
+    "query": "plz=82284&behoerde=95441793571&gemeinde=117969074667",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791259",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82284&behoerde=95441793571&gemeinde=117969074667",
+    "abLeaveOnline": "https://www.buergerservice-portal.de/bayern/vggrafrath/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09179126",
+    "name": "Gröbenzell",
+    "plz": "82194",
+    "query": "plz=82194&behoerde=96775117573&gemeinde=815969088666",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791260",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82194&behoerde=96775117573&gemeinde=815969088666",
+    "abLeaveOnline": "https://www.buergerservice-portal.de/bayern/groebenzell/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09179128",
+    "name": "Hattenhofen",
+    "plz": "82285",
+    "query": "plz=82285&behoerde=85997298582&gemeinde=134746851667",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791369",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82285&behoerde=85997298582&gemeinde=134746851667",
+    "abLeaveOnline": "https://serviceportal.komuna.net/mammendorf/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09179130",
+    "name": "Jesenwang",
+    "plz": "82287",
+    "query": "plz=82287&behoerde=66441646603&gemeinde=151524628667",
+    "office": "Für Bürger",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1791369",
+    "leaveOnline": null,
+    "url": "https://www.bayernportal.de/dokumente/leistung/8444082781?plz=82287&behoerde=66441646603&gemeinde=151524628667",
+    "abLeaveOnline": "https://serviceportal.komuna.net/mammendorf/rsp/abmeldunginsausland/start"
+  }
+]

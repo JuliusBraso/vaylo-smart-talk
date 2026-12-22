@@ -1,0 +1,30 @@
+{
+  "frozenAt": "2026-12-21",
+  "rule": "incomplete target cities descending by municipality population of 31.12.2025, AGS tie-break",
+  "denominator": 369,
+  "completeBefore": 178,
+  "partialBefore": 0,
+  "withoutCardBefore": 191,
+  "selected": [
+    { "rank": 1, "ags": "05754008", "name": "Gütersloh, Stadt", "land": "Nordrhein-Westfalen", "population": 99854, "role": "district-seat", "kreis": "Gütersloh" },
+    { "rank": 2, "ags": "06415000", "name": "Hanau, Brüder-Grimm-Stadt", "land": "Hessen", "population": 98582, "role": "independent", "kreis": "Hanau, Brüder-Grimm-Stadt" },
+    { "rank": 3, "ags": "03254021", "name": "Hildesheim, Stadt", "land": "Niedersachsen", "population": 98207, "role": "district-seat", "kreis": "Hildesheim" },
+    { "rank": 4, "ags": "13004000", "name": "Schwerin, Landeshauptstadt", "land": "Mecklenburg-Vorpommern", "population": 97922, "role": "independent", "kreis": "Schwerin" },
+    { "rank": 5, "ags": "01001000", "name": "Flensburg, Stadt", "land": "Schleswig-Holstein", "population": 95568, "role": "independent", "kreis": "Flensburg, Stadt" },
+    { "rank": 6, "ags": "16052000", "name": "Gera, Stadt", "land": "Thüringen", "population": 95162, "role": "independent", "kreis": "Gera, Stadt" },
+    { "rank": 7, "ags": "12052000", "name": "Cottbus/Chóśebuz, Stadt", "land": "Brandenburg", "population": 95140, "role": "independent", "kreis": "Cottbus, Stadt" },
+    { "rank": 8, "ags": "05358008", "name": "Düren, Stadt", "land": "Nordrhein-Westfalen", "population": 94539, "role": "district-seat", "kreis": "Düren" },
+    { "rank": 9, "ags": "06531005", "name": "Gießen, Universitätsstadt", "land": "Hessen", "population": 88544, "role": "district-seat", "kreis": "Gießen" },
+    { "rank": 10, "ags": "07319000", "name": "Worms, Stadt", "land": "Rheinland-Pfalz", "population": 86921, "role": "independent", "kreis": "Worms, kreisfreie Stadt" },
+    { "rank": 11, "ags": "14524330", "name": "Zwickau, Stadt, Hochschulstadt", "land": "Sachsen", "population": 86405, "role": "district-seat", "kreis": "Zwickau" },
+    { "rank": 12, "ags": "05770024", "name": "Minden, Stadt", "land": "Nordrhein-Westfalen", "population": 83598, "role": "district-seat", "kreis": "Minden-Lübbecke" },
+    { "rank": 13, "ags": "03401000", "name": "Delmenhorst, Stadt", "land": "Niedersachsen", "population": 81274, "role": "independent", "kreis": "Delmenhorst, Stadt" },
+    { "rank": 14, "ags": "01004000", "name": "Neumünster, Stadt", "land": "Schleswig-Holstein", "population": 80145, "role": "independent", "kreis": "Neumünster, Stadt" },
+    { "rank": 15, "ags": "05166032", "name": "Viersen, Stadt", "land": "Nordrhein-Westfalen", "population": 78227, "role": "district-seat", "kreis": "Viersen" },
+    { "rank": 16, "ags": "03405000", "name": "Wilhelmshaven, Stadt", "land": "Niedersachsen", "population": 75324, "role": "independent", "kreis": "Wilhelmshaven, Stadt" },
+    { "rank": 17, "ags": "15001000", "name": "Dessau-Roßlau, Stadt", "land": "Sachsen-Anhalt", "population": 75035, "role": "independent", "kreis": "Dessau-Roßlau, Stadt" },
+    { "rank": 18, "ags": "03355022", "name": "Lüneburg, Hansestadt", "land": "Niedersachsen", "population": 74502, "role": "district-seat", "kreis": "Lüneburg" },
+    { "rank": 19, "ags": "05766020", "name": "Detmold, Stadt", "land": "Nordrhein-Westfalen", "population": 74438, "role": "district-seat", "kreis": "Lippe" },
+    { "rank": 20, "ags": "12051000", "name": "Brandenburg an der Havel, Stadt", "land": "Brandenburg", "population": 73945, "role": "independent", "kreis": "Brandenburg an der Havel, Stadt" }
+  ]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "ags": "09188113",
+    "name": "Berg",
+    "plz": "82335",
+    "query": "plz=82335&behoerde=21219857510&gemeinde=336080175667",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881130",
+    "leaveOnline": "https://serviceportal.komuna.net/bergbsta/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09188117",
+    "name": "Andechs",
+    "plz": "82346",
+    "query": "plz=82346&behoerde=62886582497&gemeinde=386413506667",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881170",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09188118",
+    "name": "Feldafing",
+    "plz": "82340",
+    "query": "plz=82340&behoerde=16330769553&gemeinde=352857952667",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881180",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/feldafing/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09188120",
+    "name": "Gauting",
+    "plz": "82131",
+    "query": "plz=82131&behoerde=89441835562&gemeinde=715302426666",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881200",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/gauting/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09188121",
+    "name": "Gilching",
+    "plz": "82205",
+    "query": "plz=82205&behoerde=75997368567&gemeinde=832746865666",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881210",
+    "leaveOnline": "https://formular.komuna.net/intelliform/forms/gilching/verwaltung/pool/abmeldung-ausland/index?x=1757754"
+  },
+  {
+    "ags": "09188124",
+    "name": "Herrsching",
+    "plz": "82211",
+    "query": "plz=82211&behoerde=73219493588&gemeinde=849524642666",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881240",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/herrsching/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09188126",
+    "name": "Inning",
+    "plz": "82266",
+    "query": "plz=82266&behoerde=81219437600&gemeinde=983746858666",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881260",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/inningammersee/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09188127",
+    "name": "Krailling",
+    "plz": "82142",
+    "query": "plz=82152&behoerde=59663799618&gemeinde=765635757666",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881270",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/krailling/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09188132",
+    "name": "Seefeld",
+    "plz": "82229",
+    "query": "plz=82229&behoerde=09552222719&gemeinde=899857973666",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881320",
+    "leaveOnline": "https://serviceportal.komuna.net/seefeld/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09188137",
+    "name": "Pöcking",
+    "plz": "82341",
+    "query": "plz=82343&behoerde=17774620681&gemeinde=369635729667",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881370",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09188139",
+    "name": "Starnberg",
+    "plz": "82319",
+    "query": "plz=82319&behoerde=04664534460&gemeinde=302524621667",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881390",
+    "leaveOnline": "https://serviceportal.komuna.net/starnberg/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09188141",
+    "name": "Tutzing",
+    "plz": "82327",
+    "query": "plz=82327&behoerde=26218772744&gemeinde=319302398667",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881410",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/tutzing/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09188144",
+    "name": "Weßling",
+    "plz": "82234",
+    "query": "plz=82234&behoerde=06663120765&gemeinde=916635750666",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881440",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09188145",
+    "name": "Wörthsee",
+    "plz": "82237",
+    "query": "plz=82237&behoerde=97218625775&gemeinde=933413527666",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1881450",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/woerthsee/bsp_abmeldung_ausland/"
+  }
+]

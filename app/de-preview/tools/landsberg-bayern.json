@@ -1,0 +1,312 @@
+[
+  {
+    "ags": "09181111",
+    "name": "Apfeldorf",
+    "plz": "86974",
+    "query": "plz=86974&behoerde=29997690498&gemeinde=325524110678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811359",
+    "leaveOnline": "https://serviceportal.komuna.net/reichling/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181113",
+    "name": "Denklingen",
+    "plz": "86920",
+    "query": "plz=86920&behoerde=01664205531&gemeinde=956413016677",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811130",
+    "leaveOnline": "https://serviceportal.komuna.net/denklingen/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181114",
+    "name": "Dießen",
+    "plz": "86911",
+    "query": "plz=86911&behoerde=02330867532&gemeinde=3026217299250",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811140",
+    "leaveOnline": null,
+    "nebenHref": null
+  },
+  {
+    "ags": "09181115",
+    "name": "Eching",
+    "plz": "82279",
+    "query": "plz=82279&behoerde=89553062537&gemeinde=3445661724250",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811399",
+    "leaveOnline": "https://serviceportal.komuna.net/schondorf/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181116",
+    "name": "Egling",
+    "plz": "86492",
+    "query": "plz=86492&behoerde=74775271540&gemeinde=691413121675",
+    "office": null,
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/eglingadp/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181118",
+    "name": "Eresing",
+    "plz": "86922",
+    "query": "plz=86922&behoerde=61997466546&gemeinde=973190793677",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811469",
+    "leaveOnline": "https://serviceportal.komuna.net/windach/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181120",
+    "name": "Finning",
+    "plz": "86923",
+    "query": "plz=86923&behoerde=67330762554&gemeinde=989968570677",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811469",
+    "leaveOnline": "https://serviceportal.komuna.net/windach/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181121",
+    "name": "Fuchstal",
+    "plz": "86925",
+    "query": "plz=86925&behoerde=70664072559&gemeinde=006746347678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811219",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/vgfuchstal/bsp_abmeldung_ausland/",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181122",
+    "name": "Geltendorf",
+    "plz": "82269",
+    "query": "plz=82269&behoerde=40441828564&gemeinde=000524635667",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811220",
+    "leaveOnline": null,
+    "nebenHref": null
+  },
+  {
+    "ags": "09181123",
+    "name": "Greifenberg",
+    "plz": "86926",
+    "query": "plz=86926&behoerde=96108455572&gemeinde=023524124678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811399",
+    "leaveOnline": "https://serviceportal.komuna.net/schondorf/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181124",
+    "name": "Hofstetten",
+    "plz": "86928",
+    "query": "plz=86928&behoerde=25552810592&gemeinde=040301901678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811419",
+    "leaveOnline": null,
+    "nebenHref": null
+  },
+  {
+    "ags": "09181126",
+    "name": "Hurlach",
+    "plz": "86857",
+    "query": "plz=86857&behoerde=29552782598&gemeinde=637635253677",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811279",
+    "leaveOnline": "https://formular.komuna.net/intelliform/forms/igling/verwaltung/pool/abmeldung-ausland/index?x=1687823",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181127",
+    "name": "Igling",
+    "plz": "86859",
+    "query": "plz=86859&behoerde=30219444599&gemeinde=654413030677",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811279",
+    "leaveOnline": "https://formular.komuna.net/intelliform/forms/igling/verwaltung/pool/abmeldung-ausland/index?x=1687823",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181128",
+    "name": "Kaufering",
+    "plz": "86916",
+    "query": "plz=86916&behoerde=85886071607&gemeinde=922857462677",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811280",
+    "leaveOnline": null,
+    "nebenHref": null
+  },
+  {
+    "ags": "09181129",
+    "name": "Kinsau",
+    "plz": "86981",
+    "query": "plz=86981&behoerde=03330510609&gemeinde=409412995678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811359",
+    "leaveOnline": "https://serviceportal.komuna.net/reichling/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181130",
+    "name": "Landsberg",
+    "plz": "86886",
+    "query": "plz=86899&behoerde=18109001455&gemeinde=889301908677",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811300",
+    "leaveOnline": null,
+    "nebenHref": null
+  },
+  {
+    "ags": "09181131",
+    "name": "Obermeitingen",
+    "plz": "86836",
+    "query": "plz=86836&behoerde=22552481663&gemeinde=469857483677",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811279",
+    "leaveOnline": "https://formular.komuna.net/intelliform/forms/igling/verwaltung/pool/abmeldung-ausland/index?x=1687823",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181132",
+    "name": "Penzing",
+    "plz": "86929",
+    "query": "plz=86929&behoerde=63441317674&gemeinde=057079678678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811320",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/penzing/bsp_abmeldung_ausland/",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181133",
+    "name": "Vilgertshofen",
+    "plz": "86946",
+    "query": "plz=86946&behoerde=81218737751&gemeinde=224857448678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811359",
+    "leaveOnline": "https://serviceportal.komuna.net/reichling/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181134",
+    "name": "Prittriching",
+    "plz": "86931",
+    "query": "plz=86931&behoerde=37219045685&gemeinde=073857455678",
+    "office": null,
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/prittriching/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181135",
+    "name": "Reichling",
+    "plz": "86934",
+    "query": "plz=86934&behoerde=41885679692&gemeinde=107413009678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811359",
+    "leaveOnline": "https://serviceportal.komuna.net/reichling/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181137",
+    "name": "Rott",
+    "plz": "86935",
+    "query": "plz=86935&behoerde=47885637701&gemeinde=124190786678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811359",
+    "leaveOnline": "https://serviceportal.komuna.net/reichling/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181138",
+    "name": "Scheuring",
+    "plz": "86937",
+    "query": "plz=86937&behoerde=36441156709&gemeinde=140968563678",
+    "office": null,
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/prittriching/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181139",
+    "name": "Schondorf",
+    "plz": "86938",
+    "query": "plz=86938&behoerde=39774466714&gemeinde=3479217278250",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811399",
+    "leaveOnline": "https://serviceportal.komuna.net/schondorf/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181140",
+    "name": "Schwifting",
+    "plz": "86940",
+    "query": "plz=86940&behoerde=75996668718&gemeinde=174524117678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811419",
+    "leaveOnline": null,
+    "nebenHref": null
+  },
+  {
+    "ags": "09181141",
+    "name": "Pürgen",
+    "plz": "86932",
+    "query": "plz=86932&behoerde=54663484686&gemeinde=090635232678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811419",
+    "leaveOnline": null,
+    "nebenHref": null
+  },
+  {
+    "ags": "09181142",
+    "name": "Thaining",
+    "plz": "86943",
+    "query": "plz=86943&behoerde=87996584736&gemeinde=191301894678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811359",
+    "leaveOnline": "https://serviceportal.komuna.net/reichling/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181143",
+    "name": "Unterdießen",
+    "plz": "86944",
+    "query": "plz=86944&behoerde=93996542745&gemeinde=208079671678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811219",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/vgfuchstal/bsp_abmeldung_ausland/",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181144",
+    "name": "Utting",
+    "plz": "86919",
+    "query": "plz=86919&behoerde=13440967750&gemeinde=3495995055250",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811440",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/uttingammersee/bsp_abmeldung_ausland/",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181145",
+    "name": "Weil",
+    "plz": "86947",
+    "query": "plz=86947&behoerde=71107580761&gemeinde=241635225678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811450",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/weil/bsp_abmeldung_ausland/",
+    "nebenHref": null
+  },
+  {
+    "ags": "09181146",
+    "name": "Windach",
+    "plz": "86949",
+    "query": "plz=86949&behoerde=93885315770&gemeinde=258413002678",
+    "office": null,
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1811469",
+    "leaveOnline": "https://serviceportal.komuna.net/windach/rsp/abmeldunginsausland/start",
+    "nebenHref": null
+  }
+]

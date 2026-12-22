@@ -1,0 +1,138 @@
+[
+  {
+    "ags": "09182111",
+    "name": "Wiessee",
+    "plz": "83707",
+    "query": "plz=83707&behoerde=52108763506&gemeinde=339302258670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821110",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/badwiessee/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09182112",
+    "name": "Bayrischzell",
+    "plz": "83735",
+    "query": "plz=83735&behoerde=86997641508&gemeinde=423191143670",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/bayrischzell/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09182114",
+    "name": "Fischbachau",
+    "plz": "83730",
+    "query": "plz=83730&behoerde=34441870555&gemeinde=456746697670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821140",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/fischbachau/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09182116",
+    "name": "Gmund",
+    "plz": "83703",
+    "query": "plz=83703&behoerde=93441807568&gemeinde=322524481670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821160",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/gmund/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09182119",
+    "name": "Hausham",
+    "plz": "83734",
+    "query": "plz=83734&behoerde=20219514584&gemeinde=406413366670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821190",
+    "leaveOnline": "https://formular.komuna.net/intelliform/forms/hausham/verwaltung/pool/abmeldung-ausland/index?x=1697734"
+  },
+  {
+    "ags": "09182120",
+    "name": "Holzkirchen",
+    "plz": "83607",
+    "query": "plz=83607&behoerde=11441681596&gemeinde=970191164669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821200",
+    "leaveOnline": "https://serviceportal.komuna.net/holzkirchen/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09182123",
+    "name": "Irschenberg",
+    "plz": "83737",
+    "query": "plz=83737&behoerde=15441653602&gemeinde=439968920670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821230",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09182124",
+    "name": "Kreuth",
+    "plz": "83708",
+    "query": "plz=83708&behoerde=93219353618&gemeinde=356080035670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821240",
+    "leaveOnline": "https://serviceportal.komuna.net/kreuth/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09182125",
+    "name": "Miesbach",
+    "plz": "83714",
+    "query": "plz=83714&behoerde=15442353451&gemeinde=372857812670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821250",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09182127",
+    "name": "Otterfing",
+    "plz": "83624",
+    "query": "plz=83624&behoerde=27885777671&gemeinde=4335328813249",
+    "ewa": null,
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/otterfing/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09182129",
+    "name": "Rottach-Egern",
+    "plz": "83700",
+    "query": "plz=83700&behoerde=81441191701&gemeinde=305746704670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821290",
+    "leaveOnline": "https://serviceportal.komuna.net/rottachegern/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09182131",
+    "name": "Schliersee",
+    "plz": "83727",
+    "query": "plz=83727&behoerde=87441149710&gemeinde=389635589670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821310",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/schliersee/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09182132",
+    "name": "Tegernsee",
+    "plz": "83684",
+    "query": "plz=83684&behoerde=18775663456&gemeinde=288968927670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821320",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/tegernsee/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09182133",
+    "name": "Valley",
+    "plz": "83626",
+    "query": "plz=83626&behoerde=46996521750&gemeinde=037302272670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821330",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/valley/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09182134",
+    "name": "Waakirchen",
+    "plz": "83666",
+    "query": "plz=83666&behoerde=98663176752&gemeinde=137968934670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821340",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/waakirchen/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09182136",
+    "name": "Warngau",
+    "plz": "83627",
+    "query": "plz=83627&behoerde=01996486758&gemeinde=054080049670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821360",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/warngau/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09182137",
+    "name": "Weyarn",
+    "plz": "83629",
+    "query": "plz=83629&behoerde=57663113766&gemeinde=070857826670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1821370",
+    "leaveOnline": "https://serviceportal.komuna.net/weyarn/rsp/abmeldunginsausland/start"
+  }
+]

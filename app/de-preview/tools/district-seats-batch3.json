@@ -1,0 +1,31 @@
+{
+  "frozenAt": "2026-12-22",
+  "rule": "incomplete target cities descending by municipality population of 31.12.2025, AGS tie-break; after batch2 (218 complete)",
+  "denominator": 369,
+  "completeBefore": 218,
+  "partialBefore": 0,
+  "withoutCardBefore": 151,
+  "note": "Poradie z district-seats-rank.txt po dávke 2. Marburg 06534014 je complete. Prvých päť: Wetzlar, Bad Kreuznach, Kleve, Neustadt an der Weinstraße, Wolfenbüttel.",
+  "selected": [
+    { "rank": 1, "ags": "06532023", "name": "Wetzlar, Stadt", "land": "Hessen", "population": 54865, "role": "district-seat", "kreis": "Lahn-Dill-Kreis" },
+    { "rank": 2, "ags": "07133006", "name": "Bad Kreuznach, Stadt", "land": "Rheinland-Pfalz", "population": 54347, "role": "district-seat", "kreis": "Bad Kreuznach" },
+    { "rank": 3, "ags": "05154036", "name": "Kleve, Stadt", "land": "Nordrhein-Westfalen", "population": 53094, "role": "district-seat", "kreis": "Kleve" },
+    { "rank": 4, "ags": "07316000", "name": "Neustadt an der Weinstraße, Stadt", "land": "Rheinland-Pfalz", "population": 52882, "role": "independent", "kreis": "Neustadt an der Weinstraße, kreisfreie Stadt" },
+    { "rank": 5, "ags": "03158037", "name": "Wolfenbüttel, Stadt", "land": "Niedersachsen", "population": 52511, "role": "district-seat", "kreis": "Wolfenbüttel" },
+    { "rank": 6, "ags": "01056015", "name": "Elmshorn, Stadt", "land": "Schleswig-Holstein", "population": 51375, "role": "district-seat", "kreis": "Pinneberg" },
+    { "rank": 7, "ags": "05374012", "name": "Gummersbach, Stadt", "land": "Nordrhein-Westfalen", "population": 51332, "role": "district-seat", "kreis": "Oberbergischer Kreis" },
+    { "rank": 8, "ags": "03157006", "name": "Peine, Stadt", "land": "Niedersachsen", "population": 51005, "role": "district-seat", "kreis": "Peine" },
+    { "rank": 9, "ags": "12065256", "name": "Oranienburg, Stadt", "land": "Brandenburg", "population": 49824, "role": "district-seat", "kreis": "Oberhavel" },
+    { "rank": 10, "ags": "03352011", "name": "Cuxhaven, Stadt", "land": "Niedersachsen", "population": 49545, "role": "district-seat", "kreis": "Cuxhaven" },
+    { "rank": 11, "ags": "07318000", "name": "Speyer, Stadt", "land": "Rheinland-Pfalz", "population": 49035, "role": "independent", "kreis": "Speyer, kreisfreie Stadt" },
+    { "rank": 12, "ags": "03402000", "name": "Emden, Stadt", "land": "Niedersachsen", "population": 49009, "role": "independent", "kreis": "Emden, Stadt" },
+    { "rank": 13, "ags": "03359038", "name": "Stade, Hansestadt", "land": "Niedersachsen", "population": 48699, "role": "district-seat", "kreis": "Stade" },
+    { "rank": 14, "ags": "07313000", "name": "Landau in der Pfalz, Stadt", "land": "Rheinland-Pfalz", "population": 48280, "role": "independent", "kreis": "Landau in der Pfalz, kreisfreie Stadt" },
+    { "rank": 15, "ags": "07311000", "name": "Frankenthal (Pfalz), Stadt", "land": "Rheinland-Pfalz", "population": 48134, "role": "independent", "kreis": "Frankenthal (Pfalz), kreisfreie Stadt" },
+    { "rank": 16, "ags": "05974040", "name": "Soest, Stadt", "land": "Nordrhein-Westfalen", "population": 47752, "role": "district-seat", "kreis": "Soest" },
+    { "rank": 17, "ags": "03153017", "name": "Goslar, Stadt", "land": "Niedersachsen", "population": 47454, "role": "district-seat", "kreis": "Goslar" },
+    { "rank": 18, "ags": "16067029", "name": "Gotha, Stadt", "land": "Thüringen", "population": 45904, "role": "district-seat", "kreis": "Gotha" },
+    { "rank": 19, "ags": "15091375", "name": "Wittenberg, Lutherstadt", "land": "Sachsen-Anhalt", "population": 44937, "role": "district-seat", "kreis": "Wittenberg" },
+    { "rank": 20, "ags": "10045114", "name": "Homburg, Kreisstadt", "land": "Saarland", "population": 43412, "role": "district-seat", "kreis": "Saarpfalz-Kreis" }
+  ]
+}

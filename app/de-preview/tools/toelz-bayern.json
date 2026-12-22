@@ -1,0 +1,170 @@
+[
+  {
+    "ags": "09173111",
+    "name": "Heilbrunn",
+    "plz": "83670",
+    "query": "plz=83670&behoerde=01775432506&gemeinde=154746711670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731110",
+    "leaveOnline": "https://serviceportal.komuna.net/badheilbrunn/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173112",
+    "name": "Bad Tölz",
+    "plz": "83646",
+    "query": "plz=83646&behoerde=91331294439&gemeinde=087635603670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731120",
+    "leaveOnline": "https://serviceportal.komuna.net/badtoelz/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173113",
+    "name": "Benediktbeuern",
+    "plz": "83671",
+    "query": "plz=83671&behoerde=54108749509&gemeinde=171524488670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731139",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/vgbenediktbeuern/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09173115",
+    "name": "Bichl",
+    "plz": "83673",
+    "query": "plz=83673&behoerde=07108728514&gemeinde=188302265670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731139",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/vgbenediktbeuern/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09173118",
+    "name": "Dietramszell",
+    "plz": "83623",
+    "query": "plz=83623&behoerde=02997529533&gemeinde=003746718670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731180",
+    "leaveOnline": "https://serviceportal.komuna.net/dietramszell/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173120",
+    "name": "Egling",
+    "plz": "82544",
+    "query": "plz=82544&behoerde=57997494540&gemeinde=225302356668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731200",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/egling/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09173123",
+    "name": "Eurasburg",
+    "plz": "82547",
+    "query": "plz=82547&behoerde=14997445551&gemeinde=242080133668",
+    "ewa": null,
+    "leaveOnline": "https://formular.komuna.net/intelliform/forms/eurasburg/verwaltung/pool/abmeldung-ausland/index?x=1607774"
+  },
+  {
+    "ags": "09173124",
+    "name": "Gaißach",
+    "plz": "83674",
+    "query": "plz=83674&behoerde=38441842561&gemeinde=1566550700250",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/gaissach/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173126",
+    "name": "Geretsried",
+    "plz": "82538",
+    "query": "plz=82538&behoerde=82553461451&gemeinde=191746802668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731260",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/geretsried/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09173127",
+    "name": "Greiling",
+    "plz": "83677",
+    "query": "plz=83677&behoerde=12886232573&gemeinde=238635596670",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/reichersbeuern/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173130",
+    "name": "Icking",
+    "plz": "82057",
+    "query": "plz=82057&behoerde=63108336598&gemeinde=614635764666",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731300",
+    "leaveOnline": "https://serviceportal.komuna.net/icking/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173131",
+    "name": "Jachenau",
+    "plz": "83676",
+    "query": "plz=83676&behoerde=16108315603&gemeinde=221857819670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731310",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09173133",
+    "name": "Kochel",
+    "plz": "82431",
+    "query": "plz=82431&behoerde=24108259615&gemeinde=822635708667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731339",
+    "leaveOnline": "https://serviceportal.komuna.net/kochel/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173134",
+    "name": "Königsdorf",
+    "plz": "82549",
+    "query": "plz=82549&behoerde=41552698616&gemeinde=258857910668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731340",
+    "leaveOnline": "https://serviceportal.komuna.net/koenigsdorf/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173135",
+    "name": "Lenggries",
+    "plz": "83661",
+    "query": "plz=83661&behoerde=32774865628&gemeinde=121191157670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731350",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/lenggries/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09173137",
+    "name": "Münsing",
+    "plz": "82541",
+    "query": "plz=82541&behoerde=29996990649&gemeinde=208524579668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731370",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09173140",
+    "name": "Reichersbeuern",
+    "plz": "83677",
+    "query": "plz=83677&behoerde=74774571691&gemeinde=255413373670",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/reichersbeuern/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173141",
+    "name": "Sachsenkam",
+    "plz": "83679",
+    "query": "plz=83679&behoerde=67330062705&gemeinde=272191150670",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/reichersbeuern/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173142",
+    "name": "Schlehdorf",
+    "plz": "82444",
+    "query": "plz=82444&behoerde=70663372710&gemeinde=956857924667",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731339",
+    "leaveOnline": "https://serviceportal.komuna.net/kochel/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09173145",
+    "name": "Wackersberg",
+    "plz": "83646",
+    "query": "plz=83646&behoerde=48996507753&gemeinde=104413380670",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731450",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/wackersberg/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09173147",
+    "name": "Wolfratshausen",
+    "plz": "82515",
+    "query": "plz=82515&behoerde=58331175465&gemeinde=174969025668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1731470",
+    "leaveOnline": "https://serviceportal.komuna.net/wolfratshausen/rsp/abmeldunginsausland/start"
+  }
+]

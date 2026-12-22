@@ -1,0 +1,281 @@
+[
+  {
+    "ags": "09189111",
+    "name": "Altenmarkt",
+    "plz": "83352",
+    "query": "plz=83352&behoerde=60886596494&gemeinde=030635652669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891110",
+    "leaveOnline": "https://serviceportal.komuna.net/altenmarkt/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189113",
+    "name": "Bergen",
+    "plz": "83346",
+    "query": "plz=83346&behoerde=88330965510&gemeinde=215191199669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891139",
+    "leaveOnline": "https://serviceportal.komuna.net/bergen/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189114",
+    "name": "Chieming",
+    "plz": "83339",
+    "query": "plz=83339&behoerde=00330881529&gemeinde=181635645669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891140"
+  },
+  {
+    "ags": "09189115",
+    "name": "Engelsberg",
+    "plz": "84549",
+    "query": "plz=84549&behoerde=61330804545&gemeinde=486857714672",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891150",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/engelsberg/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09189118",
+    "name": "Fridolfing",
+    "plz": "83413",
+    "query": "plz=83413&behoerde=69997410558&gemeinde=416524523669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891180",
+    "leaveOnline": "https://serviceportal.komuna.net/fridolfing/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189119",
+    "name": "Grabenstätt",
+    "plz": "83355",
+    "query": "plz=83355&behoerde=77997354570&gemeinde=248746753669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891190",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/grabenstaett/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09189120",
+    "name": "Grassau",
+    "plz": "83219",
+    "query": "plz=83224&behoerde=62552901572&gemeinde=778968997668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891200",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/grassau/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09189124",
+    "name": "Inzell",
+    "plz": "83334",
+    "query": "plz=83334&behoerde=31552768601&gemeinde=131302314669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891240",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09189126",
+    "name": "Kienberg",
+    "plz": "83361",
+    "query": "plz=83361&behoerde=69774956608&gemeinde=997080098668",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/obing/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189127",
+    "name": "Kirchanschöring",
+    "plz": "83417",
+    "query": "plz=83417&behoerde=36886064609&gemeinde=450080077669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891270",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/kirchanschoering/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09189129",
+    "name": "Marquartstein",
+    "plz": "83250",
+    "query": "plz=83250&behoerde=22663708638&gemeinde=896413436668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891299",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09189130",
+    "name": "Nußdorf",
+    "plz": "83365",
+    "query": "plz=83365&behoerde=70219164659&gemeinde=282302307669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891300",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/nussdorfchiemgau/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09189133",
+    "name": "Obing",
+    "plz": "83119",
+    "query": "plz=83119&behoerde=59441345668&gemeinde=544080119668",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/obing/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189134",
+    "name": "Palling",
+    "plz": "83349",
+    "query": "plz=83349&behoerde=62107993672&gemeinde=231968976669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891340",
+    "leaveOnline": "https://serviceportal.komuna.net/palling/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189135",
+    "name": "Petting",
+    "plz": "83367",
+    "query": "plz=83367&behoerde=14441310676&gemeinde=299080084669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891350",
+    "leaveOnline": "https://serviceportal.komuna.net/petting/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189137",
+    "name": "Pittenhart",
+    "plz": "83132",
+    "query": "plz=83132&behoerde=66774627679&gemeinde=678302335668",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/obing/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189139",
+    "name": "Reit",
+    "plz": "83242",
+    "query": "plz=83242&behoerde=08996787693&gemeinde=862857882668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891390",
+    "leaveOnline": "https://serviceportal.komuna.net/reitimwinkl/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189140",
+    "name": "Ruhpolding",
+    "plz": "83324",
+    "query": "plz=83324&behoerde=49885623704&gemeinde=080968983669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891400",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/ruhpolding/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09189141",
+    "name": "Schleching",
+    "plz": "83259",
+    "query": "plz=83259&behoerde=53885595710&gemeinde=946746767668",
+    "ewa": null,
+    "leaveOnline": null
+  },
+  {
+    "ags": "09189142",
+    "name": "Schnaitsee",
+    "plz": "83530",
+    "query": "plz=83530&behoerde=71330034711&gemeinde=684968955669",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/schnaitsee/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189143",
+    "name": "Seeon",
+    "plz": "83358",
+    "query": "plz=83358&behoerde=59885553719&gemeinde=315857861669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891430",
+    "leaveOnline": "https://serviceportal.komuna.net/seeon-seebruck/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189145",
+    "name": "Siegsdorf",
+    "plz": "83313",
+    "query": "plz=83313&behoerde=27663323721&gemeinde=047413429669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891450",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/siegsdorf/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09189146",
+    "name": "Staudach",
+    "plz": "83224",
+    "query": "plz=83224&behoerde=98107741726&gemeinde=795746774668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891299",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09189148",
+    "name": "Surberg",
+    "plz": "83362",
+    "query": "plz=83362&behoerde=52441044733&gemeinde=265524530669",
+    "ewa": null,
+    "leaveOnline": "https://serviceportal.komuna.net/surberg/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189149",
+    "name": "Tacherting",
+    "plz": "83342",
+    "query": "plz=83342&behoerde=85996598733&gemeinde=198413422669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891490",
+    "leaveOnline": "https://serviceportal.komuna.net/tacherting/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189150",
+    "name": "Taching",
+    "plz": "83373",
+    "query": "plz=83373&behoerde=02774375734&gemeinde=332635638669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891629",
+    "leaveOnline": "https://serviceportal.komuna.net/waging/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189152",
+    "name": "Tittmoning",
+    "plz": "84529",
+    "query": "plz=84529&behoerde=44886708470&gemeinde=319079944672",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891520",
+    "leaveOnline": "https://serviceportal.komuna.net/tittmoning/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189154",
+    "name": "Traunreut",
+    "plz": "83294",
+    "query": "plz=83301&behoerde=12664478472&gemeinde=980302321668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891540",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09189155",
+    "name": "Traunstein",
+    "plz": "83278",
+    "query": "plz=83278&behoerde=13331140473&gemeinde=963524544668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891550",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09189157",
+    "name": "Trostberg",
+    "plz": "83308",
+    "query": "plz=83308&behoerde=30775579474&gemeinde=013857875669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891570",
+    "leaveOnline": null
+  },
+  {
+    "ags": "09189159",
+    "name": "Übersee",
+    "plz": "83236",
+    "query": "plz=83236&behoerde=59774326744&gemeinde=846080105668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891590",
+    "leaveOnline": "https://www.buergerservice-portal.de/bayern/uebersee/bsp_abmeldung_ausland/"
+  },
+  {
+    "ags": "09189160",
+    "name": "Unterwössen",
+    "plz": "83246",
+    "query": "plz=83246&behoerde=95996528748&gemeinde=879635659668",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891600",
+    "leaveOnline": "https://formular.komuna.net/intelliform/forms/unterwoessen/verwaltung/pool/abmeldung-ausland/index?x=1768144"
+  },
+  {
+    "ags": "09189161",
+    "name": "Vachendorf",
+    "plz": "83377",
+    "query": "plz=83377&behoerde=30218744750&gemeinde=349413415669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891139",
+    "leaveOnline": "https://serviceportal.komuna.net/bergen/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189162",
+    "name": "Waging",
+    "plz": "83329",
+    "query": "plz=83329&behoerde=99329838753&gemeinde=097746760669",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891629",
+    "leaveOnline": "https://serviceportal.komuna.net/waging/rsp/abmeldunginsausland/start"
+  },
+  {
+    "ags": "09189165",
+    "name": "Wonneberg",
+    "plz": "83379",
+    "query": "plz=83379&behoerde=96551963774&gemeinde=0452227617228",
+    "ewa": "https://wohnsitzanmeldung.gov.de/?b=1891629",
+    "leaveOnline": "https://serviceportal.komuna.net/waging/rsp/abmeldunginsausland/start"
+  }
+]

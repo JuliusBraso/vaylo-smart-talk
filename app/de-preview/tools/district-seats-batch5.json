@@ -1,0 +1,31 @@
+{
+  "frozenAt": "2026-12-22",
+  "rule": "incomplete target cities descending by municipality population of 31.12.2025, AGS tie-break; after batch4 closeout (258 complete)",
+  "denominator": 369,
+  "completeBefore": 258,
+  "partialBefore": 0,
+  "withoutCardBefore": 111,
+  "note": "Poradie z aktuálneho rankingu po uzavretí Mettmannu a Coesfeldu. Prvých päť: Halberstadt, Cloppenburg, Mühlhausen/Thüringen, Limburg a. d. Lahn, Dietzenbach. Poradie sa nelíši od očakávaného začiatku.",
+  "selected": [
+    { "rank": 1, "ags": "15085135", "name": "Halberstadt, Stadt", "land": "Sachsen-Anhalt", "population": 36615, "role": "district-seat", "kreis": "Harz" },
+    { "rank": 2, "ags": "03453004", "name": "Cloppenburg, Stadt", "land": "Niedersachsen", "population": 36535, "role": "district-seat", "kreis": "Cloppenburg" },
+    { "rank": 3, "ags": "16064046", "name": "Mühlhausen/Thüringen, Stadt", "land": "Thüringen", "population": 36155, "role": "district-seat", "kreis": "Unstrut-Hainich-Kreis" },
+    { "rank": 4, "ags": "06533009", "name": "Limburg a. d. Lahn, Kreisstadt", "land": "Hessen", "population": 35802, "role": "district-seat", "kreis": "Limburg-Weilburg" },
+    { "rank": 5, "ags": "06438001", "name": "Dietzenbach, Kreisstadt", "land": "Hessen", "population": 35458, "role": "district-seat", "kreis": "Offenbach" },
+    { "rank": 6, "ags": "07339030", "name": "Ingelheim am Rhein, Stadt", "land": "Rheinland-Pfalz", "population": 34903, "role": "district-seat", "kreis": "Mainz-Bingen" },
+    { "rank": 7, "ags": "05566084", "name": "Steinfurt, Stadt", "land": "Nordrhein-Westfalen", "population": 34822, "role": "district-seat", "kreis": "Steinfurt" },
+    { "rank": 8, "ags": "15088220", "name": "Merseburg, Stadt", "land": "Sachsen-Anhalt", "population": 34491, "role": "district-seat", "kreis": "Saalekreis" },
+    { "rank": 9, "ags": "03457013", "name": "Leer (Ostfriesland), Stadt", "land": "Niedersachsen", "population": 34277, "role": "district-seat", "kreis": "Leer" },
+    { "rank": 10, "ags": "16054000", "name": "Suhl, Stadt", "land": "Thüringen", "population": 33976, "role": "independent", "kreis": "Suhl, Stadt" },
+    { "rank": 11, "ags": "03460009", "name": "Vechta, Stadt", "land": "Niedersachsen", "population": 33768, "role": "district-seat", "kreis": "Vechta" },
+    { "rank": 12, "ags": "07320000", "name": "Zweibrücken, Stadt", "land": "Rheinland-Pfalz", "population": 33178, "role": "independent", "kreis": "Zweibrücken, kreisfreie Stadt" },
+    { "rank": 13, "ags": "01061046", "name": "Itzehoe, Stadt", "land": "Schleswig-Holstein", "population": 32850, "role": "district-seat", "kreis": "Steinburg" },
+    { "rank": 14, "ags": "03360025", "name": "Uelzen, Hansestadt", "land": "Niedersachsen", "population": 32703, "role": "district-seat", "kreis": "Uelzen" },
+    { "rank": 15, "ags": "03256022", "name": "Nienburg (Weser), Stadt", "land": "Niedersachsen", "population": 32644, "role": "district-seat", "kreis": "Nienburg (Weser)" },
+    { "rank": 16, "ags": "12068320", "name": "Neuruppin, Stadt", "land": "Brandenburg", "population": 31887, "role": "district-seat", "kreis": "Ostprignitz-Ruppin" },
+    { "rank": 17, "ags": "15084355", "name": "Naumburg (Saale), Stadt", "land": "Sachsen-Anhalt", "population": 31617, "role": "district-seat", "kreis": "Burgenlandkreis" },
+    { "rank": 18, "ags": "10042113", "name": "Merzig, Kreisstadt", "land": "Saarland", "population": 31341, "role": "district-seat", "kreis": "Merzig-Wadern" },
+    { "rank": 19, "ags": "16077001", "name": "Altenburg, Stadt", "land": "Thüringen", "population": 30867, "role": "district-seat", "kreis": "Altenburger Land" },
+    { "rank": 20, "ags": "06632002", "name": "Bad Hersfeld, Kreisstadt, Kurstadt", "land": "Hessen", "population": 30632, "role": "district-seat", "kreis": "Hersfeld-Rotenburg" }
+  ]
+}
